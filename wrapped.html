@@ -1,0 +1,649 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wrapped @cotocopositivo — Sua Retrospectiva de Clareza & Hábitos</title>
+  <meta name="description" content="Crie seu cartão minimalista de retrospectiva pessoal em 1 minuto ou gere com a Reflexão de Hoje no @cotocopositivo.">
+  <meta name="theme-color" content="#FFFFFF">
+  <link rel="canonical" href="https://cotocopositivo.vercel.app/wrapped">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="CotocoPositivo">
+  <meta property="og:title" content="Wrapped @cotocopositivo — Minha Retrospectiva de Clareza">
+  <meta property="og:description" content="4 perguntas rápidas para gerar seu cartão minimalista de retrospectiva para Stories e Feed.">
+  <meta property="og:url" content="https://cotocopositivo.vercel.app/wrapped">
+  <meta property="og:image" content="https://cotocopositivo.vercel.app/assets/thumbs/ep_056.webp">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/assets/icons/icon-mascot.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #FFFFFF;
+      --deep: #082F49;
+      --accent: #0284C7;
+      --border: rgba(8, 47, 73, 0.14);
+      --tint: rgba(2, 132, 199, 0.06);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background: var(--bg);
+      color: var(--deep);
+      font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+      line-height: 1.5;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .topbar {
+      border-bottom: 1px solid var(--border);
+      background: var(--bg);
+      position: sticky;
+      top: 0;
+      z-index: 20;
+    }
+
+    .topbar-inner {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 14px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      color: var(--deep);
+      font-weight: 800;
+      font-size: 1rem;
+      letter-spacing: -0.02em;
+    }
+
+    .brand-pill {
+      font-size: 0.7rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      padding: 3px 9px;
+      border-radius: 999px;
+      border: 1px solid var(--accent);
+      color: var(--accent);
+    }
+
+    .back-link {
+      text-decoration: none;
+      color: var(--accent);
+      font-weight: 600;
+      font-size: 0.9rem;
+    }
+
+    .back-link:hover {
+      text-decoration: underline;
+    }
+
+    .page {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 32px 20px 64px;
+    }
+
+    .hero {
+      max-width: 720px;
+      margin-bottom: 28px;
+    }
+
+    .eyebrow {
+      display: inline-block;
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 8px;
+    }
+
+    h1 {
+      font-size: clamp(1.75rem, 3.5vw, 2.5rem);
+      font-weight: 800;
+      letter-spacing: -0.03em;
+      line-height: 1.15;
+      color: var(--deep);
+      margin-bottom: 10px;
+    }
+
+    .subtitle {
+      font-size: 1rem;
+      color: var(--deep);
+      opacity: 0.82;
+    }
+
+    .quick-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 12px;
+      margin-top: 20px;
+    }
+
+    .btn-today {
+      appearance: none;
+      border: 2px solid var(--accent);
+      background: var(--accent);
+      color: #FFFFFF;
+      font-family: inherit;
+      font-weight: 700;
+      font-size: 0.95rem;
+      padding: 12px 20px;
+      border-radius: 12px;
+      cursor: pointer;
+      transition: transform 0.12s ease, opacity 0.15s ease;
+    }
+
+    .btn-today:hover {
+      opacity: 0.92;
+      transform: translateY(-1px);
+    }
+
+    .quick-hint {
+      font-size: 0.85rem;
+      color: var(--deep);
+      opacity: 0.7;
+    }
+
+    .workspace {
+      display: grid;
+      grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+      gap: 32px;
+      align-items: start;
+    }
+
+    @media (max-width: 900px) {
+      .workspace {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .panel {
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 24px;
+      background: var(--bg);
+    }
+
+    .step-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 14px;
+    }
+
+    .step-counter {
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: var(--accent);
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+    }
+
+    .step-dots {
+      display: flex;
+      gap: 6px;
+    }
+
+    .step-dot {
+      width: 24px;
+      height: 5px;
+      border-radius: 999px;
+      background: var(--border);
+      border: none;
+      cursor: pointer;
+      padding: 0;
+    }
+
+    .step-dot.active {
+      background: var(--accent);
+    }
+
+    .step-dot.done {
+      background: var(--deep);
+    }
+
+    .question-card {
+      display: none;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .question-card.active {
+      display: flex;
+    }
+
+    .question-label {
+      font-size: 1.2rem;
+      font-weight: 700;
+      color: var(--deep);
+      letter-spacing: -0.01em;
+    }
+
+    .question-help {
+      font-size: 0.88rem;
+      color: var(--deep);
+      opacity: 0.72;
+    }
+
+    .text-input {
+      width: 100%;
+      padding: 14px 16px;
+      border-radius: 12px;
+      border: 1.5px solid var(--border);
+      font-family: inherit;
+      font-size: 1rem;
+      color: var(--deep);
+      background: var(--bg);
+      outline: none;
+      transition: border-color 0.15s ease;
+    }
+
+    .text-input:focus {
+      border-color: var(--accent);
+    }
+
+    .chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .chip {
+      appearance: none;
+      border: 1px solid var(--border);
+      background: var(--tint);
+      color: var(--deep);
+      font-family: inherit;
+      font-size: 0.82rem;
+      font-weight: 600;
+      padding: 7px 12px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: border-color 0.15s ease, background 0.15s ease;
+    }
+
+    .chip:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+
+    .score-grid {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 8px;
+    }
+
+    .score-btn {
+      appearance: none;
+      border: 1.5px solid var(--border);
+      background: var(--bg);
+      color: var(--deep);
+      font-family: inherit;
+      font-size: 1rem;
+      font-weight: 700;
+      padding: 12px 0;
+      border-radius: 10px;
+      cursor: pointer;
+      transition: all 0.12s ease;
+    }
+
+    .score-btn.selected {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #FFFFFF;
+    }
+
+    .step-nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      margin-top: 20px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+    }
+
+    .btn-ghost {
+      appearance: none;
+      border: 1.5px solid var(--border);
+      background: var(--bg);
+      color: var(--deep);
+      font-family: inherit;
+      font-weight: 600;
+      font-size: 0.9rem;
+      padding: 10px 16px;
+      border-radius: 10px;
+      cursor: pointer;
+    }
+
+    .btn-ghost:disabled {
+      opacity: 0.4;
+      cursor: not-allowed;
+    }
+
+    .btn-next {
+      appearance: none;
+      border: 1.5px solid var(--deep);
+      background: var(--deep);
+      color: #FFFFFF;
+      font-family: inherit;
+      font-weight: 700;
+      font-size: 0.92rem;
+      padding: 10px 20px;
+      border-radius: 10px;
+      cursor: pointer;
+    }
+
+    .summary-edit {
+      margin-top: 20px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+    }
+
+    @media (max-width: 560px) {
+      .summary-edit {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .mini-stat {
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 10px 12px;
+      text-align: left;
+      background: var(--bg);
+      cursor: pointer;
+    }
+
+    .mini-stat:hover {
+      border-color: var(--accent);
+    }
+
+    .mini-stat-label {
+      font-size: 0.7rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--accent);
+    }
+
+    .mini-stat-value {
+      font-size: 0.88rem;
+      font-weight: 600;
+      color: var(--deep);
+      margin-top: 2px;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .preview-panel {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .format-tabs {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+      padding: 4px;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      background: var(--bg);
+    }
+
+    .format-tab {
+      appearance: none;
+      border: none;
+      background: transparent;
+      color: var(--deep);
+      font-family: inherit;
+      font-weight: 700;
+      font-size: 0.86rem;
+      padding: 9px 12px;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+
+    .format-tab.active {
+      background: var(--deep);
+      color: #FFFFFF;
+    }
+
+    .canvas-frame {
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 16px;
+      background: var(--tint);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    #wrapped-canvas {
+      max-width: 100%;
+      max-height: 540px;
+      width: auto;
+      height: auto;
+      border-radius: 12px;
+      box-shadow: 0 12px 32px rgba(8, 47, 73, 0.12);
+      background: #FFFFFF;
+    }
+
+    .actions-row {
+      display: grid;
+      grid-template-columns: 1.3fr 1fr;
+      gap: 10px;
+    }
+
+    @media (max-width: 480px) {
+      .actions-row {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .btn-download {
+      appearance: none;
+      border: none;
+      background: var(--deep);
+      color: #FFFFFF;
+      font-family: inherit;
+      font-weight: 700;
+      font-size: 0.95rem;
+      padding: 14px 18px;
+      border-radius: 12px;
+      cursor: pointer;
+    }
+
+    .btn-share {
+      appearance: none;
+      border: 2px solid var(--accent);
+      background: var(--bg);
+      color: var(--accent);
+      font-family: inherit;
+      font-weight: 700;
+      font-size: 0.95rem;
+      padding: 14px 18px;
+      border-radius: 12px;
+      cursor: pointer;
+    }
+
+    .status-msg {
+      min-height: 20px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: var(--accent);
+      text-align: center;
+    }
+
+    .footer-note {
+      margin-top: 40px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+      font-size: 0.84rem;
+      color: var(--deep);
+      opacity: 0.75;
+    }
+
+    .footer-note a {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 600;
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a href="/" class="brand">
+        <span>@cotocopositivo</span>
+        <span class="brand-pill">Wrapped</span>
+      </a>
+      <a href="/" class="back-link">← Voltar ao Portal</a>
+    </div>
+  </header>
+
+  <main class="page">
+    <section class="hero">
+      <span class="eyebrow">Retrospectiva Pessoal</span>
+      <h1>Seu Cartão Minimalista de Clareza & Hábitos</h1>
+      <p class="subtitle">Responda 4 perguntas rápidas sobre a sua semana ou gere em 1 clique com a reflexão de hoje para baixar e compartilhar nos Stories.</p>
+      <div class="quick-bar">
+        <button type="button" id="btn-today-reflection" class="btn-today">✨ Gerar com a Reflexão de Hoje</button>
+        <span class="quick-hint" id="today-source-hint">Sincronizado com o acervo @cotocopositivo</span>
+      </div>
+    </section>
+
+    <section class="workspace">
+      <div class="panel">
+        <div class="step-header">
+          <span class="step-counter" id="step-counter">Pergunta 1 de 4</span>
+          <div class="step-dots" id="step-dots" aria-label="Progresso">
+            <button type="button" class="step-dot active" data-step="0" aria-label="Pergunta 1"></button>
+            <button type="button" class="step-dot" data-step="1" aria-label="Pergunta 2"></button>
+            <button type="button" class="step-dot" data-step="2" aria-label="Pergunta 3"></button>
+            <button type="button" class="step-dot" data-step="3" aria-label="Pergunta 4"></button>
+          </div>
+        </div>
+
+        <form id="wrapped-form" onsubmit="return false;">
+          <div class="question-card active" data-step="0">
+            <label class="question-label" for="input-vitoria">1. Qual foi a principal vitória da sua semana?</label>
+            <p class="question-help">Vale qualquer avanço real — grande ou silencioso.</p>
+            <input id="input-vitoria" class="text-input" type="text" maxlength="90" placeholder="Ex.: Mantive minha rotina de foco pela manhã">
+            <div class="chips" data-target="input-vitoria">
+              <button type="button" class="chip">Mantive meu foco diário</button>
+              <button type="button" class="chip">Concluí um projeto pendente</button>
+              <button type="button" class="chip">Respeitei meus limites</button>
+            </div>
+          </div>
+
+          <div class="question-card" data-step="1">
+            <label class="question-label" for="input-habito">2. Qual hábito mais te fortaleceu?</label>
+            <p class="question-help">O pequeno ritual que sustentou sua energia.</p>
+            <input id="input-habito" class="text-input" type="text" maxlength="80" placeholder="Ex.: Caminhada sem celular por 20 minutos">
+            <div class="chips" data-target="input-habito">
+              <button type="button" class="chip">Leitura de 15 minutos</button>
+              <button type="button" class="chip">Caminhada sem celular</button>
+              <button type="button" class="chip">Sono regular e pausa consciente</button>
+            </div>
+          </div>
+
+          <div class="question-card" data-step="2">
+            <span class="question-label">3. Nota de clareza mental (1–10)</span>
+            <p class="question-help">Como você avalia sua lucidez e calma nesta semana?</p>
+            <div class="score-grid" id="score-grid" role="group" aria-label="Nota de clareza mental de 1 a 10"></div>
+          </div>
+
+          <div class="question-card" data-step="3">
+            <label class="question-label" for="input-palavra">4. Palavra-guia para o próximo mês</label>
+            <p class="question-help">Uma única palavra para ancorar suas próximas decisões.</p>
+            <input id="input-palavra" class="text-input" type="text" maxlength="24" placeholder="Ex.: CONSISTÊNCIA">
+            <div class="chips" data-target="input-palavra">
+              <button type="button" class="chip">CONSISTÊNCIA</button>
+              <button type="button" class="chip">LEVEZA</button>
+              <button type="button" class="chip">CORAGEM</button>
+              <button type="button" class="chip">PRESENÇA</button>
+            </div>
+          </div>
+        </form>
+
+        <div class="step-nav">
+          <button type="button" id="btn-prev" class="btn-ghost" disabled>← Anterior</button>
+          <button type="button" id="btn-next" class="btn-next">Próxima →</button>
+        </div>
+
+        <div class="summary-edit" aria-label="Resumo rápido das respostas">
+          <button type="button" class="mini-stat" data-jump="0">
+            <div class="mini-stat-label">Vitória</div>
+            <div class="mini-stat-value" id="mini-vitoria">—</div>
+          </button>
+          <button type="button" class="mini-stat" data-jump="1">
+            <div class="mini-stat-label">Hábito</div>
+            <div class="mini-stat-value" id="mini-habito">—</div>
+          </button>
+          <button type="button" class="mini-stat" data-jump="2">
+            <div class="mini-stat-label">Clareza Mental</div>
+            <div class="mini-stat-value" id="mini-clareza">8 / 10</div>
+          </button>
+          <button type="button" class="mini-stat" data-jump="3">
+            <div class="mini-stat-label">Palavra-Guia</div>
+            <div class="mini-stat-value" id="mini-palavra">—</div>
+          </button>
+        </div>
+      </div>
+
+      <div class="panel preview-panel">
+        <div class="format-tabs" role="tablist" aria-label="Formato do cartão">
+          <button type="button" class="format-tab active" data-format="stories" role="tab" aria-selected="true">Stories (1080×1920)</button>
+          <button type="button" class="format-tab" data-format="feed" role="tab" aria-selected="false">Feed (1080×1350)</button>
+        </div>
+
+        <div class="canvas-frame">
+          <canvas id="wrapped-canvas" width="1080" height="1920" aria-label="Prévia do cartão Wrapped"></canvas>
+        </div>
+
+        <div class="actions-row">
+          <button type="button" id="btn-download" class="btn-download">📥 Baixar Cartão para Stories</button>
+          <button type="button" id="btn-share" class="btn-share">📲 Compartilhar</button>
+        </div>
+        <div class="status-msg" id="status-msg" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <footer class="footer-note">
+      <span>@cotocopositivo • Neurociência, IA & Positividade Prática</span>
+      <div>
+        <a href="/">Portal</a> · <a href="/episodio">IA Explica</a> · <a href="/desafio-30-dias">Desafio 30 Dias</a>
+      </div>
+    </footer>
+  </main>
+
+  <script src="/js/wrapped.js"></script>
+</body>
+</html>

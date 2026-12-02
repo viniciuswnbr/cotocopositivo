@@ -1,0 +1,23 @@
+# @cotocopositivo
+
+> Portal oficial do ecossistema @cotocopositivo: neurociência aplicada, IA Explica, ferramentas de bem-estar, hábitos práticos e retrospectiva pessoal.
+
+## Sobre o Projeto
+- **Marca:** @cotocopositivo
+- **URL:** https://cotocopositivo.vercel.app
+- **YouTube:** https://www.youtube.com/@cotocopositivo
+- **Instagram:** https://instagram.com/cotocopositivo
+
+## Páginas e Ferramentas Principais
+- [Portal Principal](https://cotocopositivo.vercel.app/): Vitrine do programa IA Explica, termômetro de impacto positivo e acesso rápido às ferramentas.
+- [Wrapped / Retrospectiva Pessoal](https://cotocopositivo.vercel.app/wrapped): Fluxo interativo em 4 perguntas (ou geração em 1 clique com a Reflexão de Hoje) que renderiza um cartão visual minimalista em `<canvas>` para Stories (`1080x1920`) e Feed (`1080x1350`).
+- [IA Explica — Episódios](https://cotocopositivo.vercel.app/episodio): Explicações em 3 níveis (Iniciante, Sábio, Mestre Positivo), comparador contrafactual e quiz interativo.
+- [Biblioteca Positiva](https://cotocopositivo.vercel.app/biblioteca): Curadoria de livros com 4 pilares práticos.
+- [Desafio 30 Dias](https://cotocopositivo.vercel.app/desafio-30-dias): Protocolo diário de micro-hábitos e positividade prática.
+- [Ferramentas & Jogos](https://cotocopositivo.vercel.app/jogos): Jogos cognitivos e ferramentas de treino positivo.
+
+## Reflexões & Episódios Canônicos
+- [Reflexão #056 — Neuroplasticidade e IA em 21 Dias](https://cotocopositivo.vercel.app/reflexao/056)
+- [Reflexão #055 — Rápido e Devagar com Prompts Críticos](https://cotocopositivo.vercel.app/reflexao/055)
+- [Reflexão #054 — A Única Coisa: Foco Profundo](https://cotocopositivo.vercel.app/reflexao/054)
+- [Reflexão #053 — Higiene da Dopamina](https://cotocopositivo.vercel.app/reflexao/053)
