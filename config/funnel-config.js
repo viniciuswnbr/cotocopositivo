@@ -1,7 +1,7 @@
 (function (root) {
   'use strict';
 
-  var CHECKOUT_DESAFIO_URL = 'https://pay.kiwify.com.br/cotoco-desafio-30d';
+  var CHECKOUT_DESAFIO_URL = 'https://pay.hotmart.com/L108783003K?off=tjxbvq00';
   var FALLBACK_DESAFIO_URL = '/desafio-30-dias#oferta-pix';
   var UTM_KEYS = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'utm_term'];
 
