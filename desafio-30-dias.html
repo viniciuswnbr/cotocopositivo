@@ -3,184 +3,386 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Desafio 30 Dias de Ponto de Vista — @cotocopositivo</title>
-  <meta name="description" content="Jornada interativa de 30 dias inspirada no livro O Poder do Ponto de Vista: micro-reflexões de 1 minuto e exercícios práticos diários.">
-  <meta name="theme-color" content="#0A0E17">
-  <link rel="manifest" href="manifest.json">
-  <link rel="icon" href="assets/icons/icon-mascot.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="css/style.css">
+  <title>Desafio 30 Dias de Clareza Mental — Folha Imprimível + Áudios Matinais | @cotocopositivo</title>
+  <meta name="description" content="Transforme reflexão em hábito diário com 5 minutos por manhã. Planner PDF 30 dias pronto para imprimir + 7 áudios guiados + acesso vitalício por R$ 19,90 no Pix.">
+  <meta name="theme-color" content="#FFFFFF">
+  <link rel="canonical" href="https://cotocopositivo.vercel.app/desafio-30-dias">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="CotocoPositivo">
+  <meta property="og:title" content="Desafio 30 Dias de Clareza Mental — @cotocopositivo">
+  <meta property="og:description" content="Planner PDF 30 dias imprimível + 7 áudios matinais guiados de 5 min. De R$ 47,00 por R$ 19,90 no Pix imediato.">
+  <meta property="og:url" content="https://cotocopositivo.vercel.app/desafio-30-dias">
+  <meta property="og:image" content="https://cotocopositivo.vercel.app/assets/thumbs/ep_056.webp">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/assets/icons/icon-mascot.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #FFFFFF;
+      --deep: #082F49;
+      --accent: #0284C7;
+      --border: rgba(8, 47, 73, 0.14);
+      --tint: rgba(2, 132, 199, 0.06);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      background: var(--bg);
+      color: var(--deep);
+      font-family: 'Plus Jakarta Sans', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .topbar {
+      border-bottom: 1px solid var(--border);
+      background: var(--bg);
+      position: sticky;
+      top: 0;
+      z-index: 20;
+    }
+
+    .topbar-inner {
+      max-width: 920px;
+      margin: 0 auto;
+      padding: 14px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      color: var(--deep);
+      font-weight: 800;
+      font-size: 1rem;
+      letter-spacing: -0.02em;
+    }
+
+    .brand-pill {
+      font-size: 0.7rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      padding: 3px 9px;
+      border-radius: 999px;
+      border: 1px solid var(--accent);
+      color: var(--accent);
+    }
+
+    .back-link {
+      text-decoration: none;
+      color: var(--accent);
+      font-weight: 600;
+      font-size: 0.9rem;
+    }
+
+    .back-link:hover { text-decoration: underline; }
+
+    .page {
+      max-width: 920px;
+      margin: 0 auto;
+      padding: 32px 20px 64px;
+    }
+
+    .eyebrow {
+      display: inline-block;
+      font-size: 0.75rem;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--accent);
+      background: var(--tint);
+      border: 1px solid rgba(2, 132, 199, 0.25);
+      padding: 5px 12px;
+      border-radius: 999px;
+      margin-bottom: 14px;
+    }
+
+    h1 {
+      font-size: clamp(1.85rem, 4vw, 2.75rem);
+      font-weight: 800;
+      letter-spacing: -0.03em;
+      line-height: 1.15;
+      margin-bottom: 14px;
+    }
+
+    .lead {
+      font-size: 1.08rem;
+      opacity: 0.85;
+      max-width: 660px;
+      margin-bottom: 28px;
+    }
+
+    .included-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 16px;
+      margin-bottom: 36px;
+    }
+
+    .feature-card {
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 20px;
+      background: var(--bg);
+    }
+
+    .feature-icon {
+      font-size: 1.35rem;
+      margin-bottom: 8px;
+      display: block;
+    }
+
+    .feature-card h2 {
+      font-size: 1.02rem;
+      font-weight: 800;
+      margin-bottom: 6px;
+    }
+
+    .feature-card p {
+      font-size: 0.92rem;
+      opacity: 0.82;
+    }
+
+    .offer-box {
+      border: 2px solid var(--accent);
+      border-radius: 18px;
+      padding: 30px 24px;
+      background: var(--tint);
+      text-align: center;
+      margin-bottom: 42px;
+    }
+
+    .price-anchor {
+      font-size: 0.95rem;
+      font-weight: 600;
+      opacity: 0.75;
+      margin-bottom: 6px;
+    }
+
+    .price-anchor s {
+      color: var(--deep);
+      opacity: 0.7;
+    }
+
+    .price-main {
+      font-size: clamp(2.25rem, 5vw, 3.1rem);
+      font-weight: 800;
+      color: var(--deep);
+      letter-spacing: -0.03em;
+      line-height: 1.1;
+      margin-bottom: 8px;
+    }
+
+    .price-note {
+      font-size: 0.92rem;
+      font-weight: 600;
+      color: var(--accent);
+      margin-bottom: 20px;
+    }
+
+    .btn-pix {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 100%;
+      max-width: 440px;
+      padding: 16px 24px;
+      border-radius: 12px;
+      background: var(--accent);
+      color: #FFFFFF;
+      font-weight: 800;
+      font-size: 1.02rem;
+      text-decoration: none;
+      transition: opacity 0.15s ease, transform 0.15s ease;
+    }
+
+    .btn-pix:hover {
+      opacity: 0.94;
+      transform: translateY(-1px);
+    }
+
+    .guarantee-line {
+      margin-top: 14px;
+      font-size: 0.84rem;
+      opacity: 0.8;
+    }
+
+    .faq-section {
+      margin-bottom: 40px;
+    }
+
+    .section-title {
+      font-size: 1.4rem;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      margin-bottom: 16px;
+    }
+
+    .faq-list {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    details.faq-item {
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 16px 18px;
+      background: var(--bg);
+    }
+
+    details.faq-item summary {
+      font-weight: 700;
+      font-size: 0.98rem;
+      cursor: pointer;
+      list-style: none;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+    }
+
+    details.faq-item summary::-webkit-details-marker {
+      display: none;
+    }
+
+    details.faq-item summary::after {
+      content: '+';
+      color: var(--accent);
+      font-weight: 800;
+      font-size: 1.2rem;
+      flex-shrink: 0;
+    }
+
+    details.faq-item[open] summary::after {
+      content: '−';
+    }
+
+    details.faq-item p {
+      margin-top: 10px;
+      font-size: 0.93rem;
+      opacity: 0.86;
+      line-height: 1.55;
+    }
+
+    .footer-note {
+      margin-top: 40px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+      font-size: 0.84rem;
+      opacity: 0.78;
+    }
+
+    .footer-note a {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    .footer-note a:hover { text-decoration: underline; }
+  </style>
 </head>
 <body>
-
-  <nav class="nav-bar">
-    <a href="index.html" class="logo">
-      <span class="logo-accent">@cotocopositivo</span>
-      <span class="logo-tag">DESAFIO 30 DIAS</span>
-    </a>
-    <button class="nav-toggle" id="nav-toggle" aria-label="Abrir menu">☰</button>
-    <div class="nav-links" id="nav-links">
-      <a href="index.html">Início</a>
-      <a href="biblioteca.html" class="nav-gold">Biblioteca</a>
-      <a href="desafio-30-dias.html" class="active nav-emerald">Desafio 30 Dias</a>
-      <a href="jogos.html">Ferramentas & Jogos</a>
-      <a href="sobre.html">Mídia Kit</a>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a href="/" class="brand">
+        <span>@cotocopositivo</span>
+        <span class="brand-pill">Desafio 30 Dias</span>
+      </a>
+      <a href="/wrapped" class="back-link">← Fazer meu Wrapped</a>
     </div>
-  </nav>
+  </header>
 
-  <main class="container">
-    <section class="glass-card" style="margin-bottom: 24px; border-color: rgba(16, 185, 129, 0.4);">
-      <div class="section-header" style="margin-bottom: 12px;">
-        <div>
-          <span class="badge badge-emerald">📖 LIVRO: O PODER DO PONTO DE VISTA</span>
-          <h1 class="section-title" style="margin-top: 8px;">Desafio 30 Dias de Ponto de Vista</h1>
-          <p class="section-subtitle">
-            Cada dia desbloqueia uma micro-reflexão de 1 minuto + 1 exercício prático de mudança de perspectiva. Seu progresso fica salvo automaticamente.
-          </p>
-        </div>
-        <span class="stat-pill stat-pill-gold" id="desafio-progress-pill">0 / 30 dias</span>
+  <main class="page">
+    <!-- Dobra 1: Promessa + Prova -->
+    <section>
+      <span class="eyebrow">Protocolo Prático de 5 Minutos por Manhã</span>
+      <h1>Desafio 30 Dias de Clareza Mental: Folha Imprimível + Áudios Matinais</h1>
+      <p class="lead">
+        Transforme a faísca das reflexões do <strong>@cotocopositivo</strong> em um hábito diário mensurável. Sem aplicativos complexos, sem distrações — só você, papel e direção clara.
+      </p>
+
+      <div class="included-grid">
+        <article class="feature-card">
+          <span class="feature-icon" aria-hidden="true">📄</span>
+          <h2>Planner PDF 30 Dias Imprimível</h2>
+          <p>Diagramado em A4 para imprimir em casa e versão otimizada para leitura rápida no celular.</p>
+        </article>
+        <article class="feature-card">
+          <span class="feature-icon" aria-hidden="true">🎧</span>
+          <h2>7 Áudios Guiados de 5 Min</h2>
+          <p>Áudios diretos para ouvir tomando café ou na caminhada matinal, ativando foco e calma.</p>
+        </article>
+        <article class="feature-card">
+          <span class="feature-icon" aria-hidden="true">♾️</span>
+          <h2>Acesso Vitalício Imediato</h2>
+          <p>Pague uma única vez e baixe o material completo quantas vezes quiser, no seu ritmo.</p>
+        </article>
       </div>
-      <div class="impact-bar-track">
-        <div class="impact-bar-fill" id="desafio-progress-bar" style="width: 0%;"></div>
+    </section>
+
+    <!-- Dobra 2: Ancoragem de Preço + CTA Pix -->
+    <section id="oferta-pix" class="offer-box" aria-labelledby="offer-heading">
+      <h2 id="offer-heading" class="eyebrow">Oferta Especial de Boas-Vindas</h2>
+      <p class="price-anchor">De <s>R$ 47,00</s> por apenas</p>
+      <p class="price-main">R$ 19,90</p>
+      <p class="price-note">Pagamento único via Pix • Liberação instantânea</p>
+      <a href="https://pay.kiwify.com.br/cotoco-desafio-30d" data-checkout-desafio class="btn-pix" target="_blank" rel="noopener">
+        ⚡ Garantir Meu Kit por R$ 19,90 (Pix Imediato)
+      </a>
+      <p class="guarantee-line">🔒 Compra segura • Garantia incondicional de 7 dias • Entrega automática no e-mail</p>
+    </section>
+
+    <!-- Dobra 3: FAQ Anti-Objeção -->
+    <section class="faq-section" aria-labelledby="faq-title">
+      <h2 id="faq-title" class="section-title">Perguntas Frequentes</h2>
+      <div class="faq-list">
+        <details class="faq-item" open>
+          <summary>Como recebo o material após pagar no Pix?</summary>
+          <p>Liberação automática no seu e-mail em menos de 1 minuto após a confirmação do Pix, com link direto para baixar o Planner PDF e ouvir os 7 áudios.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Preciso imprimir ou posso usar no celular?</summary>
+          <p>Funciona nos dois formatos: você recebe o PDF diagramado em A4 pronto para imprimir e também a versão mobile para preencher ou consultar direto no celular.</p>
+        </details>
+        <details class="faq-item">
+          <summary>E se eu não gostar?</summary>
+          <p>Você tem garantia incondicional de 7 dias. Se sentir que o material não ajudou na sua rotina, basta solicitar o reembolso integral com um clique.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Qual a diferença para os vídeos gratuitos do @cotocopositivo?</summary>
+          <p>Os vídeos dão a faísca diária; o Kit entrega a estrutura sequencial de 30 dias + os 7 áudios matinais sem anúncios para transformar inspiração em constância.</p>
+        </details>
       </div>
     </section>
 
-    <section class="glass-card" id="day-detail-card" style="margin-bottom: 24px; border-color: rgba(0, 240, 255, 0.35);">
-      <p class="section-subtitle">Selecione um dia na grade abaixo para iniciar sua micro-reflexão.</p>
-    </section>
-
-    <section class="glass-card">
-      <h2 class="section-title" style="font-size: 1.25rem;">Grade Interativa dos 30 Dias</h2>
-      <div class="days-30-grid" id="days-30-grid"></div>
-    </section>
+    <footer class="footer-note">
+      <span>@cotocopositivo • Clareza Mental & Hábitos Práticos</span>
+      <div>
+        <a href="/">Portal</a> · <a href="/wrapped">Wrapped</a> · <a href="/perguntas">Perguntas</a>
+      </div>
+    </footer>
   </main>
 
-  <footer class="footer">
-    <p>🌿 <strong>@cotocopositivo</strong> • Desafio 30 Dias de Ponto de Vista</p>
-    <div class="footer-nav">
-      <a href="index.html">Início</a>
-      <a href="biblioteca.html">Biblioteca</a>
-      <a href="certificado.html">Certificado</a>
-      <a href="sobre.html">Sobre & Mídia Kit</a>
-    </div>
-  </footer>
-
-  <script src="js/app.js"></script>
+  <script src="/config/funnel-config.js"></script>
   <script>
-    document.addEventListener('DOMContentLoaded', () => {
-      const STORAGE_KEY = 'cotoco_desafio_30d';
-      const CHALLENGES = [
-        ['O Filtro da Atenção', 'Aquilo que você procura no seu dia é exatamente o que seu cérebro aprende a encontrar.', 'Anote 3 coisas boas que normalmente passariam despercebidas hoje.'],
-        ['Pausa Antes da Reação', 'Entre o estímulo e a resposta existe um espaço. É nesse espaço que mora sua liberdade.', 'Antes de responder a algo irritante hoje, conte 4 segundos inspirando.'],
-        ['Troca de Lente', 'Um obstáculo pode ser visto como bloqueio ou como dado de calibração.', 'Reescreva um problema atual começando com: "Isso está me ensinando a...".'],
-        ['Micro-Vitória Visível', 'O cérebro precisa ver progresso para liberar dopamina limpa e manter a motivação.', 'Divida uma tarefa adiada em um passo de apenas 2 minutos e faça agora.'],
-        ['Gratidão Específica', 'Gratidão genérica vira hábito vazio; gratidão específica cria novas conexões neurais.', 'Agradeça a alguém hoje citando exatamente o gesto que fez diferença.'],
-        ['Silêncio Digital', 'O excesso de ruído rouba sua capacidade de ouvir a própria intuição.', 'Fique 15 minutos hoje sem celular, apenas observando o ambiente.'],
-        ['Curiosidade no Lugar do Julgamento', 'Julgar fecha portas; perguntar abre caminhos de aprendizado.', 'Substitua uma crítica mental por uma pergunta curiosa: "Por que será que funciona assim?".'],
-        ['O Poder do Ainda', 'Dizer "não consigo" fecha o circuito; dizer "ainda não domino" ativa a neuroplasticidade.', 'Adicione a palavra "ainda" a uma habilidade que você quer desenvolver.'],
-        ['Visão de Drone', 'De perto, todo problema parece gigante. Do alto, ele é apenas parte do mapa.', 'Imagine como você verá a preocupação de hoje daqui a 6 meses.'],
-        ['Energia do Ambiente', 'Seu ambiente molda seus hábitos mais rápido do que sua força de vontade.', 'Organize apenas uma superfície (mesa ou criado-mudo) para gerar clareza visual.'],
-        ['Escuta Ativa', 'Ouvir para responder gera tensão; ouvir para compreender gera conexão.', 'Na próxima conversa, espere a pessoa terminar sem formular sua resposta antes.'],
-        ['Comparação Saudável', 'Compare seu hoje apenas com o seu ontem, nunca com os bastidores editados de outro.', 'Liste 1 evolução sua nos últimos 30 dias, por menor que pareça.'],
-        ['Erro como Protótipo', 'Na engenharia e na vida, o primeiro rascunho serve para revelar o que ajustar.', 'Encare um erro recente como versão 1.0 e defina o ajuste da versão 2.0.'],
-        ['Luz Natural Primeiro', 'A luz solar matinal regula seu relógio biológico e estabiliza o humor.', 'Exponha-se à luz natural por 5 minutos antes de abrir redes sociais.'],
-        ['Generosidade Anônima', 'Fazer o bem sem esperar retorno ativa circuitos profundos de bem-estar.', 'Faça um pequeno gesto gentil hoje sem contar para ninguém.'],
-        ['Menos Urgência, Mais Direção', 'Velocidade sem direção apenas acelera o cansaço.', 'Escolha uma única prioridade inegociável para hoje e proteja 30 minutos para ela.'],
-        ['Respiração Âncora', 'Quando a mente corre para o futuro, o corpo é a âncora para o agora.', 'Faça 3 ciclos de respiração 4-4-6 ao trocar de atividade.'],
-        ['Reenquadramento do Não', 'Um "não" recebido muitas vezes é proteção de energia para o "sim" certo.', 'Identifique um limite saudável que você precisa dizer esta semana.'],
-        ['Aprendiz Eterno', 'Quem se mantém curioso não envelhece emocionalmente.', 'Aprenda 1 conceito novo hoje em 5 minutos e explique-o em 1 frase simples.'],
-        ['Desapego do Perfeccionismo', 'Feito com carinho vale mais do que perfeito na gaveta.', 'Publique, envie ou conclua algo que estava segurando por medo de crítica.'],
-        ['Nutrição Mental', 'Você se torna aquilo que consome repetidamente nas telas.', 'Substitua 10 minutos de notícias pesadas por um livro ou episódio positivo.'],
-        ['Corpo em Movimento', 'Movimentar o corpo desbloqueia pensamentos estagnados.', 'Faça uma caminhada de 10 minutos ou alongue ombros e pescoço agora.'],
-        ['Perdão Prático', 'Guardar ressentimento é carregar peso extra numa subida longa.', 'Solte mentalmente uma pequena frustração desta semana e siga leve.'],
-        ['Pergunta Poderosa', 'A qualidade da sua vida reflete a qualidade das perguntas que você se faz.', 'Pergunte-se hoje: "O que posso tornar mais simples neste momento?".'],
-        ['Celebração Consciente', 'Não espere a linha de chegada para reconhecer seu esforço.', 'Comemore em voz alta uma tarefa concluída hoje.'],
-        ['Empatia com o Seu Ritmo', 'Cada estação tem sua velocidade; descansar também é parte da colheita.', 'Respeite seu limite de sono e desconecte-se 30 minutos antes de dormir.'],
-        ['Semente no Futuro', 'Pequenas ações de hoje são presentes para o seu eu de amanhã.', 'Deixe algo preparado hoje à noite (roupa, água ou anotação) para facilitar sua manhã.'],
-        ['Ponto de Vista do Outro', 'Entender a história alivia julgamentos automáticos.', 'Diante de alguém difícil hoje, imagine que batalha invisível essa pessoa pode estar enfrentando.'],
-        ['Síntese de Sabedoria', 'Conhecimento vira sabedoria quando se transforma em atitude simples.', 'Escolha os 2 exercícios favoritos deste desafio para manter na sua rotina fixa.'],
-        ['Mestre do Ponto de Vista', 'Você não controla tudo o que acontece, mas sempre escolhe a lente com que enxerga.', 'Compartilhe sua maior virada de chave destes 30 dias com alguém especial!']
-      ];
-
-      let completed = JSON.parse(localStorage.getItem(STORAGE_KEY) || '[]');
-      let selectedDay = completed.length < 30 ? completed.length + 1 : 1;
-
-      const gridEl = document.getElementById('days-30-grid');
-      const detailEl = document.getElementById('day-detail-card');
-      const pillEl = document.getElementById('desafio-progress-pill');
-      const barEl = document.getElementById('desafio-progress-bar');
-
-      const updateHeader = () => {
-        pillEl.textContent = `${completed.length} / 30 dias`;
-        barEl.style.width = `${Math.round((completed.length / 30) * 100)}%`;
-      };
-
-      const renderDetail = (dayNum) => {
-        selectedDay = dayNum;
-        const [title, reflection, exercise] = CHALLENGES[dayNum - 1];
-        const isDone = completed.includes(dayNum);
-        const shareMsg = `🌟 Concluí o Dia ${dayNum}/30 do Desafio "O Poder do Ponto de Vista" no @cotocopositivo: "${title}"! Acesse: ${window.location.href}`;
-
-        detailEl.innerHTML = `
-          <div class="ep-meta-row">
-            <span class="badge badge-gold">DIA ${String(dayNum).padStart(2, '0')} / 30</span>
-            <span class="badge ${isDone ? 'badge-emerald' : ''}">${isDone ? '✓ Concluído' : '⏳ Disponível'}</span>
-          </div>
-          <h2 style="font-size:1.35rem;margin:8px 0 12px;">${escapeHtml(title)}</h2>
-          <div class="level-box" style="margin-bottom:12px;">
-            <h4 style="color:var(--cyan);">⏱️ Micro-Reflexão de 1 Minuto</h4>
-            <p>${escapeHtml(reflection)}</p>
-          </div>
-          <div class="level-box sabio" style="margin-bottom:16px;">
-            <h4 style="color:var(--emerald);">🛠️ Exercício Prático de Mudança de Perspectiva</h4>
-            <p>${escapeHtml(exercise)}</p>
-          </div>
-          <div class="card-actions-row">
-            <button class="btn ${isDone ? 'btn-ghost' : 'btn-emerald'} btn-sm" id="complete-day-btn" ${isDone ? 'disabled' : ''}>
-              ${isDone ? '✓ Dia já concluído' : '✓ Concluir Dia (+10 pts)'}
-            </button>
-            <a href="https://api.whatsapp.com/send?text=${encodeURIComponent(shareMsg)}" target="_blank" rel="noopener" class="btn btn-gold btn-sm">
-              💬 Compartilhar Conquista
-            </a>
-          </div>
-        `;
-
-        document.getElementById('complete-day-btn')?.addEventListener('click', () => {
-          if (!completed.includes(dayNum)) {
-            completed.push(dayNum);
-            localStorage.setItem(STORAGE_KEY, JSON.stringify(completed));
-            awardXpPoints(10, `Desafio Dia ${dayNum}`);
-            updateHeader();
-            renderGrid();
-            renderDetail(dayNum);
-          }
-        });
-      };
-
-      const renderGrid = () => {
-        gridEl.innerHTML = CHALLENGES.map(([title], idx) => {
-          const dayNum = idx + 1;
-          const isDone = completed.includes(dayNum);
-          const isActive = dayNum === selectedDay;
-          return `
-            <button type="button" class="day-tile ${isDone ? 'done' : ''} ${isActive ? 'active-day' : ''}" data-day="${dayNum}">
-              <span class="day-tile-num">${isDone ? '✓ ' : ''}${String(dayNum).padStart(2, '0')}</span>
-              <span class="day-tile-tag">${escapeHtml(title.slice(0, 18))}</span>
-            </button>
-          `;
-        }).join('');
-
-        gridEl.querySelectorAll('[data-day]').forEach((btn) => {
-          btn.addEventListener('click', () => {
-            const d = Number(btn.getAttribute('data-day'));
-            renderDetail(d);
-            renderGrid();
-          });
-        });
-      };
-
-      updateHeader();
-      renderDetail(selectedDay);
-      renderGrid();
+    document.addEventListener('DOMContentLoaded', function () {
+      if (window.COTOCO_FUNNEL && typeof window.COTOCO_FUNNEL.bindCheckoutLinks === 'function') {
+        window.COTOCO_FUNNEL.bindCheckoutLinks('desafio_sales_page');
+      }
     });
   </script>
 </body>

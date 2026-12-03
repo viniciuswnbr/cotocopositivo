@@ -100,7 +100,7 @@
     var isStories = state.format === 'stories';
     var padX = 88;
     var contentW = W - padX * 2;
-    var fontStack = 'Inter, system-ui, -apple-system, BlinkMacSystemFont, sans-serif';
+    var fontStack = "'Plus Jakarta Sans', system-ui, -apple-system, BlinkMacSystemFont, sans-serif";
 
     // Fundo branco puro obrigatório (#FFFFFF)
     ctx.fillStyle = PALETTE.bg;
@@ -373,6 +373,36 @@
       });
   }
 
+  function revealTripwireOffer() {
+    var card = getEl('tripwire-offer');
+    if (!card) return;
+    var checkoutBtn = getEl('tripwire-checkout-btn');
+    if (checkoutBtn) {
+      var checkoutUrl =
+        typeof window.COTOCO_FUNNEL !== 'undefined' &&
+        typeof window.COTOCO_FUNNEL.buildCheckoutUrl === 'function'
+          ? window.COTOCO_FUNNEL.buildCheckoutUrl({
+              defaults: {
+                utm_source: 'cotocopositivo',
+                utm_medium: 'wrapped_post_download',
+                utm_campaign: 'desafio_30_dias'
+              }
+            })
+          : '/desafio-30-dias';
+      checkoutBtn.setAttribute('href', checkoutUrl);
+    }
+
+    if (card.hasAttribute('hidden')) {
+      card.removeAttribute('hidden');
+      requestAnimationFrame(function () {
+        card.classList.add('is-visible');
+      });
+      setTimeout(function () {
+        card.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+      }, 180);
+    }
+  }
+
   function downloadCard() {
     var canvas = getEl('wrapped-canvas');
     if (!canvas) return;
@@ -394,6 +424,8 @@
       canvas.toBlob(function (blob) {
         if (!blob) {
           triggerLink(canvas.toDataURL('image/png'));
+          setStatus('Cartão salvo em PNG (' + FORMATS[state.format].label + ')!');
+          revealTripwireOffer();
           return;
         }
         var url = URL.createObjectURL(blob);
@@ -402,10 +434,12 @@
           URL.revokeObjectURL(url);
         }, 2000);
         setStatus('Cartão salvo em PNG (' + FORMATS[state.format].label + ')!');
+        revealTripwireOffer();
       }, 'image/png');
     } else {
       triggerLink(canvas.toDataURL('image/png'));
       setStatus('Cartão salvo em PNG!');
+      revealTripwireOffer();
     }
   }
 
