@@ -16,3 +16,6 @@ npm-debug.log*
 # IDEs
 .vscode/
 .idea/
+
+# Produtos Pagos (não expor no repositório/Vercel)
+produto/
