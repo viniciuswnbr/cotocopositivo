@@ -16,6 +16,7 @@
 - [Desafio 30 Dias de Clareza Mental](https://cotocopositivo.vercel.app/desafio-30-dias): Kit com Planner PDF 30 dias imprimível + 7 áudios matinais guiados de 5 minutos.
 - [Termômetro de Clareza Mental (60s)](https://cotocopositivo.vercel.app/diagnostico-mental): Quiz interativo de 5 perguntas com diagnóstico instantâneo e card PNG 1080x1350 compartilhável.
 - [Amostra Grátis — Dia 01 Interativo](https://cotocopositivo.vercel.app/dia-1-gratis): Protocolo vivo do Dia 01 (Manhã, Tarde e Noite) salvo localmente no navegador + trilha dos 30 dias.
+- [Gerador de Hábito em 2 Minutos (7 Dias)](https://cotocopositivo.vercel.app/gerador-de-habito): Ferramenta gratuita para definir 1 hábito âncora, horário gatilho e micro-versão de 2 minutos, com tracker de 7 dias em `localStorage` e cartão PNG via Canvas API.
 - [Perguntas Práticas (FAQ SEO)](https://cotocopositivo.vercel.app/perguntas): Respostas diretas sobre rotina matinal, procrastinação, sono, gratidão, estoicismo e foco em casa.
 - [Confirmação do Desafio 30 Dias](https://cotocopositivo.vercel.app/obrigado-desafio): Página pós-compra com instruções de acesso ao kit e próximo degrau da jornada.
 - [Ferramentas & Jogos](https://cotocopositivo.vercel.app/jogos): Jogos cognitivos e ferramentas de treino positivo.

@@ -73,6 +73,12 @@
     <priority>0.95</priority>
   </url>
   <url>
+    <loc>https://cotocopositivo.vercel.app/gerador-de-habito</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
+  </url>
+  <url>
     <loc>https://cotocopositivo.vercel.app/como-parar-de-procrastinar</loc>
     <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
