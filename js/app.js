@@ -159,8 +159,6 @@ async function loadPortalData() {
     const data = await res.json();
     episodesCache = Array.isArray(data.episodios) ? data.episodios : [];
 
-    renderImpactThermometer(data, episodesCache);
-
     if (featuredContainer && gridContainer && filterBar) {
       if (episodesCache.length === 0) {
         featuredContainer.innerHTML = '<p class="section-subtitle">Nenhum episódio publicado ainda.</p>';
@@ -188,60 +186,6 @@ async function loadPortalData() {
     if (featuredContainer) featuredContainer.innerHTML = fallbackHtml;
     if (libraryGrid) libraryGrid.innerHTML = fallbackHtml;
   }
-}
-
-/* ==========================================================================
-   Termômetro de Impacto Positivo
-   ========================================================================== */
-function renderImpactThermometer(data, episodes) {
-  const epCountEl = document.getElementById('impact-episodes-count');
-  const booksCountEl = document.getElementById('impact-books-count');
-  const minCountEl = document.getElementById('impact-minutes-count');
-  const barFillEl = document.getElementById('impact-bar-fill');
-  const updatedEl = document.getElementById('impact-updated-at');
-
-  if (!epCountEl || !booksCountEl || !minCountEl) return;
-
-  const totalEpisodes = episodes.length;
-  const uniqueBooks = new Set(
-    episodes.map((e) => e.livro_apoio && e.livro_apoio.titulo).filter(Boolean)
-  ).size;
-
-  const totalSeconds = episodes.reduce((acc, ep) => acc + parseDurationToSeconds(ep.duracao), 0);
-  const totalMinutes = Math.max(1, Math.round(totalSeconds / 60));
-
-  animateCounter(epCountEl, totalEpisodes, 750);
-  animateCounter(booksCountEl, uniqueBooks, 850);
-  animateCounter(minCountEl, totalMinutes, 1000);
-
-  if (updatedEl && data.atualizado_em) {
-    updatedEl.textContent = `Atualizado em ${data.atualizado_em}`;
-  }
-  if (barFillEl) {
-    requestAnimationFrame(() => {
-      barFillEl.style.width = `${Math.min(100, Math.max(35, totalEpisodes * 20))}%`;
-    });
-  }
-}
-
-function parseDurationToSeconds(dur) {
-  if (!dur || typeof dur !== 'string') return 480;
-  const parts = dur.split(':').map(Number);
-  if (parts.length === 2 && !Number.isNaN(parts[0]) && !Number.isNaN(parts[1])) {
-    return parts[0] * 60 + parts[1];
-  }
-  return 480;
-}
-
-function animateCounter(el, target, duration) {
-  const start = performance.now();
-  const step = (now) => {
-    const progress = Math.min(1, (now - start) / duration);
-    const eased = 1 - Math.pow(1 - progress, 3);
-    el.textContent = String(Math.round(target * eased));
-    if (progress < 1) requestAnimationFrame(step);
-  };
-  requestAnimationFrame(step);
 }
 
 /* ==========================================================================
