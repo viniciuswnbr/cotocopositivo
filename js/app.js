@@ -203,6 +203,7 @@ async function loadPortalData() {
       renderLibraryShelf(libraryGrid, episodesCache);
     }
   } catch (err) {
+    console.error('Erro ao carregar portal IA Explica:', err);
     const fallbackHtml = `
       <div class="glass-card-subtle">
         <p style="color: var(--gold); font-weight: 700;">Não foi possível carregar os dados de <code>public/data/ia-explica/index.json</code>.</p>
@@ -321,7 +322,11 @@ async function renderFeaturedEpisode(container, ep) {
 
 function buildReaderBlocks(ep, detailed) {
   if (detailed && Array.isArray(detailed.roteiro_teleprompter) && detailed.roteiro_teleprompter.length > 0) {
-    return detailed.roteiro_teleprompter;
+    return detailed.roteiro_teleprompter.map((item, idx) =>
+      typeof item === 'string'
+        ? { bloco: `BLOCO ${String(idx + 1).padStart(2, '0')}`, tempo_seg: idx * 7, fala: item }
+        : item
+    );
   }
   const niveis = (detailed && detailed.niveis) || ep.niveis || {};
   const ini = typeof niveis.iniciante === 'object' ? niveis.iniciante.texto : niveis.iniciante;
@@ -644,7 +649,7 @@ function renderQuizSection(container, ep, detailed) {
           <div class="quiz-question-card" data-q="${qIdx}">
             <div style="font-weight: 700; font-size: 0.94rem;">${qIdx + 1}. ${escapeHtml(q.pergunta)}</div>
             <div class="quiz-options">
-              ${q.opcoes
+              ${(Array.isArray(q.opcoes) ? q.opcoes : Array.isArray(q.alternativas) ? q.alternativas : [])
                 .map(
                   (opt, oIdx) =>
                     `<button class="quiz-option" data-q="${qIdx}" data-opt="${oIdx}">${escapeHtml(opt)}</button>`
@@ -676,12 +681,13 @@ function renderQuizSection(container, ep, detailed) {
       state.answered += 1;
 
       const qData = questions[qIdx];
-      const isRight = optIdx === qData.correta;
+      const correctIdx = typeof qData.correta === 'number' ? qData.correta : qData.resposta_correta;
+      const isRight = optIdx === correctIdx;
       if (isRight) state.correct += 1;
 
       qCard.querySelectorAll('.quiz-option').forEach((b, idx) => {
         b.disabled = true;
-        if (idx === qData.correta) b.classList.add('correct');
+        if (idx === correctIdx) b.classList.add('correct');
         else if (idx === optIdx && !isRight) b.classList.add('wrong');
       });
 
@@ -1703,7 +1709,18 @@ function initBookClubPoll() {
    ========================================================================== */
 function getCounterfactualData(ep, detailed) {
   const cf = (detailed && detailed.counterfactual) || ep.counterfactual;
-  if (cf && cf.sem && cf.com) return cf;
+  if (cf) {
+    const sem = cf.sem || cf.without_invention;
+    const com = cf.com || cf.with_invention;
+    if (sem && com) {
+      return {
+        titulo_sem: cf.titulo_sem || 'O Mundo Sem Essa Invenção',
+        sem,
+        titulo_com: cf.titulo_com || 'O Impacto Real Alcançado',
+        com
+      };
+    }
+  }
   return {
     titulo_sem: 'O Mundo Sem Essa Invenção',
     sem: `Sem os princípios de ${ep.tema || 'neurociência aplicada'} deste episódio, dependeríamos apenas de tentativa e erro, com maior desgaste emocional e sobrecarga mental.`,
@@ -1781,12 +1798,12 @@ function initCounterfactualControls(scopeEl) {
 function getCardData(ep) {
   const card = ep.collector_card || {};
   return {
-    nome: card.nome || `Guardião EP #${String(ep.numero).padStart(3, '0')}`,
-    inventor: card.inventor || (ep.livro_apoio && ep.livro_apoio.autor) || '@cotocopositivo',
-    raridade: card.raridade || 'Rara',
-    criatividade: Number(card.criatividade || 88),
-    persistencia: Number(card.persistencia || 90),
-    impacto_social: Number(card.impacto_social || 92)
+    nome: card.nome || card.inventor_name || `Guardião EP #${String(ep.numero).padStart(3, '0')}`,
+    inventor: card.inventor || card.inventor_name || (ep.livro_apoio && ep.livro_apoio.autor) || '@cotocopositivo',
+    raridade: card.raridade || card.rarity || 'Rara',
+    criatividade: Number(card.criatividade ?? card.creativity ?? 88),
+    persistencia: Number(card.persistencia ?? card.persistence ?? 90),
+    impacto_social: Number(card.impacto_social ?? card.social_impact ?? 92)
   };
 }
 

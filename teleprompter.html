@@ -171,7 +171,11 @@
 
       let blocks = [];
       if (detail && Array.isArray(detail.roteiro_teleprompter)) {
-        blocks = detail.roteiro_teleprompter;
+        blocks = detail.roteiro_teleprompter.map((item, idx) =>
+          typeof item === 'string'
+            ? { bloco: `BLOCO ${String(idx + 1).padStart(2, '0')}`, fala: item }
+            : item
+        );
       } else {
         const n = ep.niveis || {};
         blocks = [
