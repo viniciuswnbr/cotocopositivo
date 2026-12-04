@@ -1,0 +1,522 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Termômetro de Clareza Mental em 60s | @cotocopositivo</title>
+  <meta name="description" content="Faça o diagnóstico gratuito de clareza mental em 60 segundos: descubra seu nível de foco, sobrecarga e receba um card compartilhável com micro-ação imediata.">
+  <meta name="theme-color" content="#FFFFFF">
+  <link rel="canonical" href="https://cotocopositivo.vercel.app/diagnostico-mental">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="CotocoPositivo">
+  <meta property="og:title" content="Termômetro de Clareza Mental em 60s — @cotocopositivo">
+  <meta property="og:description" content="5 perguntas rápidas para medir foco, sobrecarga de notificações, sono e prioridades — com card PNG compartilhável.">
+  <meta property="og:url" content="https://cotocopositivo.vercel.app/diagnostico-mental">
+  <meta property="og:image" content="https://cotocopositivo.vercel.app/assets/thumbs/ep_056.webp">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/assets/icons/icon-mascot.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #FFFFFF;
+      --deep: #082F49;
+      --accent: #0284C7;
+      --border: rgba(8, 47, 73, 0.14);
+      --tint: rgba(2, 132, 199, 0.06);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      background: var(--bg);
+      color: var(--deep);
+      font-family: 'Plus Jakarta Sans', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .topbar {
+      border-bottom: 1px solid var(--border);
+      background: var(--bg);
+      position: sticky;
+      top: 0;
+      z-index: 20;
+    }
+
+    .topbar-inner {
+      max-width: 920px;
+      margin: 0 auto;
+      padding: 14px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      color: var(--deep);
+      font-weight: 800;
+      font-size: 1rem;
+      letter-spacing: -0.02em;
+    }
+
+    .brand-pill {
+      font-size: 0.7rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      padding: 3px 9px;
+      border-radius: 999px;
+      border: 1px solid var(--accent);
+      color: var(--accent);
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 16px;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      color: var(--accent);
+      font-weight: 600;
+      font-size: 0.9rem;
+    }
+
+    .nav-links a:hover { text-decoration: underline; }
+
+    .page {
+      max-width: 920px;
+      margin: 0 auto;
+      padding: 32px 20px 64px;
+    }
+
+    .eyebrow {
+      display: inline-block;
+      font-size: 0.75rem;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--accent);
+      background: var(--tint);
+      border: 1px solid rgba(2, 132, 199, 0.25);
+      padding: 5px 12px;
+      border-radius: 999px;
+      margin-bottom: 14px;
+    }
+
+    h1 {
+      font-size: clamp(1.85rem, 4vw, 2.65rem);
+      font-weight: 800;
+      letter-spacing: -0.03em;
+      line-height: 1.15;
+      margin-bottom: 12px;
+    }
+
+    .lead {
+      font-size: 1.05rem;
+      opacity: 0.85;
+      max-width: 680px;
+      margin-bottom: 24px;
+    }
+
+    .progress-wrap {
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 14px 18px;
+      margin-bottom: 24px;
+      background: var(--bg);
+    }
+
+    .progress-head {
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.85rem;
+      font-weight: 700;
+      margin-bottom: 8px;
+    }
+
+    .progress-track {
+      height: 8px;
+      border-radius: 999px;
+      background: rgba(8, 47, 73, 0.09);
+      overflow: hidden;
+    }
+
+    .progress-fill {
+      height: 100%;
+      width: 0%;
+      background: var(--accent);
+      transition: width 0.25s ease;
+    }
+
+    .questions-stack {
+      display: grid;
+      gap: 18px;
+    }
+
+    .question-card {
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 20px;
+      background: var(--bg);
+    }
+
+    .question-topic {
+      font-size: 0.78rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--accent);
+      padding: 0 4px;
+    }
+
+    .question-text {
+      font-size: 1.05rem;
+      font-weight: 700;
+      margin: 8px 0 14px;
+      line-height: 1.4;
+    }
+
+    .options-list {
+      display: grid;
+      gap: 10px;
+    }
+
+    .option-btn {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      width: 100%;
+      text-align: left;
+      padding: 13px 16px;
+      border-radius: 12px;
+      border: 1.5px solid var(--border);
+      background: var(--bg);
+      color: var(--deep);
+      font-family: inherit;
+      font-size: 0.95rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: border-color 0.15s ease, background 0.15s ease;
+    }
+
+    .option-btn:hover {
+      border-color: var(--accent);
+      background: var(--tint);
+    }
+
+    .option-btn.selected {
+      border-color: var(--accent);
+      background: var(--tint);
+      box-shadow: inset 0 0 0 1px var(--accent);
+    }
+
+    .option-dot {
+      width: 18px;
+      height: 18px;
+      border-radius: 50%;
+      border: 2px solid rgba(8, 47, 73, 0.35);
+      flex-shrink: 0;
+      position: relative;
+    }
+
+    .option-btn.selected .option-dot {
+      border-color: var(--accent);
+      background: var(--accent);
+      box-shadow: inset 0 0 0 3px #FFFFFF;
+    }
+
+    .submit-row {
+      margin-top: 24px;
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 15px 26px;
+      border-radius: 12px;
+      border: none;
+      background: var(--accent);
+      color: #FFFFFF;
+      font-family: inherit;
+      font-size: 1rem;
+      font-weight: 800;
+      cursor: pointer;
+      text-decoration: none;
+      transition: transform 0.15s ease, background 0.15s ease;
+    }
+
+    .btn-primary:hover:not(:disabled) {
+      background: #0369A1;
+      transform: translateY(-1px);
+    }
+
+    .btn-primary:disabled {
+      opacity: 0.45;
+      cursor: not-allowed;
+    }
+
+    .btn-secondary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 13px 20px;
+      border-radius: 12px;
+      border: 1.5px solid var(--border);
+      background: var(--bg);
+      color: var(--deep);
+      font-family: inherit;
+      font-size: 0.94rem;
+      font-weight: 700;
+      cursor: pointer;
+      text-decoration: none;
+    }
+
+    .btn-secondary:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+
+    .result-section {
+      margin-top: 36px;
+      border: 2px solid var(--accent);
+      border-radius: 20px;
+      padding: 28px 24px;
+      background: var(--bg);
+    }
+
+    .result-grid {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 28px;
+      align-items: start;
+      margin-top: 14px;
+    }
+
+    @media (max-width: 780px) {
+      .result-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .result-title {
+      font-size: clamp(1.45rem, 3vw, 2rem);
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      margin: 8px 0 12px;
+    }
+
+    .result-summary {
+      font-size: 1rem;
+      opacity: 0.88;
+      margin-bottom: 18px;
+    }
+
+    .micro-box {
+      border-radius: 14px;
+      padding: 16px 18px;
+      background: var(--tint);
+      border: 1px solid rgba(2, 132, 199, 0.28);
+      font-weight: 700;
+      font-size: 0.96rem;
+      margin-bottom: 22px;
+    }
+
+    .cta-box {
+      border-radius: 16px;
+      padding: 20px;
+      background: var(--deep);
+      color: #FFFFFF;
+    }
+
+    .cta-box h3 {
+      font-size: 1.12rem;
+      font-weight: 800;
+      margin-bottom: 6px;
+    }
+
+    .cta-box p {
+      font-size: 0.9rem;
+      opacity: 0.84;
+      margin-bottom: 16px;
+    }
+
+    .btn-cta-light {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 100%;
+      padding: 15px 20px;
+      border-radius: 12px;
+      background: var(--accent);
+      color: #FFFFFF;
+      font-weight: 800;
+      font-size: 0.98rem;
+      text-decoration: none;
+      text-align: center;
+    }
+
+    .btn-cta-light:hover { background: #0369A1; }
+
+    .cta-sub-link {
+      display: block;
+      text-align: center;
+      margin-top: 12px;
+      color: #BAE6FD;
+      font-size: 0.86rem;
+      font-weight: 600;
+      text-decoration: none;
+    }
+
+    .cta-sub-link:hover { text-decoration: underline; }
+
+    .canvas-preview-wrap {
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 12px;
+      background: #F8FAFC;
+      text-align: center;
+    }
+
+    .canvas-preview-wrap canvas {
+      width: 100%;
+      max-width: 320px;
+      height: auto;
+      border-radius: 10px;
+      display: block;
+      margin: 0 auto 12px;
+      box-shadow: 0 8px 24px rgba(8, 47, 73, 0.08);
+    }
+
+    .action-row {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+
+    .footer-note {
+      margin-top: 44px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+      font-size: 0.84rem;
+      opacity: 0.78;
+    }
+
+    .footer-note a {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    .footer-note a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a href="/" class="brand">
+        <span>@cotocopositivo</span>
+        <span class="brand-pill">Termômetro 60s</span>
+      </a>
+      <nav class="nav-links" aria-label="Navegação rápida">
+        <a href="/dia-1-gratis">Dia 01 Grátis</a>
+        <a href="/desafio-30-dias">Desafio 30 Dias</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="page">
+    <section>
+      <span class="eyebrow">Diagnóstico Rápido • 5 Perguntas</span>
+      <h1>Termômetro de Clareza Mental em 60 Segundos</h1>
+      <p class="lead">
+        Responda com honestidade sobre foco, notificações, sono, procrastinação e prioridades. Ao final, receba seu diagnóstico imediato e baixe um card limpo para acompanhar sua evolução.
+      </p>
+    </section>
+
+    <section aria-label="Questionário de Clareza Mental">
+      <div class="progress-wrap">
+        <div class="progress-head">
+          <span>Progresso do diagnóstico</span>
+          <span id="diag-progress-label">0 de 5 respondidas</span>
+        </div>
+        <div class="progress-track">
+          <div class="progress-fill" id="diag-progress-fill"></div>
+        </div>
+      </div>
+
+      <div class="questions-stack" id="diag-questions"></div>
+
+      <div class="submit-row">
+        <button type="button" id="diag-submit-btn" class="btn-primary" disabled>
+          🧭 Ver Meu Diagnóstico Agora
+        </button>
+        <a href="/dia-1-gratis" class="btn-secondary">⚡ Ou testar o Dia 01 Grátis</a>
+      </div>
+    </section>
+
+    <section id="diag-result" class="result-section" hidden aria-live="polite">
+      <span class="eyebrow" id="result-badge">RESULTADO</span>
+      <div class="result-grid">
+        <div>
+          <h2 class="result-title" id="result-title">Seu Diagnóstico</h2>
+          <p class="result-summary" id="result-summary"></p>
+          <div class="micro-box" id="result-micro"></div>
+
+          <div class="cta-box">
+            <h3>Quer sair do diagnóstico para a prática em 5 min/dia?</h3>
+            <p>O protocolo completo entrega o Planner PDF 30 Dias imprimível + 7 áudios matinais guiados para blindar sua atenção.</p>
+            <a href="https://pay.hotmart.com/L108783003K?off=tjxbvq00&utm_source=diagnostico_mental" id="result-checkout-cta" class="btn-cta-light" target="_blank" rel="noopener">
+              Iniciar Meu Desafio 30 Dias Agora (R$ 19,90)
+            </a>
+            <a href="/dia-1-gratis" class="cta-sub-link">Prefere testar antes? Experimentar o Dia 01 Grátis →</a>
+          </div>
+        </div>
+
+        <div class="canvas-preview-wrap">
+          <canvas id="diag-canvas" width="1080" height="1350" aria-label="Card de diagnóstico compartilhável"></canvas>
+          <div class="action-row">
+            <button type="button" id="diag-download-btn" class="btn-primary">
+              📥 Baixar Meu Card de Diagnóstico
+            </button>
+            <button type="button" id="diag-reset-btn" class="btn-secondary">
+              Refazer teste
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer-note">
+      <span>@cotocopositivo • Termômetro de Clareza Mental</span>
+      <div>
+        <a href="/">Portal</a> · <a href="/dia-1-gratis">Dia 01 Grátis</a> · <a href="/desafio-30-dias">Desafio 30 Dias</a> · <a href="/perguntas">Perguntas</a>
+      </div>
+    </footer>
+  </main>
+
+  <script src="/config/funnel-config.js"></script>
+  <script src="/js/diagnostico-mental.js"></script>
+</body>
+</html>

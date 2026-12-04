@@ -28,6 +28,18 @@
       ]
     },
     {
+      "source": "/diagnostico-mental",
+      "headers": [
+        { "key": "Cache-Control", "value": "public, max-age=0, must-revalidate" }
+      ]
+    },
+    {
+      "source": "/dia-1-gratis",
+      "headers": [
+        { "key": "Cache-Control", "value": "public, max-age=0, must-revalidate" }
+      ]
+    },
+    {
       "source": "/obrigado-desafio",
       "headers": [
         { "key": "X-Robots-Tag", "value": "noindex, nofollow" }
@@ -97,6 +109,30 @@
     {
       "source": "/retrospectiva",
       "destination": "/wrapped.html"
+    },
+    {
+      "source": "/como-parar-de-procrastinar",
+      "destination": "/guias/como-parar-de-procrastinar.html"
+    },
+    {
+      "source": "/rotina-matinal-5-minutos",
+      "destination": "/guias/rotina-matinal-5-minutos.html"
+    },
+    {
+      "source": "/controle-de-ansiedade-estoicismo",
+      "destination": "/guias/controle-de-ansiedade-estoicismo.html"
+    },
+    {
+      "source": "/como-ter-mais-foco-e-clareza-mental",
+      "destination": "/guias/como-ter-mais-foco-e-clareza-mental.html"
+    },
+    {
+      "source": "/como-dormir-melhor-sem-telas",
+      "destination": "/guias/como-dormir-melhor-sem-telas.html"
+    },
+    {
+      "source": "/habitos-atomicos-na-pratica",
+      "destination": "/guias/habitos-atomicos-na-pratica.html"
     }
   ],
   "redirects": [
