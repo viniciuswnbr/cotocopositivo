@@ -1,0 +1,95 @@
+{
+  "numero": 59,
+  "titulo": "Energia e Rádio Feitos de Sucata",
+  "tema": "Kelvin Doe (2012)",
+  "categoria": "Energia",
+  "estilo_visual": "01",
+  "voice_profile": "thalita",
+  "voice_id": "pt-BR-ThalitaMultilingualNeural",
+  "youtube_video_id": "Zw2jruUJcG0",
+  "youtube_url": "https://www.youtube.com/watch?v=Zw2jruUJcG0",
+  "data": "2026-12-04",
+  "duracao": "02:25",
+  "hook_metric": "15 ANOS DE IDADE",
+  "challenge_24h": "Reaproveite hoje um recurso que você já tem em casa ou no trabalho para resolver uma pendência antiga.",
+  "quiz_questions": [
+    {
+      "pergunta": "Com que idade Kelvin Doe chamou a atenção mundial ao construir seu próprio transmissor de rádio?",
+      "alternativas": [
+        "15 anos",
+        "22 anos",
+        "28 anos",
+        "35 anos"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "pergunta": "Onde Kelvin Doe encontrava os componentes para suas baterias e geradores?",
+      "alternativas": [
+        "Em laboratórios universitários europeus",
+        "Reaproveitando sucatas eletrônicas descartadas",
+        "Importando kits prontos pela internet",
+        "Em lojas especializadas de robótica"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "pergunta": "O que o livro O Poder do Hábito ensina sobre rotinas produtivas?",
+      "alternativas": [
+        "Hábitos dependem apenas de força de vontade extrema",
+        "Mudanças só funcionam se forem radicais",
+        "Todo hábito segue o ciclo de deixa, rotina e recompensa",
+        "Não é possível alterar hábitos antigos"
+      ],
+      "resposta_correta": 2
+    }
+  ],
+  "niveis": {
+    "iniciante": "O iniciante positivo diz: Pare de esperar a ferramenta perfeita e comece desmontando o que você já tem à mão.",
+    "sabio": "O sábio positivo afirma: A escassez de recursos força a criatividade técnica quando você foca no princípio físico básico.",
+    "mestre_positivo": "O mestre positivo conclui: Engenharia de verdade é servir a comunidade ao redor com autonomia, constância e propósito claro."
+  },
+  "counterfactual": {
+    "without_invention": "Seu bairro continuaria sem iluminação estável à noite e sem um canal comunitário de informação local.",
+    "with_invention": "Moradores passaram a ter energia para carregar aparelhos e ouvir notícias locais produzidas pela própria juventude."
+  },
+  "collector_card": {
+    "inventor_name": "Kelvin Doe",
+    "creativity": 97,
+    "persistence": 98,
+    "social_impact": 94,
+    "rarity": "Ouro"
+  },
+  "thumbnail_webp": "/assets/thumbs/ep_059.webp",
+  "livro_apoio": {
+    "titulo": "O Poder do Hábito",
+    "autor": "Charles Duhigg",
+    "editora": "Objetiva",
+    "plataforma": "Amazon",
+    "url": "https://www.amazon.com.br/s?k=O+Poder+do+Habito+Charles+Duhigg&utm_source=cotocopositivo&utm_medium=iaexplica"
+  },
+  "next_episode_teaser": "No próximo episódio, descubra como a física quântica pode impulsionar satélites sem combustível.",
+  "roteiro_teleprompter": [
+    "Em 2012, um jovem de Serra Leoa provou que a falta de dinheiro nunca trava quem domina a prática.",
+    "No bairro onde morava, a energia elétrica falhava quase todos os dias, deixando casas no escuro à noite.",
+    "Comprar baterias e geradores novos era 100% inviável para a realidade econômica da vizinhança local.",
+    "Sem iluminação ou comunicação acessível, estudantes perdiam horas preciosas de leitura e organização comunitária.",
+    "Kelvin Doe vasculhou sucatas eletrônicas e testou combinações de ácido, soda e placas metálicas para criar baterias artesanais.",
+    "Em seguida, montou um transmissor de rádio FM funcional usando sucata de televisores e rádios antigos.",
+    "Antes, a rua ficava isolada no escuro; depois, vizinhos carregavam celulares e ouviam a rádio comunitária local.",
+    "Vários testes queimaram componentes e geraram fumaça na bancada improvisada, mas Kelvin anotava cada ajuste.",
+    "Aos 15 anos, ele foi convidado para apresentar seu trabalho no MIT, inspirando engenheiros do mundo inteiro.",
+    "Sua história mostra que entender o funcionamento real das coisas vale mais do que ter o equipamento mais caro.",
+    "O iniciante positivo diz: Pare de esperar a ferramenta perfeita e comece desmontando o que você já tem à mão.",
+    "O sábio positivo afirma: A escassez de recursos força a criatividade técnica quando você foca no princípio físico básico.",
+    "O mestre positivo conclui: Engenharia de verdade é servir a comunidade ao redor com autonomia, constância e propósito claro.",
+    "Quando você entende os fundamentos, qualquer sucata se transforma em matéria-prima de solução.",
+    "Para transformar disciplina em resultado diário, indicamos O Poder do Hábito, de Charles Duhigg, pela Editora Objetiva.",
+    "Primeiro pilar: Identifique a deixa que dispara sua rotina improdutiva antes de tentar mudar o comportamento.",
+    "Segundo pilar: Substitua a rotina antiga mantendo a mesma recompensa final para consolidar novos hábitos.",
+    "Terceiro pilar: Pequenas vitórias diárias criam impulso psicológico capaz de destravar projetos complexos.",
+    "Quarto pilar: A repetição consistente transforma esforço consciente em execução automática e confiável.",
+    "O que hoje parece descarte ao seu redor pode ser exatamente a peça que faltava no seu próximo projeto.",
+    "Qual hábito prático de dez minutos por dia você pode iniciar hoje usando apenas o que já tem?"
+  ]
+}

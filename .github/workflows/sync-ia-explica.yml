@@ -1,0 +1,82 @@
+name: Sync IA Explica Episode
+
+on:
+  repository_dispatch:
+    types: [ia-explica-episode]
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Write episode JSON, update index.json and thumbnail
+        env:
+          PAYLOAD: ${{ toJson(github.event.client_payload) }}
+        run: |
+          node -e '
+            const fs = require("fs");
+            const path = require("path");
+            const payload = JSON.parse(process.env.PAYLOAD);
+            const dataDir = path.join("public", "data", "ia-explica");
+            fs.mkdirSync(dataDir, { recursive: true });
+
+            if (payload.arquivo && payload.episode) {
+              fs.writeFileSync(
+                path.join(dataDir, payload.arquivo),
+                JSON.stringify(payload.episode, null, 2) + "\n",
+                "utf8"
+              );
+            }
+
+            if (payload.summary) {
+              const indexPath = path.join(dataDir, "index.json");
+              const indexData = fs.existsSync(indexPath)
+                ? JSON.parse(fs.readFileSync(indexPath, "utf8"))
+                : { programa: "IA Explica", ecossistema: "@cotocopositivo", episodios: [] };
+
+              const list = Array.isArray(indexData.episodios) ? indexData.episodios : [];
+              const filtered = list.filter((e) => Number(e.numero) !== Number(payload.summary.numero));
+              filtered.unshift(payload.summary);
+              filtered.sort((a, b) => Number(b.numero) - Number(a.numero));
+
+              indexData.atualizado_em = payload.summary.data || new Date().toISOString().slice(0, 10);
+              indexData.episodios = filtered;
+              fs.writeFileSync(indexPath, JSON.stringify(indexData, null, 2) + "\n", "utf8");
+            }
+
+            if (payload.thumbnail_webp_path && payload.thumbnail_webp_base64) {
+              fs.mkdirSync(path.dirname(payload.thumbnail_webp_path), { recursive: true });
+              fs.writeFileSync(
+                payload.thumbnail_webp_path,
+                Buffer.from(payload.thumbnail_webp_base64, "base64")
+              );
+            }
+          '
+
+      - name: Update sitemap.xml
+        run: node scripts/update_sitemap.mjs
+
+      - name: Run funnel verification
+        run: node scripts/verify_funnel.mjs
+
+      - name: Commit and push
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add public/data/ia-explica/ public/assets/thumbs/ sitemap.xml
+          if git diff --staged --quiet; then
+            echo "No changes to commit."
+          else
+            git commit -m "chore(ia-explica): sync episode via repository_dispatch"
+            git push
+          fi

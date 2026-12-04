@@ -1,0 +1,95 @@
+{
+  "numero": 58,
+  "titulo": "Água Segura em 10 Segundos",
+  "tema": "Gitanjali Rao (2017)",
+  "categoria": "Água",
+  "estilo_visual": "01",
+  "voice_profile": "brian",
+  "voice_id": "en-US-BrianMultilingualNeural",
+  "youtube_video_id": "8gkZIoyspoc",
+  "youtube_url": "https://www.youtube.com/watch?v=8gkZIoyspoc",
+  "data": "2026-12-04",
+  "duracao": "02:23",
+  "hook_metric": "10 SEGUNDOS",
+  "challenge_24h": "Mapeie hoje um processo lento no seu trabalho e desenhe um teste rápido de até 5 minutos para validar melhorias.",
+  "quiz_questions": [
+    {
+      "pergunta": "Qual problema motivou Gitanjali Rao a criar o dispositivo Tethys em 2017?",
+      "alternativas": [
+        "Falta de energia elétrica em escolas",
+        "Contaminação por chumbo na água potável",
+        "Poluição sonora em grandes cidades",
+        "Desperdício de alimentos em mercados"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "pergunta": "Qual tecnologia principal o sensor Tethys utiliza para detectar chumbo?",
+      "alternativas": [
+        "Nanotubos de carbono conectados a um aplicativo",
+        "Filtros de areia e carvão ativado",
+        "Destilação térmica por energia solar",
+        "Reagentes químicos de laboratório pesado"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "pergunta": "Qual é a ideia central do livro Criatividade S.A. de Ed Catmull?",
+      "alternativas": [
+        "Evitar erros a qualquer custo",
+        "Trabalhar apenas de forma isolada",
+        "Construir ambientes seguros para testar e aprender rápido",
+        "Copiar fórmulas antigas sem questionar"
+      ],
+      "resposta_correta": 2
+    }
+  ],
+  "niveis": {
+    "iniciante": "O iniciante positivo diz: Observe um problema cotidiano que todos aceitam como normal e pergunte como medi-lo em segundos.",
+    "sabio": "O sábio positivo afirma: Prototipe com materiais acessíveis antes de buscar equipamentos caros ou estruturas complexas.",
+    "mestre_positivo": "O mestre positivo conclui: Quando a ciência sai do laboratório e cabe na palma da mão, comunidades inteiras ganham autonomia."
+  },
+  "counterfactual": {
+    "without_invention": "Famílias continuariam esperando semanas por laudos laboratoriais caros para saber se a água da torneira é segura.",
+    "with_invention": "Qualquer pessoa pode testar a presença de chumbo na água em poucos segundos usando um sensor portátil e celular."
+  },
+  "collector_card": {
+    "inventor_name": "Gitanjali Rao",
+    "creativity": 96,
+    "persistence": 94,
+    "social_impact": 97,
+    "rarity": "Diamante"
+  },
+  "thumbnail_webp": "/assets/thumbs/ep_058.webp",
+  "livro_apoio": {
+    "titulo": "Criatividade S.A.",
+    "autor": "Ed Catmull",
+    "editora": "Rocco",
+    "plataforma": "Amazon",
+    "url": "https://www.amazon.com.br/s?k=Criatividade+S.A.+Ed+Catmull&utm_source=cotocopositivo&utm_medium=iaexplica"
+  },
+  "next_episode_teaser": "No próximo episódio, veja como peças de sucata viraram uma estação de rádio e energia limpa.",
+  "roteiro_teleprompter": [
+    "Em 2017, uma estudante de onze anos decidiu resolver uma crise silenciosa de água contaminada.",
+    "Milhares de famílias precisavam saber se havia chumbo na torneira, mas os testes comuns eram lentos e caros.",
+    "Enviar amostras para análise levava duas semanas e custava caro demais para uso contínuo em casa.",
+    "Sem resposta rápida, escolas e moradores ficavam expostos ao risco antes mesmo de o laudo oficial chegar.",
+    "Gitanjali Rao pesquisou nanotecnologia e descobriu que nanotubos de carbono reagem instantaneamente ao chumbo.",
+    "Ela criou o dispositivo Tethys, um sensor portátil impresso em 3D que envia a leitura via Bluetooth.",
+    "Antes, o exame exigia laboratório completo e longa espera; agora, o resultado aparece na tela em 10 segundos.",
+    "Os primeiros protótipos falharam na calibração, exigindo dezenas de ajustes no circuito e no código do aplicativo.",
+    "Cada erro de bancada virou dado prático para reduzir o custo do cartucho e aumentar a precisão da leitura.",
+    "A invenção venceu prêmios nacionais e mostrou como ciência aplicada e simplicidade mudam a rotina real.",
+    "O iniciante positivo diz: Observe um problema cotidiano que todos aceitam como normal e pergunte como medi-lo em segundos.",
+    "O sábio positivo afirma: Prototipe com materiais acessíveis antes de buscar equipamentos caros ou estruturas complexas.",
+    "O mestre positivo conclui: Quando a ciência sai do laboratório e cabe na palma da mão, comunidades inteiras ganham autonomia.",
+    "A verdadeira inovação encurta a distância entre a dúvida e a resposta segura.",
+    "Para aprofundar sua mentalidade criativa, indicamos Criatividade S.A., de Ed Catmull, pela Editora Rocco.",
+    "Primeiro pilar: Erros iniciais em protótipos não são fracassos, são o custo inevitável de descobrir algo inédito.",
+    "Segundo pilar: Feedback honesto e rápido acelera a qualidade técnica muito mais do que trabalhar em segredo.",
+    "Terceiro pilar: Proteja as ideias novas das críticas prematuras enquanto elas ainda estão em fase de teste.",
+    "Quarto pilar: Boas equipes e bons processos superam genialidade isolada na entrega de impacto duradouro.",
+    "Quem espera condições perfeitas nunca mede a própria capacidade de transformar a realidade ao redor.",
+    "Qual problema invisível perto de você poderia ser medido de forma simples ainda esta semana?"
+  ]
+}

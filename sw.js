@@ -1,4 +1,4 @@
-const CACHE_NAME = 'cotocopositivo-pwa-v2';
+const CACHE_NAME = 'cotocopositivo-pwa-v3';
 
 const CORE_ASSETS = [
   '/',
@@ -19,7 +19,7 @@ const CORE_ASSETS = [
   '/manifest.json',
   '/assets/icons/icon-mascot.svg',
   '/public/data/ia-explica/index.json',
-  '/public/data/ia-explica/ep_056.json',
+  '/public/data/tools.json',
   '/ferramentas/index.html',
   '/ferramentas/biscoito.html',
   '/ferramentas/cacapalavras.html',

@@ -1,0 +1,86 @@
+{
+  "numero": 57,
+  "titulo": "O Faxineiro dos Oceanos",
+  "tema": "Boyan Slat (2013)",
+  "categoria": "Sustentabilidade",
+  "estilo_visual": "01",
+  "voice_profile": "",
+  "voice_id": "",
+  "youtube_video_id": "9I0fAzZCrw8",
+  "youtube_url": "https://www.youtube.com/watch?v=9I0fAzZCrw8",
+  "data": "2026-12-04",
+  "duracao": "02:52",
+  "hook_metric": "8 MILHÕES DE TONELADAS",
+  "challenge_24h": "Identifique um desperdício visível no seu dia a dia e desenhe uma solução simples que utilize o próprio fluxo do ambiente para resolvê-lo.",
+  "quiz_questions": [
+    {
+      "pergunta": "Qual foi a idade de Boyan Slat ao fundar a The Ocean Cleanup em 2013?",
+      "alternativas": [
+        "16 anos",
+        "18 anos",
+        "21 anos",
+        "25 anos"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "pergunta": "Qual é o princípio fundamental do sistema criado por Boyan Slat?",
+      "alternativas": [
+        "Motores elétricos de alta velocidade",
+        "Uso de redes de arrasto tradicionais",
+        "Barreiras passivas movidas pelas correntes",
+        "Robôs submarinos autônomos"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "pergunta": "Qual livro de Daniel Kahneman nos ajuda a entender vieses na resolução de problemas?",
+      "alternativas": [
+        "Rápido e Devagar",
+        "Pense Grande",
+        "Hábitos Atômicos",
+        "O Poder do Hábito"
+      ],
+      "resposta_correta": 0
+    }
+  ],
+  "niveis": {
+    "iniciante": "O iniciante positivo diz: Comece pequeno, testando sua ideia em um ambiente controlado antes de expandir para o oceano global.",
+    "sabio": "O sábio positivo afirma: A observação atenta das correntes naturais supera a força bruta de máquinas complexas e dispendiosas.",
+    "mestre_positivo": "O mestre positivo conclui: Grandes problemas ambientais exigem que repensemos nossas premissas básicas sobre como a tecnologia pode servir a natureza."
+  },
+  "counterfactual": null,
+  "collector_card": null,
+  "thumbnail_webp": "/assets/thumbs/ep_057.webp",
+  "livro_apoio": {
+    "titulo": "Rápido e Devagar: Duas Formas de Pensar",
+    "autor": "Daniel Kahneman",
+    "editora": "Editora Objetiva",
+    "plataforma": "Amazon",
+    "url": "https://www.amazon.com.br/s?k=%E7%9A%BFR%C3%A1pido+e+Devagar%3A+Duas+Formas+de+Pensar+Daniel+Kahneman&utm_source=cotocopositivo&utm_medium=iaexplica"
+  },
+  "next_episode_teaser": "Da NASA para o YouTube: o engenheiro que provou que a ciência pode ser o entretenimento mais educativo do planeta.",
+  "roteiro_teleprompter": [
+    "Em 2013, um jovem de dezoito anos olhou para o mar e viu algo que ninguém queria encarar de frente.",
+    "O oceano estava sufocado por toneladas de resíduos, um desafio que parecia impossível de resolver com os métodos tradicionais de coleta.",
+    "O custo estimado para limpar o plástico era proibitivo, com milhares de navios gastando fortunas em combustível e tempo precioso.",
+    "A abordagem convencional falhava ao tentar caçar o lixo, quando o lixo na verdade se movia em padrões previsíveis pelo globo.",
+    "Boyan Slat trocou a ideia de caçar plástico pela estratégia de deixar as correntes oceânicas trabalharem a favor da limpeza.",
+    "Ele desenhou barreiras flutuantes, uma tecnologia passiva que concentra o lixo em pontos específicos para fácil remoção posterior.",
+    "Antes, a limpeza era ineficiente e cara; agora, o sistema utiliza a própria física do oceano para concentrar os resíduos.",
+    "Sua startup, a The Ocean Cleanup, provou que a inovação não precisa de motores complexos para gerar um impacto ambiental massivo.",
+    "A virada tecnológica permitiu reduzir drasticamente o tempo de operação, transformando um pesadelo logístico em uma solução escalável.",
+    "Boyan provou que a idade é apenas um número quando a curiosidade científica encontra uma causa nobre e um método rigoroso.",
+    "O iniciante positivo diz: Comece pequeno, testando sua ideia em um ambiente controlado antes de expandir para o oceano global.",
+    "O sábio positivo afirma: A observação atenta das correntes naturais supera a força bruta de máquinas complexas e dispendiosas.",
+    "O mestre positivo conclui: Grandes problemas ambientais exigem que repensemos nossas premissas básicas sobre como a tecnologia pode servir a natureza.",
+    "A inovação real nasce quando paramos de lutar contra o fluxo e começamos a desenhar soluções que o acompanham.",
+    "Para aprofundar seu pensamento, indicamos Rápido e Devagar: Duas Formas de Pensar, de Daniel Kahneman, pela Editora Objetiva.",
+    "Primeiro pilar: O sistema 1, intuitivo e rápido, muitas vezes nos engana ao buscar soluções óbvias demais para problemas complexos.",
+    "Segundo pilar: O sistema 2, analítico e lento, é o que devemos ativar para desenhar estratégias robustas de longo prazo.",
+    "Terceiro pilar: O viés de confirmação pode nos cegar, por isso, teste suas hipóteses contra a realidade física do mundo.",
+    "Quarto pilar: A racionalidade limitada define que precisamos simplificar processos para que a execução se torne viável e sustentável.",
+    "Onde você está tentando nadar contra a corrente, quando poderia estar usando o fluxo a seu favor hoje mesmo?",
+    "Reflita: qual problema gigante na sua área você tem evitado apenas por achar que a solução precisa ser complexa e cara?"
+  ]
+}

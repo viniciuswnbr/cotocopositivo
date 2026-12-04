@@ -1,8 +1,53 @@
 {
   "programa": "IA Explica",
   "ecossistema": "@cotocopositivo",
-  "atualizado_em": "2026-11-21",
+  "atualizado_em": "2026-12-04",
   "episodios": [
+    {
+      "numero": 59,
+      "titulo": "Energia e Rádio Feitos de Sucata",
+      "tema": "Kelvin Doe (2012)",
+      "categoria": "Energia",
+      "estilo_visual": "01",
+      "voice_profile": "thalita",
+      "voice_id": "pt-BR-ThalitaMultilingualNeural",
+      "youtube_video_id": "Zw2jruUJcG0",
+      "youtube_url": "https://www.youtube.com/watch?v=Zw2jruUJcG0",
+      "livro_titulo": "O Poder do Hábito",
+      "data": "2026-12-04",
+      "duracao": "02:25",
+      "arquivo": "ep_059.json"
+    },
+    {
+      "numero": 58,
+      "titulo": "Água Segura em 10 Segundos",
+      "tema": "Gitanjali Rao (2017)",
+      "categoria": "Água",
+      "estilo_visual": "01",
+      "voice_profile": "brian",
+      "voice_id": "en-US-BrianMultilingualNeural",
+      "youtube_video_id": "8gkZIoyspoc",
+      "youtube_url": "https://www.youtube.com/watch?v=8gkZIoyspoc",
+      "livro_titulo": "Criatividade S.A.",
+      "data": "2026-12-04",
+      "duracao": "02:23",
+      "arquivo": "ep_058.json"
+    },
+    {
+      "numero": 57,
+      "titulo": "O Faxineiro dos Oceanos",
+      "tema": "Boyan Slat (2013)",
+      "categoria": "Sustentabilidade",
+      "estilo_visual": "01",
+      "voice_profile": "",
+      "voice_id": "",
+      "youtube_video_id": "9I0fAzZCrw8",
+      "youtube_url": "https://www.youtube.com/watch?v=9I0fAzZCrw8",
+      "livro_titulo": "Rápido e Devagar: Duas Formas de Pensar",
+      "data": "2026-12-04",
+      "duracao": "02:52",
+      "arquivo": "ep_057.json"
+    },
     {
       "numero": 56,
       "titulo": "Como a Neuroplasticidade e a IA Reprogramam Hábitos em 21 Dias",
@@ -319,5 +364,8 @@
         }
       ]
     }
-  ]
+  ],
+  "total_episodios": 59,
+  "total_livros": 7,
+  "total_minutos_aprendizado": 44
 }

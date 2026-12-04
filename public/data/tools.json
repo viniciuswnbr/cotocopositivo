@@ -1,0 +1,18 @@
+{
+  "total_ferramentas": 12,
+  "total_ecossistema_jogos_e_desafio": 13,
+  "ferramentas": [
+    "biscoito.html",
+    "cacapalavras.html",
+    "catcher.html",
+    "forca.html",
+    "game.html",
+    "magic.html",
+    "memoria.html",
+    "quiz.html",
+    "roleta.html",
+    "simulacao.html",
+    "stop.html",
+    "wordle.html"
+  ]
+}

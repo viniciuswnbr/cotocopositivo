@@ -29,11 +29,37 @@ document.addEventListener('DOMContentLoaded', () => {
   initCommunityStoryForm();
   initIaTabs();
   loadPortalData();
+  loadToolsCount();
 });
 
 function initPwaRegistration() {
   if ('serviceWorker' in navigator && window.location.protocol !== 'file:') {
     navigator.serviceWorker.register('/sw.js').catch(() => {});
+  }
+}
+
+async function loadToolsCount() {
+  const countEls = document.querySelectorAll('[data-tools-count]');
+  const mkGamesEl = document.getElementById('mk-games');
+  if (!countEls.length && !mkGamesEl) return;
+
+  try {
+    const res = await fetch('public/data/tools.json');
+    if (!res.ok) return;
+    const data = await res.json();
+    const toolsCount = Array.isArray(data.ferramentas)
+      ? data.ferramentas.length
+      : Number(data.total_ferramentas) || 12;
+    const totalEcosystem = Number(data.total_ecossistema_jogos_e_desafio) || toolsCount + 1;
+
+    countEls.forEach((el) => {
+      el.textContent = String(toolsCount);
+    });
+    if (mkGamesEl) {
+      mkGamesEl.textContent = String(totalEcosystem);
+    }
+  } catch (_) {
+    // Mantém fallback estático do HTML se offline ou file://
   }
 }
 
@@ -724,7 +750,7 @@ function buildCollectibleSvg(ep) {
   const numStr = String(ep.numero).padStart(3, '0');
   const safeTitle = escapeHtml(ep.titulo).slice(0, 56);
   const safeTheme = escapeHtml(ep.tema || 'IA Explica');
-  const safeBook = escapeHtml((ep.livro_apoio && ep.livro_apoio.titulo) || 'Curadoria Cotoco');
+  const safeBook = escapeHtml((ep.livro_apoio && ep.livro_apoio.titulo) || ep.livro_titulo || 'Curadoria Cotoco');
 
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 492" width="100%" height="auto">
     <defs>
