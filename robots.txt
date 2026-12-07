@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+Disallow: /admin
+Disallow: /obrigado-desafio
+Disallow: /teleprompter
+Disallow: /produto/
+
+Sitemap: https://cotocopositivo.vercel.app/sitemap.xml
