@@ -89,7 +89,7 @@
     },
     {
       "source": "/reflexao/:id",
-      "destination": "/episodio.html?ep=:id"
+      "destination": "/episodio?ep=:id"
     },
     {
       "source": "/wrapped",
@@ -119,27 +119,27 @@
     },
     {
       "source": "/como-parar-de-procrastinar",
-      "destination": "/guias/como-parar-de-procrastinar.html"
+      "destination": "/guias/como-parar-de-procrastinar"
     },
     {
       "source": "/rotina-matinal-5-minutos",
-      "destination": "/guias/rotina-matinal-5-minutos.html"
+      "destination": "/guias/rotina-matinal-5-minutos"
     },
     {
       "source": "/controle-de-ansiedade-estoicismo",
-      "destination": "/guias/controle-de-ansiedade-estoicismo.html"
+      "destination": "/guias/controle-de-ansiedade-estoicismo"
     },
     {
       "source": "/como-ter-mais-foco-e-clareza-mental",
-      "destination": "/guias/como-ter-mais-foco-e-clareza-mental.html"
+      "destination": "/guias/como-ter-mais-foco-e-clareza-mental"
     },
     {
       "source": "/como-dormir-melhor-sem-telas",
-      "destination": "/guias/como-dormir-melhor-sem-telas.html"
+      "destination": "/guias/como-dormir-melhor-sem-telas"
     },
     {
       "source": "/habitos-atomicos-na-pratica",
-      "destination": "/guias/habitos-atomicos-na-pratica.html"
+      "destination": "/guias/habitos-atomicos-na-pratica"
     }
   ],
   "redirects": [
