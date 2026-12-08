@@ -459,7 +459,8 @@
       <div style="display:flex;flex-wrap:wrap;gap:12px;">
         <a
           id="btn-hotmart-protocolo"
-          href="https://pay.hotmart.com/L108783003K?off=tjxbvq00&utm_source=cotocopositivo&utm_medium=protocolo_foco&utm_campaign=protocolo_21_dias"
+          data-checkout-protocolo-foco
+          href="https://pay.hotmart.com/L108783003K?off=w32my64h&utm_source=cotocopositivo&utm_medium=protocolo_foco&utm_campaign=protocolo_21_dias&sck=protocolo_foco"
           target="_blank"
           rel="noopener"
           class="btn-primary"
@@ -559,6 +560,10 @@
       });
 
       renderChecklist();
+
+      if (window.COTOCO_FUNNEL && typeof window.COTOCO_FUNNEL.bindProtocoloFocoLinks === 'function') {
+        window.COTOCO_FUNNEL.bindProtocoloFocoLinks('protocolo_foco');
+      }
     })();
   </script>
 </body>
