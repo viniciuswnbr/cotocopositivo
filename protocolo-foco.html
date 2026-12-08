@@ -1,0 +1,565 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Protocolo 21 Dias: Foco &amp; Disciplina Matinal — @cotocopositivo</title>
+  <meta name="description" content="Recupere suas primeiras 2 horas do dia com o Protocolo 21 Dias: Foco & Disciplina Matinal. Amostra interativa do Dia 1, checklist de 21 dias e acesso imediato por R$ 27,90 no Pix.">
+  <meta name="theme-color" content="#FFFFFF">
+  <link rel="canonical" href="https://cotocopositivo.vercel.app/protocolo-foco">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="CotocoPositivo">
+  <meta property="og:title" content="Protocolo 21 Dias: Foco & Disciplina Matinal — @cotocopositivo">
+  <meta property="og:description" content="Método prático de 21 dias para blindar sua manhã contra distrações e procrastinação. R$ 27,90 no Pix imediato.">
+  <meta property="og:url" content="https://cotocopositivo.vercel.app/protocolo-foco">
+  <meta property="og:image" content="https://cotocopositivo.vercel.app/assets/thumbs/ep_056.webp">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #FFFFFF;
+      --deep: #082F49;
+      --accent: #0284C7;
+      --border: rgba(8, 47, 73, 0.14);
+      --tint: rgba(2, 132, 199, 0.06);
+      --emerald: #059669;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      background: var(--bg);
+      color: var(--deep);
+      font-family: 'Plus Jakarta Sans', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .topbar {
+      border-bottom: 1px solid var(--border);
+      background: var(--bg);
+      position: sticky;
+      top: 0;
+      z-index: 20;
+    }
+
+    .topbar-inner {
+      max-width: 920px;
+      margin: 0 auto;
+      padding: 14px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      color: var(--deep);
+      font-weight: 800;
+      font-size: 1rem;
+      letter-spacing: -0.02em;
+    }
+
+    .brand-pill {
+      font-size: 0.7rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      padding: 3px 9px;
+      border-radius: 999px;
+      border: 1px solid var(--accent);
+      color: var(--accent);
+    }
+
+    .back-link {
+      text-decoration: none;
+      color: var(--accent);
+      font-weight: 600;
+      font-size: 0.9rem;
+    }
+
+    .back-link:hover { text-decoration: underline; }
+
+    .page {
+      max-width: 920px;
+      margin: 0 auto;
+      padding: 34px 20px 64px;
+      display: grid;
+      gap: 28px;
+    }
+
+    .eyebrow {
+      display: inline-block;
+      font-size: 0.75rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--accent);
+      background: var(--tint);
+      border: 1px solid rgba(2, 132, 199, 0.22);
+      padding: 5px 12px;
+      border-radius: 999px;
+      margin-bottom: 14px;
+    }
+
+    h1 {
+      font-size: clamp(1.85rem, 4vw, 2.55rem);
+      font-weight: 800;
+      line-height: 1.16;
+      letter-spacing: -0.03em;
+      margin-bottom: 14px;
+    }
+
+    .lead {
+      font-size: 1.06rem;
+      color: #334155;
+      max-width: 700px;
+    }
+
+    .card {
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 24px;
+      background: #FFFFFF;
+    }
+
+    .card-tint {
+      background: var(--tint);
+      border-color: rgba(2, 132, 199, 0.25);
+    }
+
+    .section-title {
+      font-size: 1.28rem;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      margin-bottom: 8px;
+    }
+
+    .section-sub {
+      font-size: 0.95rem;
+      color: #475569;
+      margin-bottom: 18px;
+    }
+
+    .phases-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 14px;
+    }
+
+    .phase-box {
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 16px;
+      background: #F8FAFC;
+    }
+
+    .phase-tag {
+      font-size: 0.72rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--accent);
+      margin-bottom: 6px;
+      display: block;
+    }
+
+    .phase-box h3 {
+      font-size: 1rem;
+      font-weight: 700;
+      margin-bottom: 6px;
+    }
+
+    .phase-box p {
+      font-size: 0.88rem;
+      color: #475569;
+    }
+
+    .day1-list {
+      display: grid;
+      gap: 10px;
+      margin-bottom: 16px;
+    }
+
+    .day1-item {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding: 12px 14px;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      background: #FFFFFF;
+      cursor: pointer;
+      font-size: 0.94rem;
+      font-weight: 600;
+    }
+
+    .day1-item input {
+      width: 18px;
+      height: 18px;
+      accent-color: var(--accent);
+      cursor: pointer;
+    }
+
+    .focus-input {
+      width: 100%;
+      padding: 12px 14px;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      font-family: inherit;
+      font-size: 0.95rem;
+      color: var(--deep);
+      margin-top: 6px;
+    }
+
+    .checklist-21 {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(110px, 1fr));
+      gap: 10px;
+    }
+
+    .day-chip {
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 10px 12px;
+      background: #FFFFFF;
+      font-family: inherit;
+      font-size: 0.85rem;
+      font-weight: 700;
+      color: var(--deep);
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      transition: all 0.15s ease;
+    }
+
+    .day-chip.done {
+      background: #ECFDF5;
+      border-color: #10B981;
+      color: #065F46;
+    }
+
+    .offer-box {
+      border: 2px solid var(--accent);
+      border-radius: 20px;
+      padding: 28px;
+      background: linear-gradient(180deg, rgba(2, 132, 199, 0.05) 0%, #FFFFFF 100%);
+      display: grid;
+      gap: 16px;
+    }
+
+    .price-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      gap: 12px;
+    }
+
+    .price-old {
+      text-decoration: line-through;
+      color: #64748B;
+      font-size: 1rem;
+      font-weight: 600;
+    }
+
+    .price-now {
+      font-size: 2.2rem;
+      font-weight: 800;
+      color: var(--deep);
+      letter-spacing: -0.03em;
+    }
+
+    .price-pix {
+      font-size: 0.85rem;
+      font-weight: 700;
+      color: var(--emerald);
+      background: #ECFDF5;
+      padding: 4px 10px;
+      border-radius: 999px;
+    }
+
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      background: var(--accent);
+      color: #FFFFFF;
+      text-decoration: none;
+      font-weight: 800;
+      font-size: 1rem;
+      padding: 15px 24px;
+      border-radius: 12px;
+      border: none;
+      cursor: pointer;
+      transition: transform 0.15s ease, opacity 0.15s ease;
+    }
+
+    .btn-primary:hover { opacity: 0.92; transform: translateY(-1px); }
+
+    .btn-secondary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      background: #F1F5F9;
+      color: var(--deep);
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 0.92rem;
+      padding: 12px 18px;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+    }
+
+    .status-note {
+      font-size: 0.86rem;
+      font-weight: 600;
+      color: var(--emerald);
+      min-height: 1.2em;
+    }
+
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 24px 20px;
+      text-align: center;
+      font-size: 0.85rem;
+      color: #64748B;
+    }
+  </style>
+
+  <!-- Google Analytics 4 (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-64HMT6K3PV"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-64HMT6K3PV');
+  </script>
+
+  <!-- Microsoft Clarity -->
+  <script type="text/javascript">
+    (function(c,l,a,r,i,t,y){
+      c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+      t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+      y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "zpmadpo0q0");
+  </script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a href="/" class="brand">
+        <span>@cotocopositivo</span>
+        <span class="brand-pill">Protocolo 21 Dias</span>
+      </a>
+      <a href="/desafio-30-dias" class="back-link">Ver Desafio 30 Dias &rarr;</a>
+    </div>
+  </header>
+
+  <main class="page">
+    <section>
+      <span class="eyebrow">⚡ Foco &amp; Disciplina Matinal • Método em 21 Dias</span>
+      <h1>Protocolo 21 Dias: Foco &amp; Disciplina Matinal</h1>
+      <p class="lead">
+        Pare de começar o dia reagindo a notificações e urgências dos outros. Em 21 manhãs de 15 minutos, construa um bloco blindado de foco profundo antes do mundo acelerar.
+      </p>
+    </section>
+
+    <!-- Amostra Interativa do Dia 1 -->
+    <section class="card card-tint" aria-labelledby="day1-title">
+      <h2 id="day1-title" class="section-title">🧪 Experimente o Dia 1 Agora (Sem Cadastro)</h2>
+      <p class="section-sub">
+        Marque os 3 rituais iniciais desta manhã e defina sua única entrega prioritária. Tudo fica salvo no seu navegador.
+      </p>
+
+      <div class="day1-list">
+        <label class="day1-item">
+          <input type="checkbox" data-day1-check="0">
+          <span>1. Primeiros 20 minutos sem abrir redes sociais ou WhatsApp</span>
+        </label>
+        <label class="day1-item">
+          <input type="checkbox" data-day1-check="1">
+          <span>2. Copo de água + 3 minutos de respiração para baixar o ruído mental</span>
+        </label>
+        <label class="day1-item">
+          <input type="checkbox" data-day1-check="2">
+          <span>3. Bloco de 25 minutos focado na tarefa #1 antes das 10h</span>
+        </label>
+      </div>
+
+      <label for="day1-priority" style="font-size:0.88rem;font-weight:700;display:block;">
+        Qual é a ÚNICA entrega que faz o dia de hoje valer a pena?
+      </label>
+      <input
+        id="day1-priority"
+        type="text"
+        class="focus-input"
+        placeholder="Ex: Finalizar a proposta comercial e enviar até 11h"
+      >
+      <p id="day1-status" class="status-note" style="margin-top:10px;"></p>
+    </section>
+
+    <!-- Preview Visual do Plano em 3 Fases -->
+    <section class="card" aria-labelledby="preview-title">
+      <h2 id="preview-title" class="section-title">🗺️ Preview Visual do Plano de 21 Dias</h2>
+      <p class="section-sub">
+        Estruturado em 3 semanas progressivas para sair da dispersão crônica até a execução automática.
+      </p>
+      <div class="phases-grid">
+        <div class="phase-box">
+          <span class="phase-tag">Dias 01 a 07 • Semana 1</span>
+          <h3>Desintoxicação Matinal</h3>
+          <p>Corte o sequestro de atenção logo ao acordar e crie uma âncora física de 10 minutos antes das telas.</p>
+        </div>
+        <div class="phase-box">
+          <span class="phase-tag">Dias 08 a 14 • Semana 2</span>
+          <h3>Bloco de Foco Profundo</h3>
+          <p>Instale blocos de 25 a 45 minutos para a tarefa mais importante do dia usando regras anti-interrupção.</p>
+        </div>
+        <div class="phase-box">
+          <span class="phase-tag">Dias 15 a 21 • Semana 3</span>
+          <h3>Disciplina no Piloto Automático</h3>
+          <p>Consolide seu ritual de revisão noturna (3 minutos) para acordar já sabendo exatamente o que executar.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Checklist Interativo de 21 Dias -->
+    <section class="card" aria-labelledby="checklist-title">
+      <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px;margin-bottom:8px;">
+        <h2 id="checklist-title" class="section-title" style="margin-bottom:0;">✅ Checklist Interativo de 21 Dias</h2>
+        <span id="checklist-progress" style="font-size:0.86rem;font-weight:800;color:var(--accent);">0 / 21 dias concluídos</span>
+      </div>
+      <p class="section-sub">Clique em cada dia para testar o acompanhamento da sua evolução diária.</p>
+      <div id="checklist-grid" class="checklist-21"></div>
+    </section>
+
+    <!-- Oferta Pix Hotmart -->
+    <section id="oferta-pix" class="offer-box" aria-labelledby="offer-title">
+      <span class="eyebrow" style="margin-bottom:0;width:fit-content;">🔓 Acesso Imediato &amp; Vitalício • Hotmart Pix</span>
+      <h2 id="offer-title" class="section-title" style="font-size:1.5rem;margin-bottom:0;">
+        Leve o Protocolo 21 Dias Completo (PDF Imprimível + Guia Diário + Áudios)
+      </h2>
+      <p style="color:#334155;font-size:0.96rem;">
+        Inclui o caderno de 21 dias pronto para imprimir, roteiro anti-procrastinação para manhãs difíceis e garantia incondicional de 7 dias pela Hotmart.
+      </p>
+      <div class="price-row">
+        <span class="price-old">De R$ 67,00</span>
+        <span class="price-now">R$ 27,90</span>
+        <span class="price-pix">⚡ Pagamento único via Pix</span>
+      </div>
+      <div style="display:flex;flex-wrap:wrap;gap:12px;">
+        <a
+          id="btn-hotmart-protocolo"
+          href="https://pay.hotmart.com/L108783003K?off=tjxbvq00&utm_source=cotocopositivo&utm_medium=protocolo_foco&utm_campaign=protocolo_21_dias"
+          target="_blank"
+          rel="noopener"
+          class="btn-primary"
+        >
+          ⚡ Garantir Protocolo 21 Dias por R$ 27,90
+        </a>
+        <a href="/desafio-30-dias" class="btn-secondary">
+          🧭 Conhecer Trilha Complementar: Desafio 30 Dias (R$ 19,90)
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 @cotocopositivo — Clareza Mental, Foco e Disciplina Diária. <a href="/" style="color:var(--accent);">Voltar ao Portal</a></p>
+  </footer>
+
+  <script src="/config/funnel-config.js"></script>
+  <script>
+    (function () {
+      'use strict';
+
+      var DAY1_KEY = 'cotoco_protocolo_foco_day1_v1';
+      var CHECKLIST_KEY = 'cotoco_protocolo_foco_21d_v1';
+
+      // Dia 1 Interativo
+      var day1State = { checks: [false, false, false], priority: '' };
+      try {
+        var savedDay1 = JSON.parse(localStorage.getItem(DAY1_KEY) || 'null');
+        if (savedDay1 && Array.isArray(savedDay1.checks)) day1State = savedDay1;
+      } catch (_e) {}
+
+      var checkEls = document.querySelectorAll('[data-day1-check]');
+      var priorityEl = document.getElementById('day1-priority');
+      var statusEl = document.getElementById('day1-status');
+
+      function updateDay1Status() {
+        var doneCount = day1State.checks.filter(Boolean).length;
+        if (doneCount === 3 && day1State.priority.trim()) {
+          statusEl.textContent = '✓ Dia 1 concluído! Sua manhã está blindada para executar.';
+        } else if (doneCount > 0 || day1State.priority.trim()) {
+          statusEl.textContent = 'Progresso salvo no navegador (' + doneCount + '/3 rituais marcados).';
+        } else {
+          statusEl.textContent = '';
+        }
+      }
+
+      function saveDay1() {
+        try { localStorage.setItem(DAY1_KEY, JSON.stringify(day1State)); } catch (_e) {}
+        updateDay1Status();
+      }
+
+      checkEls.forEach(function (el) {
+        var idx = Number(el.getAttribute('data-day1-check'));
+        el.checked = Boolean(day1State.checks[idx]);
+        el.addEventListener('change', function () {
+          day1State.checks[idx] = el.checked;
+          saveDay1();
+        });
+      });
+
+      priorityEl.value = day1State.priority || '';
+      priorityEl.addEventListener('input', function () {
+        day1State.priority = priorityEl.value;
+        saveDay1();
+      });
+      updateDay1Status();
+
+      // Checklist 21 Dias
+      var daysDone = {};
+      try {
+        daysDone = JSON.parse(localStorage.getItem(CHECKLIST_KEY) || '{}') || {};
+      } catch (_e) { daysDone = {}; }
+
+      var gridEl = document.getElementById('checklist-grid');
+      var progressEl = document.getElementById('checklist-progress');
+
+      function renderChecklist() {
+        var html = '';
+        var count = 0;
+        for (var d = 1; d <= 21; d += 1) {
+          var isDone = Boolean(daysDone[d]);
+          if (isDone) count += 1;
+          html += '<button type="button" class="day-chip' + (isDone ? ' done' : '') + '" data-day="' + d + '"><span>Dia ' + (d < 10 ? '0' + d : d) + '</span><span>' + (isDone ? '✓' : '○') + '</span></button>';
+        }
+        gridEl.innerHTML = html;
+        progressEl.textContent = count + ' / 21 dias concluídos';
+      }
+
+      gridEl.addEventListener('click', function (e) {
+        var btn = e.target.closest('button[data-day]');
+        if (!btn) return;
+        var day = btn.getAttribute('data-day');
+        daysDone[day] = !daysDone[day];
+        try { localStorage.setItem(CHECKLIST_KEY, JSON.stringify(daysDone)); } catch (_e) {}
+        renderChecklist();
+      });
+
+      renderChecklist();
+    })();
+  </script>
+</body>
+</html>
