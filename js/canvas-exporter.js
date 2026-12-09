@@ -39,13 +39,15 @@
     var options = opts || {};
     var sender = (options.senderName || '').trim() || 'Alguém Especial';
     var recipient = (options.recipientName || '').trim();
-    var customMsg = (options.customMessage || '').trim() ||
+    var defaultMsg = options.defaultMessage ||
       '5 minutos por manhã para desacelerar a mente, organizar suas prioridades e viver com mais leveza.';
+    var customMsg = (options.customMessage || '').trim() || defaultMsg;
     var accessUrl = options.accessUrl || 'https://cotocopositivo.vercel.app/obrigado-desafio';
     var isEn = options.lang === 'en';
+    var isSquare = options.size === 'square' || (options.width === 1080 && options.height === 1080);
 
-    var W = 1080;
-    var H = 1350;
+    var W = options.width || 1080;
+    var H = options.height || (isSquare ? 1080 : 1350);
     canvas.width = W;
     canvas.height = H;
     var ctx = canvas.getContext('2d');
@@ -65,7 +67,7 @@
     ctx.fillStyle = glow1;
     ctx.fillRect(0, 0, W, H);
 
-    var glow2 = ctx.createRadialGradient(880, 1120, 10, 880, 1120, 440);
+    var glow2 = ctx.createRadialGradient(880, H - 200, 10, 880, H - 200, 440);
     glow2.addColorStop(0, 'rgba(255, 215, 0, 0.14)');
     glow2.addColorStop(1, 'rgba(255, 215, 0, 0)');
     ctx.fillStyle = glow2;
@@ -78,8 +80,9 @@
     ctx.stroke();
 
     // Top badge
+    var topPad = isSquare ? 84 : 104;
     ctx.fillStyle = 'rgba(255, 215, 0, 0.14)';
-    drawRoundedRect(ctx, 96, 104, 470, 56, 28);
+    drawRoundedRect(ctx, 96, topPad, 470, 56, 28);
     ctx.fill();
     ctx.strokeStyle = 'rgba(255, 215, 0, 0.55)';
     ctx.lineWidth = 2;
@@ -88,32 +91,34 @@
     ctx.fillStyle = '#FFD700';
     ctx.font = '800 22px "Plus Jakarta Sans", system-ui, sans-serif';
     ctx.textBaseline = 'middle';
-    ctx.fillText(isEn ? '🎁 SPECIAL GIFT • @cotocopositivo' : '🎁 PRESENTE ESPECIAL • @cotocopositivo', 124, 132);
+    ctx.fillText(isEn ? '🎁 SPECIAL GIFT • @cotocopositivo' : '🎁 PRESENTE ESPECIAL • @cotocopositivo', 124, topPad + 28);
 
     // Recipient tag (optional)
-    var yCursor = 230;
+    var yCursor = isSquare ? 190 : 230;
     if (recipient) {
       ctx.fillStyle = '#38BDF8';
       ctx.font = '700 30px "Plus Jakarta Sans", system-ui, sans-serif';
       ctx.fillText((isEn ? 'For: ' : 'Para: ') + recipient, 96, yCursor);
-      yCursor += 56;
+      yCursor += isSquare ? 46 : 56;
     }
 
     // Main headline
     var headline = isEn
-      ? 'A gift from ' + sender + ' to brighten your next 30 days'
-      : 'Um presente de ' + sender + ' para iluminar seus próximos 30 dias';
+      ? (options.headlineEn ? options.headlineEn.replace('{sender}', sender) : 'A gift from ' + sender + ' to brighten your next 30 days')
+      : (options.headlinePt ? options.headlinePt.replace('{sender}', sender) : 'Um presente de ' + sender + ' para iluminar seus próximos 30 dias');
     ctx.fillStyle = '#F8FAFC';
-    ctx.font = '800 54px "Plus Jakarta Sans", system-ui, sans-serif';
+    ctx.font = isSquare ? '800 46px "Plus Jakarta Sans", system-ui, sans-serif' : '800 54px "Plus Jakarta Sans", system-ui, sans-serif';
+    var lineStep = isSquare ? 58 : 68;
     var headLines = wrapLines(ctx, headline, W - 192);
     for (var i = 0; i < headLines.length; i += 1) {
-      ctx.fillText(headLines[i], 96, yCursor + i * 68);
+      ctx.fillText(headLines[i], 96, yCursor + i * lineStep);
     }
-    yCursor += headLines.length * 68 + 44;
+    yCursor += headLines.length * lineStep + (isSquare ? 28 : 44);
 
     // Personal message box
+    var msgBoxH = isSquare ? 225 : 320;
     ctx.fillStyle = 'rgba(15, 23, 42, 0.72)';
-    drawRoundedRect(ctx, 96, yCursor, W - 192, 320, 28);
+    drawRoundedRect(ctx, 96, yCursor, W - 192, msgBoxH, 28);
     ctx.fill();
     ctx.strokeStyle = 'rgba(56, 189, 248, 0.35)';
     ctx.lineWidth = 2;
@@ -121,55 +126,52 @@
 
     ctx.fillStyle = '#94A3B8';
     ctx.font = '700 20px "Plus Jakarta Sans", system-ui, sans-serif';
-    ctx.fillText(isEn ? 'PERSONAL NOTE' : 'MENSAGEM PERSONALIZADA', 136, yCursor + 46);
+    ctx.fillText(isEn ? 'PERSONAL NOTE' : 'MENSAGEM PERSONALIZADA', 136, yCursor + 42);
 
     ctx.fillStyle = '#E2E8F0';
-    ctx.font = '500 32px "Plus Jakarta Sans", system-ui, sans-serif';
-    var msgLines = wrapLines(ctx, '"' + customMsg + '"', W - 272).slice(0, 5);
+    ctx.font = isSquare ? '500 28px "Plus Jakarta Sans", system-ui, sans-serif' : '500 32px "Plus Jakarta Sans", system-ui, sans-serif';
+    var maxMsgLines = isSquare ? 3 : 5;
+    var msgLines = wrapLines(ctx, '"' + customMsg + '"', W - 272).slice(0, maxMsgLines);
     for (var j = 0; j < msgLines.length; j += 1) {
-      ctx.fillText(msgLines[j], 136, yCursor + 108 + j * 44);
+      ctx.fillText(msgLines[j], 136, yCursor + 98 + j * 42);
     }
 
     // Protocol summary card
-    var boxY = 900;
+    var boxY = isSquare ? 720 : 900;
+    var boxH = isSquare ? 185 : 200;
     ctx.fillStyle = 'rgba(2, 132, 199, 0.14)';
-    drawRoundedRect(ctx, 96, boxY, W - 192, 200, 24);
+    drawRoundedRect(ctx, 96, boxY, W - 192, boxH, 24);
     ctx.fill();
     ctx.strokeStyle = 'rgba(0, 240, 255, 0.3)';
     ctx.lineWidth = 2;
     ctx.stroke();
 
+    var productTitle = options.productTitle ||
+      (isEn ? '30-Day Mental Clarity Challenge' : 'Desafio 30 Dias de Clareza Mental');
+    var productSubtitle = options.productSubtitle ||
+      (isEn ? 'Printable 30-Day PDF Planner + 7 Guided Morning Audios' : 'Planner PDF 30 Dias Imprimível + 7 Áudios Matinais Guiados');
+
     ctx.fillStyle = '#00F0FF';
     ctx.font = '800 26px "Plus Jakarta Sans", system-ui, sans-serif';
-    ctx.fillText(
-      isEn ? '30-Day Mental Clarity Challenge' : 'Desafio 30 Dias de Clareza Mental',
-      136,
-      boxY + 56
-    );
+    ctx.fillText(productTitle, 136, boxY + 52);
     ctx.fillStyle = '#CBD5E1';
-    ctx.font = '500 24px "Plus Jakarta Sans", system-ui, sans-serif';
-    ctx.fillText(
-      isEn
-        ? 'Printable 30-Day PDF Planner + 7 Guided Morning Audios'
-        : 'Planner PDF 30 Dias Imprimível + 7 Áudios Matinais Guiados',
-      136,
-      boxY + 104
-    );
+    ctx.font = '500 23px "Plus Jakarta Sans", system-ui, sans-serif';
+    ctx.fillText(productSubtitle, 136, boxY + 98);
     ctx.fillStyle = '#FFD700';
     ctx.font = '700 22px "Plus Jakarta Sans", system-ui, sans-serif';
     ctx.fillText(
       (isEn ? 'Access link: ' : 'Acesso após confirmação: ') + accessUrl.replace(/^https?:\/\//, ''),
       136,
-      boxY + 154
+      boxY + 146
     );
 
     // Footer
     ctx.fillStyle = '#94A3B8';
     ctx.font = '600 22px "Plus Jakarta Sans", system-ui, sans-serif';
-    ctx.fillText('cotocopositivo.vercel.app', 96, H - 102);
+    ctx.fillText('cotocopositivo.vercel.app', 96, H - 92);
     ctx.fillStyle = '#38BDF8';
     ctx.font = '700 22px "Plus Jakarta Sans", system-ui, sans-serif';
-    ctx.fillText('@cotocopositivo', W - 290, H - 102);
+    ctx.fillText('@cotocopositivo', W - 290, H - 92);
 
     return canvas;
   }
@@ -245,6 +247,16 @@
         ? root.COTOCO_FUNNEL.buildCheckoutUrl({ defaults: { utm_content: 'gift_friend' } })
         : 'https://pay.hotmart.com/L108783003K?off=tjxbvq00');
     var accessUrl = (opts && opts.accessUrl) || 'https://cotocopositivo.vercel.app/obrigado-desafio';
+    var priceLabel = (opts && opts.priceLabel) || 'R$ 19,90';
+    var defaultMessage = (opts && opts.defaultMessage) || '';
+    var canvasWidth = (opts && opts.width) || (opts && opts.size === 'square' ? 1080 : 1080);
+    var canvasHeight = (opts && opts.height) || (opts && opts.size === 'square' ? 1080 : 1350);
+    var placeholderMsg = (opts && opts.placeholderMessage) ||
+      'Lembrei de você para fazermos esses 30 dias com mais calma e foco.';
+    var accessHintPath = accessUrl.replace(/^https?:\/\/[^/]+/, '') || '/obrigado-desafio';
+    var downloadFilename = (opts && opts.filename) || 'presente-desafio-30-dias.png';
+    var shareTitle = (opts && opts.shareTitle) || 'Presente: Desafio 30 Dias de Clareza Mental';
+    var shareTextPrefix = (opts && opts.shareTextPrefix) || 'Um presente de {sender} para iluminar seus próximos 30 dias! Acesse o protocolo após a confirmação:';
     var lang = (document.documentElement.lang || '').toLowerCase().startsWith('en') ? 'en' : 'pt';
 
     var backdrop = document.createElement('div');
@@ -271,17 +283,17 @@
       '      </div>',
       '      <div class="cotoco-gift-field">',
       '        <label for="gift-message-input">Mensagem Personalizada</label>',
-      '        <textarea id="gift-message-input" rows="3" maxlength="160" placeholder="Lembrei de você para fazermos esses 30 dias com mais calma e foco."></textarea>',
+      '        <textarea id="gift-message-input" rows="3" maxlength="160" placeholder="' + placeholderMsg + '"></textarea>',
       '      </div>',
       '      <div class="cotoco-gift-actions">',
-      '        <a id="gift-checkout-link" href="' + checkoutUrl + '" target="_blank" rel="noopener" class="cotoco-gift-btn-primary">🛒 1. Comprar Presente na Hotmart (R$ 19,90) ↗</a>',
+      '        <a id="gift-checkout-link" href="' + checkoutUrl + '" target="_blank" rel="noopener" class="cotoco-gift-btn-primary">🛒 1. Comprar Presente na Hotmart (' + priceLabel + ') ↗</a>',
       '        <button type="button" id="gift-download-btn" class="cotoco-gift-btn-secondary">⬇️ 2. Baixar Cartão Visual (PNG)</button>',
       '        <button type="button" id="gift-share-btn" class="cotoco-gift-btn-secondary">💬 3. Enviar Cartão + Link de Acesso</button>',
       '      </div>',
-      '      <p style="font-size:0.78rem;color:#94A3B8;margin-top:10px;line-height:1.45;">Após concluir o pagamento na Hotmart, envie o cartão gerado e o link de acesso (<code>/obrigado-desafio</code>) para o seu amigo.</p>',
+      '      <p style="font-size:0.78rem;color:#94A3B8;margin-top:10px;line-height:1.45;">Após concluir o pagamento na Hotmart, envie o cartão gerado e o link de acesso (<code>' + accessHintPath + '</code>) para o seu amigo.</p>',
       '    </div>',
       '    <div>',
-      '      <canvas id="gift-preview-canvas" class="cotoco-gift-canvas" width="1080" height="1350"></canvas>',
+      '      <canvas id="gift-preview-canvas" class="cotoco-gift-canvas" width="' + canvasWidth + '" height="' + canvasHeight + '"></canvas>',
       '    </div>',
       '  </div>',
       '</div>'
@@ -299,7 +311,15 @@
         senderName: senderInput.value,
         recipientName: recipientInput.value,
         customMessage: msgInput.value,
+        defaultMessage: defaultMessage,
         accessUrl: accessUrl,
+        width: canvasWidth,
+        height: canvasHeight,
+        size: opts && opts.size,
+        productTitle: opts && opts.productTitle,
+        productSubtitle: opts && opts.productSubtitle,
+        headlinePt: opts && opts.headlinePt,
+        headlineEn: opts && opts.headlineEn,
         lang: lang
       });
     }
@@ -309,14 +329,14 @@
     msgInput.addEventListener('input', refreshCard);
 
     document.getElementById('gift-download-btn').addEventListener('click', function () {
-      downloadPng(canvas, 'presente-desafio-30-dias.png');
+      downloadPng(canvas, downloadFilename);
     });
 
     document.getElementById('gift-share-btn').addEventListener('click', function () {
       var sender = (senderInput.value || '').trim() || 'um amigo';
       shareCard(canvas, {
-        title: 'Presente: Desafio 30 Dias de Clareza Mental',
-        text: 'Um presente de ' + sender + ' para iluminar seus próximos 30 dias! Acesse o protocolo após a confirmação:',
+        title: shareTitle,
+        text: shareTextPrefix.replace('{sender}', sender),
         url: accessUrl
       });
     });

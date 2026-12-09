@@ -51,6 +51,18 @@
       "headers": [
         { "key": "X-Robots-Tag", "value": "noindex, nofollow" }
       ]
+    },
+    {
+      "source": "/alfabeto-da-gratidao",
+      "headers": [
+        { "key": "Cache-Control", "value": "public, max-age=0, must-revalidate" }
+      ]
+    },
+    {
+      "source": "/alfabeto-da-gratidao/acesso",
+      "headers": [
+        { "key": "X-Robots-Tag", "value": "noindex, nofollow" }
+      ]
     }
   ],
   "rewrites": [
@@ -140,6 +152,22 @@
     {
       "source": "/habitos-atomicos-na-pratica",
       "destination": "/guias/habitos-atomicos-na-pratica"
+    },
+    {
+      "source": "/exercicio-de-gratidao-diaria-2-minutos",
+      "destination": "/guias/exercicio-de-gratidao-diaria-2-minutos"
+    },
+    {
+      "source": "/como-acabar-com-ansiedade-matinal-sem-celular",
+      "destination": "/guias/como-acabar-com-ansiedade-matinal-sem-celular"
+    },
+    {
+      "source": "/caderno-de-gratidao-pratico-pdf",
+      "destination": "/guias/caderno-de-gratidao-pratico-pdf"
+    },
+    {
+      "source": "/alfabeto-da-gratidao/acesso",
+      "destination": "/alfabeto-da-gratidao/acesso.html"
     }
   ],
   "redirects": [

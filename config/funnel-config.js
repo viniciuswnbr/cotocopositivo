@@ -6,6 +6,27 @@
   // Mantenha URLs distintas abaixo assim que cada oferta BRL+Pix estiver publicada na Hotmart.
   var CHECKOUT_DESAFIO_URL = 'https://pay.hotmart.com/L108783003K?off=tjxbvq00';
   var FALLBACK_DESAFIO_URL = '/desafio-30-dias#oferta-pix';
+  var HOTMART_ALFABETO_URL = 'https://pay.hotmart.com/L108783003K?off=alfabeto1490';
+  var FALLBACK_ALFABETO_URL = '/alfabeto-da-gratidao#oferta-alfabeto';
+
+  var PRODUCTS_CATALOG = {
+    'desafio-30-dias': {
+      code: 'desafio-30-dias',
+      name: 'Desafio 30 Dias de Clareza Mental',
+      priceBrl: 19.9,
+      checkoutUrl: CHECKOUT_DESAFIO_URL,
+      landingUrl: '/desafio-30-dias',
+      accessUrl: '/obrigado-desafio'
+    },
+    'alfabeto-gratidao': {
+      code: 'alfabeto-gratidao',
+      name: 'O Alfabeto da Gratidão',
+      priceBrl: 14.9,
+      checkoutUrl: HOTMART_ALFABETO_URL,
+      landingUrl: '/alfabeto-da-gratidao',
+      accessUrl: '/alfabeto-da-gratidao/acesso'
+    }
+  };
 
   var UTM_KEYS = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'utm_term'];
 
@@ -94,13 +115,35 @@
     }
   }
 
+  function bindAlfabetoLinks(defaultMedium) {
+    if (typeof document === 'undefined') return;
+    var links = document.querySelectorAll('[data-checkout-alfabeto]');
+    var url = buildCheckoutUrl({
+      baseUrl: HOTMART_ALFABETO_URL,
+      fallbackUrl: FALLBACK_ALFABETO_URL,
+      sck: 'alfabeto_gratidao',
+      defaults: {
+        utm_source: 'cotocopositivo',
+        utm_medium: defaultMedium || 'portal',
+        utm_campaign: 'alfabeto_gratidao'
+      }
+    });
+    for (var i = 0; i < links.length; i += 1) {
+      links[i].setAttribute('href', url);
+    }
+  }
+
   var api = {
     CHECKOUT_DESAFIO_URL: CHECKOUT_DESAFIO_URL,
     FALLBACK_DESAFIO_URL: FALLBACK_DESAFIO_URL,
+    HOTMART_ALFABETO_URL: HOTMART_ALFABETO_URL,
+    FALLBACK_ALFABETO_URL: FALLBACK_ALFABETO_URL,
+    PRODUCTS_CATALOG: PRODUCTS_CATALOG,
     UTM_KEYS: UTM_KEYS,
     getSafeBaseUrl: getSafeBaseUrl,
     buildCheckoutUrl: buildCheckoutUrl,
-    bindCheckoutLinks: bindCheckoutLinks
+    bindCheckoutLinks: bindCheckoutLinks,
+    bindAlfabetoLinks: bindAlfabetoLinks
   };
 
   root.COTOCO_FUNNEL = api;

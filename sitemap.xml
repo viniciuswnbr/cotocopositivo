@@ -55,6 +55,12 @@
     <priority>0.9</priority>
   </url>
   <url>
+    <loc>https://cotocopositivo.vercel.app/alfabeto-da-gratidao</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
     <loc>https://cotocopositivo.vercel.app/protocolo-foco</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
@@ -422,6 +428,24 @@
   </url>
   <url>
     <loc>https://cotocopositivo.vercel.app/guias/como-construir-clareza-mental-com-escrita-expressiva</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://cotocopositivo.vercel.app/guias/exercicio-de-gratidao-diaria-2-minutos</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://cotocopositivo.vercel.app/guias/como-acabar-com-ansiedade-matinal-sem-celular</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://cotocopositivo.vercel.app/guias/caderno-de-gratidao-pratico-pdf</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>

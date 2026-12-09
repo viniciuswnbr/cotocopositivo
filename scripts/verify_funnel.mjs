@@ -62,6 +62,11 @@ if (fs.existsSync(configPath)) {
       funnelConfig.CHECKOUT_DESAFIO_URL.startsWith('https://'),
     'CHECKOUT_DESAFIO_URL is configured as HTTPS URL'
   );
+  assert(
+    typeof funnelConfig.HOTMART_ALFABETO_URL === 'string' &&
+      funnelConfig.HOTMART_ALFABETO_URL.startsWith('https://'),
+    'HOTMART_ALFABETO_URL is configured as HTTPS URL'
+  );
   const utmUrl = funnelConfig.buildCheckoutUrl({
     search: '?utm_source=youtube&utm_medium=shorts&utm_campaign=clareza_2026'
   });
@@ -80,6 +85,8 @@ const FUNNEL_PAGES = [
   { route: '/', file: 'index.html', expectedCanonical: 'https://cotocopositivo.vercel.app/' },
   { route: '/wrapped', file: 'wrapped.html', expectedCanonical: 'https://cotocopositivo.vercel.app/wrapped' },
   { route: '/desafio-30-dias', file: 'desafio-30-dias.html', expectedCanonical: 'https://cotocopositivo.vercel.app/desafio-30-dias' },
+  { route: '/alfabeto-da-gratidao', file: 'alfabeto-da-gratidao.html', expectedCanonical: 'https://cotocopositivo.vercel.app/alfabeto-da-gratidao' },
+  { route: '/alfabeto-da-gratidao/acesso', file: 'alfabeto-da-gratidao/acesso.html', expectedCanonical: 'https://cotocopositivo.vercel.app/alfabeto-da-gratidao/acesso' },
   { route: '/ofertas', file: 'ofertas.html', expectedCanonical: 'https://cotocopositivo.vercel.app/ofertas' },
   { route: '/privacidade', file: 'privacidade.html', expectedCanonical: 'https://cotocopositivo.vercel.app/privacidade' },
   { route: '/termos', file: 'termos.html', expectedCanonical: 'https://cotocopositivo.vercel.app/termos' },

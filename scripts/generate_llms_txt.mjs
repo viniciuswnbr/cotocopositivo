@@ -49,6 +49,19 @@ const PRODUCTS = [
       'Exercícios de descarrego mental, respiração e prioridade única',
       'Entrega digital imediata via Hotmart com garantia de 7 dias'
     ]
+  },
+  {
+    name: 'O Alfabeto da Gratidão',
+    code: 'alfabeto-gratidao',
+    price: 'R$ 14,90 (Pagamento único avulso)',
+    url: `${BASE_URL}/alfabeto-da-gratidao`,
+    audience: 'Pessoas que querem 26 dias de clareza mental e gratidão aplicada em 2 minutos por dia, sem hype.',
+    problem: 'Mente acelerada, ansiedade matinal e abandono de diários longos por falta de tempo e estrutura objetiva.',
+    highlights: [
+      'Degustação gratuita interativa das letras A, B e C direto no navegador',
+      '26 cards completos de A a Z bilíngues (PT | EN) com insight de 15s, comando prático de 2min e salvamento automático',
+      'Gerador de Caderno PDF A4 limpo em 1 clique (@media print) + opção de cartão de presente 1080x1080'
+    ]
   }
 ];
 

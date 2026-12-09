@@ -13,6 +13,7 @@
 - [Desafio 30 Dias de Clareza Mental](https://cotocopositivo.vercel.app/desafio-30-dias) — **R$ 19,90 (Pix / Pagamento único)**: Falta de rotina estruturada, mente dispersa e dificuldade em transformar reflexão em hábito diário.
 - [Protocolo Foco (Rota Direta — Desafio 30 Dias)](https://cotocopositivo.vercel.app/protocolo-foco) — **R$ 19,90 (Pagamento único)**: Fragmentação da atenção, checagem compulsiva de celular e baixa entrega em blocos de trabalho.
 - [Desafio Mente Leve (Rota Direta — Clareza & Calma)](https://cotocopositivo.vercel.app/desafio-mente-leve) — **R$ 19,90 (Pagamento único)**: Excesso de estímulos, ruminação mental noturna e sensação de exaustão logo ao acordar.
+- [O Alfabeto da Gratidão](https://cotocopositivo.vercel.app/alfabeto-da-gratidao) — **R$ 14,90 (Pagamento único avulso)**: Mente acelerada, ansiedade matinal e abandono de diários longos por falta de tempo e estrutura objetiva.
 
 ## Ferramentas Gratuitas
 - [Termômetro de Clareza Mental (60s)](https://cotocopositivo.vercel.app/diagnostico-mental): Quiz interativo de 5 perguntas com diagnóstico instantâneo e cartão PNG 1080x1350 compartilhável.
@@ -27,7 +28,9 @@
 - [Perguntas Práticas (FAQ)](https://cotocopositivo.vercel.app/perguntas): Respostas diretas sobre rotina matinal, procrastinação, sono, gratidão, estoicismo e foco.
 - [Ferramentas & Jogos](https://cotocopositivo.vercel.app/jogos): Jogos cognitivos e treino positivo.
 
-## 48 Guias Práticos (guias/*.html)
+## 51 Guias Práticos (guias/*.html)
+- [Caderno de Gratidão Prático em PDF A4: Como Usar Papel Sem Complicação](https://cotocopositivo.vercel.app/guias/caderno-de-gratidao-pratico-pdf)
+- [Como Acabar com a Ansiedade Matinal Sem Pegar no Celular](https://cotocopositivo.vercel.app/guias/como-acabar-com-ansiedade-matinal-sem-celular)
 - [Como Acalmar a Mente Ansiosa em 5 Minutos Sem Técnicas Complexas](https://cotocopositivo.vercel.app/guias/como-acalmar-a-mente-ansiosa-em-5-minutos)
 - [Como Acalmar a Ansiedade no Trabalho em Menos de 5 Minutos](https://cotocopositivo.vercel.app/guias/como-acalmar-ansiedade-no-trabalho)
 - [Como Começar a Meditar em 3 Minutos Mesmo Com a Mente Agitada](https://cotocopositivo.vercel.app/guias/como-comecar-a-meditar-em-3-minutos)
@@ -69,6 +72,7 @@
 - [Detox de Dopamina Prático para Recuperar Seu Foco em 7 Dias](https://cotocopositivo.vercel.app/guias/detox-dopamina-para-voltar-a-focar)
 - [Disciplina Matinal Realista Sem Precisar Acordar às 5h da Manhã](https://cotocopositivo.vercel.app/guias/disciplina-matinal-sem-acordar-as-5h)
 - [Estoicismo Prático: Como Parar de Sofrer pelo Que Você Não Controla](https://cotocopositivo.vercel.app/guias/estoicismo-aplicado-ao-estresse-diario)
+- [Exercício de Gratidão Diária em 2 Minutos (Sem Frases Prontas)](https://cotocopositivo.vercel.app/guias/exercicio-de-gratidao-diaria-2-minutos)
 - [Exercício de Gratidão Diária Simples Que Não Parece Clichê](https://cotocopositivo.vercel.app/guias/exercicio-de-gratidao-diaria-simples)
 - [Foco Profundo no Trabalho: Como Produzir 4 Horas em 90 Minutos](https://cotocopositivo.vercel.app/guias/foco-profundo-no-trabalho-remoto)
 - [Hábitos Atômicos na Prática: 4 Leis em 5 Minutos](https://cotocopositivo.vercel.app/habitos-atomicos-na-pratica)

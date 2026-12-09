@@ -34,6 +34,16 @@
   - Exercícios de descarrego mental, respiração e prioridade única
   - Entrega digital imediata via Hotmart com garantia de 7 dias
 
+### O Alfabeto da Gratidão (`alfabeto-gratidao`)
+- **Preço:** R$ 14,90 (Pagamento único avulso)
+- **URL:** https://cotocopositivo.vercel.app/alfabeto-da-gratidao
+- **Público-alvo:** Pessoas que querem 26 dias de clareza mental e gratidão aplicada em 2 minutos por dia, sem hype.
+- **Problema que resolve:** Mente acelerada, ansiedade matinal e abandono de diários longos por falta de tempo e estrutura objetiva.
+- **Diferenciais:**
+  - Degustação gratuita interativa das letras A, B e C direto no navegador
+  - 26 cards completos de A a Z bilíngues (PT | EN) com insight de 15s, comando prático de 2min e salvamento automático
+  - Gerador de Caderno PDF A4 limpo em 1 clique (@media print) + opção de cartão de presente 1080x1080
+
 ## Ferramentas Gratuitas Interativas
 
 ### Termômetro de Clareza Mental (60s)
@@ -52,8 +62,10 @@
 - **URL:** https://cotocopositivo.vercel.app/wrapped
 - **Descrição:** Fluxo interativo em 4 perguntas (ou geração em 1 clique com a Reflexão de Hoje) que renderiza cartão visual em Canvas para Stories (1080x1920) e Feed (1080x1350).
 
-## Todos os 48 Guias Práticos (`guias/*.html`)
+## Todos os 51 Guias Práticos (`guias/*.html`)
 
+- **[Caderno de Gratidão Prático em PDF A4: Como Usar Papel Sem Complicação](https://cotocopositivo.vercel.app/guias/caderno-de-gratidao-pratico-pdf)** (`guias/caderno-de-gratidao-pratico-pdf.html`): Escrever à mão em folhas A4 limpas desacelera o pensamento acelerado e cria um registro tangível de evolução em 26 dias. — Resumo prático: Um bom caderno de gratidão prático cabe em 2 minutos por dia, usa linhas pontilhadas limpas e combina insight curto com ação.
+- **[Como Acabar com a Ansiedade Matinal Sem Pegar no Celular](https://cotocopositivo.vercel.app/guias/como-acabar-com-ansiedade-matinal-sem-celular)** (`guias/como-acabar-com-ansiedade-matinal-sem-celular.html`): Olhar notificações nos primeiros 5 minutos do dia dispara cortisol e entrega sua atenção para urgências alheias. Veja como proteger a manhã. — Resumo prático: Deixe o celular fora do alcance da cama, hidrate-se e faça 2 minutos de clareza guiada no papel ou em um caderno digital offline.
 - **[Como Acalmar a Mente Ansiosa em 5 Minutos Sem Técnicas Complexas](https://cotocopositivo.vercel.app/guias/como-acalmar-a-mente-ansiosa-em-5-minutos)** (`guias/como-acalmar-a-mente-ansiosa-em-5-minutos.html`): Quando os pensamentos disparam, tentar "pensar positivo" não funciona. É preciso agir primeiro no corpo e na atenção imediata. — Resumo prático: Use ancoragem sensorial 5-4-3-2-1, expiração mais longa que a inspiração e escolha uma única micro-tarefa concreta.
 - **[Como Acalmar a Ansiedade no Trabalho em Menos de 5 Minutos](https://cotocopositivo.vercel.app/guias/como-acalmar-ansiedade-no-trabalho)** (`guias/como-acalmar-ansiedade-no-trabalho.html`): Excesso de abas abertas e urgências simultâneas colocam o corpo em estado de alerta contínuo. Veja como baixar o ruído rápido. — Resumo prático: Descarregue pendências no papel, faça 6 ciclos de respiração lenta e escolha apenas a próxima ação executável.
 - **[Como Começar a Meditar em 3 Minutos Mesmo Com a Mente Agitada](https://cotocopositivo.vercel.app/guias/como-comecar-a-meditar-em-3-minutos)** (`guias/como-comecar-a-meditar-em-3-minutos.html`): Você não precisa "esvaziar a mente" nem sentar em posição desconfortável. Meditar é apenas treinar o retorno da atenção. — Resumo prático: Sente-se confortável, conte 10 respirações observando o ar entrar e sair e volte sem se julgar quando distrair.
@@ -95,6 +107,7 @@
 - **[Detox de Dopamina Prático para Recuperar Seu Foco em 7 Dias](https://cotocopositivo.vercel.app/guias/detox-dopamina-para-voltar-a-focar)** (`guias/detox-dopamina-para-voltar-a-focar.html`): Vídeos curtos e rolagens infinitas recalibram seu cérebro para rejeitar tarefas lentas como ler, estudar ou planejar. — Resumo prático: Remova gatilhos de rolagem automática pela manhã e reintroduza blocos curtos de leitura e silêncio.
 - **[Disciplina Matinal Realista Sem Precisar Acordar às 5h da Manhã](https://cotocopositivo.vercel.app/guias/disciplina-matinal-sem-acordar-as-5h)** (`guias/disciplina-matinal-sem-acordar-as-5h.html`): Você não precisa de um ritual de duas horas ao amanhecer. Precisa proteger os primeiros 20 minutos do dia contra o ruído. — Resumo prático: Disciplina matinal nasce de previsibilidade: água, luz natural, zero notificações e uma prioridade definida na noite anterior.
 - **[Estoicismo Prático: Como Parar de Sofrer pelo Que Você Não Controla](https://cotocopositivo.vercel.app/guias/estoicismo-aplicado-ao-estresse-diario)** (`guias/estoicismo-aplicado-ao-estresse-diario.html`): Grande parte da ansiedade diária vem de gastar energia tentando controlar reações alheias, trânsito, mercado ou o passado. — Resumo prático: Divida qualquer problema em duas colunas: o que depende da sua ação agora e o que não depende.
+- **[Exercício de Gratidão Diária em 2 Minutos (Sem Frases Prontas)](https://cotocopositivo.vercel.app/guias/exercicio-de-gratidao-diaria-2-minutos)** (`guias/exercicio-de-gratidao-diaria-2-minutos.html`): Gratidão só funciona para clareza mental quando sai da obrigação genérica e vira observação concreta do que já sustenta o seu dia. — Resumo prático: Em vez de repetir listas mecânicas, escolha 1 letra ou tema por dia, anote 1 fato específico e execute 1 micro-ação em 2 minutos.
 - **[Exercício de Gratidão Diária Simples Que Não Parece Clichê](https://cotocopositivo.vercel.app/guias/exercicio-de-gratidao-diaria-simples)** (`guias/exercicio-de-gratidao-diaria-simples.html`): Anotar frases genéricas todo dia vira obrigação vazia. A prática funciona quando você treina o cérebro a notar detalhes específicos. — Resumo prático: Em 2 minutos à noite, registre 1 fato concreto do dia, 1 pessoa que ajudou você e 1 aprendizado prático.
 - **[Foco Profundo no Trabalho: Como Produzir 4 Horas em 90 Minutos](https://cotocopositivo.vercel.app/guias/foco-profundo-no-trabalho-remoto)** (`guias/foco-profundo-no-trabalho-remoto.html`): Trabalhar 10 horas fragmentadas cansa mais e entrega menos do que um único bloco de foco profundo sem interrupções. — Resumo prático: Agrupe notificações, defina um entregável mensurável e proteja blocos de 45 a 90 minutos no calendário.
 - **[Hábitos Atômicos na Prática: 4 Leis em 5 Minutos](https://cotocopositivo.vercel.app/habitos-atomicos-na-pratica)** (`guias/habitos-atomicos-na-pratica.html`): Como aplicar Hábitos Atômicos na rotina real: deixe o hábito óbvio, atrativo, fácil em 2 minutos e satisfatório com registro visual diário. — Resumo prático: Empilhe o novo hábito em uma âncora existente, reduza a versão inicial para 2 minutos, prepare o ambiente na véspera e marque um "X" visual ao concluir.

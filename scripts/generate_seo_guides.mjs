@@ -765,6 +765,60 @@ const GUIDES = [
       ['Preciso guardar tudo o que escrevo?', 'Não. O benefício principal acontece no ato de organizar e externalizar os pensamentos no papel.'],
       ['Posso digitar em vez de escrever à mão?', 'Pode, mas escrever à mão em um caderno evita notificações e desacelera o pensamento na medida certa.']
     ]
+  },
+  {
+    slug: 'exercicio-de-gratidao-diaria-2-minutos',
+    eyebrow: 'Gratidão Aplicada',
+    title: 'Exercício de Gratidão Diária em 2 Minutos (Sem Frases Prontas)',
+    lead: 'Gratidão só funciona para clareza mental quando sai da obrigação genérica e vira observação concreta do que já sustenta o seu dia.',
+    summary: 'Em vez de repetir listas mecânicas, escolha 1 letra ou tema por dia, anote 1 fato específico e execute 1 micro-ação em 2 minutos.',
+    problemTitle: 'Por que listas genéricas de gratidão perdem efeito na primeira semana',
+    problemText: 'Escrever as mesmas três palavras no automático não muda o estado de alerta do cérebro. O sistema nervoso precisa de novidade concreta e conexão com ação real.',
+    steps: [
+      ['1. Comece pelo corpo antes de pensar', 'Beba um copo de água ou faça 3 expirações longas para sair do modo de urgência.'],
+      ['2. Observe 1 recurso específico de hoje', 'Anote um detalhe real: uma conversa útil, uma ferramenta que funcionou ou um momento de silêncio.'],
+      ['3. Feche com um comando prático de 2 minutos', 'Transforme a observação em gesto concreto usando um roteiro sequencial como O Alfabeto da Gratidão.']
+    ],
+    faqs: [
+      ['Qual o melhor horário para o exercício de 2 minutos?', 'Logo após acordar (antes de abrir mensagens) ou na pausa do café da manhã.'],
+      ['Onde testar esse formato na prática?', 'Você pode testar gratuitamente as letras A, B e C em /alfabeto-da-gratidao ou medir seu nível atual em /diagnostico-mental.']
+    ]
+  },
+  {
+    slug: 'como-acabar-com-ansiedade-matinal-sem-celular',
+    eyebrow: 'Manhã Sem Ruído',
+    title: 'Como Acabar com a Ansiedade Matinal Sem Pegar no Celular',
+    lead: 'Olhar notificações nos primeiros 5 minutos do dia dispara cortisol e entrega sua atenção para urgências alheias. Veja como proteger a manhã.',
+    summary: 'Deixe o celular fora do alcance da cama, hidrate-se e faça 2 minutos de clareza guiada no papel ou em um caderno digital offline.',
+    problemTitle: 'O sequestro de atenção nos primeiros 120 segundos do dia',
+    problemText: 'Ao acordar, o cérebro passa da onda teta para alfa e está altamente sugestionável. Notícias e mensagens ativam comparação e urgência imediata.',
+    steps: [
+      ['1. Crie distância física do aparelho', 'Carregue o celular fora da cama e use um despertador simples ou deixe o aparelho no silencioso até tomar água.'],
+      ['2. Substitua o feed por uma âncora de 2 minutos', 'Abra um exercício curto de escrita ou gratidão aplicada para dar direção ao próprio pensamento.'],
+      ['3. Defina 1 única prioridade antes das telas', 'Quando você sabe o que importa hoje, o ruído das notificações perde força.']
+    ],
+    faqs: [
+      ['Quanto tempo preciso ficar longe do celular ao acordar?', 'Apenas 15 a 20 minutos já mudam drasticamente o nível de ansiedade matinal.'],
+      ['Como medir se minha sobrecarga está alta?', 'Faça o Termômetro de Clareza Mental em /diagnostico-mental e teste o método em /alfabeto-da-gratidao.']
+    ]
+  },
+  {
+    slug: 'caderno-de-gratidao-pratico-pdf',
+    eyebrow: 'Caderno Imprimível A4',
+    title: 'Caderno de Gratidão Prático em PDF A4: Como Usar Papel Sem Complicação',
+    lead: 'Escrever à mão em folhas A4 limpas desacelera o pensamento acelerado e cria um registro tangível de evolução em 26 dias.',
+    summary: 'Um bom caderno de gratidão prático cabe em 2 minutos por dia, usa linhas pontilhadas limpas e combina insight curto com ação.',
+    problemTitle: 'Por que planners complexos acabam abandonados na gaveta',
+    problemText: 'Cadernos cheios de gráficos e perguntas intermináveis exigem 20 minutos por dia. Na primeira semana corrida, o hábito quebra por excesso de atrito.',
+    steps: [
+      ['1. Prefira layout minimalista em fundo branco A4', 'Duas letras ou dois dias por folha economizam papel e tornam a leitura leve.'],
+      ['2. Combine 1 insight curto + 1 comando prático', 'Saber o porquê em 15 segundos e agir em 2 minutos evita que o preenchimento vire tarefa chata.'],
+      ['3. Imprima ou preencha no navegador com backup', 'Use O Alfabeto da Gratidão (/alfabeto-da-gratidao) para testar grátis e gerar seu PDF A4 limpo em 1 clique.']
+    ],
+    faqs: [
+      ['Preciso imprimir todas as páginas de uma vez?', 'Não. Você pode imprimir a capa, as instruções e ir imprimindo as folhas conforme avança no ciclo de A a Z.'],
+      ['Funciona para presentear alguém?', 'Sim, o formato em PDF A4 e acesso digital permite gerar um cartão personalizado de presente em 1080x1080.']
+    ]
   }
 ];
 
@@ -909,8 +963,8 @@ function renderGuide(g, datePublished) {
         <p>Saia da teoria agora com nosso diagnóstico gratuito ou protocolos guiados:</p>
         <div class="dual-cta-grid">
           <a href="/diagnostico-mental" class="cta-btn-primary">🧭 Fazer Diagnóstico Mental (60s)</a>
-          <a href="/dia-1-gratis" class="cta-btn-secondary">⚡ Testar Dia 1 Grátis</a>
-          <a href="/desafio-30-dias" class="cta-btn-secondary">✨ Desafio 30 Dias (R$ 19,90)</a>
+          <a href="/alfabeto-da-gratidao" class="cta-btn-secondary">✨ Alfabeto da Gratidão (A–C Grátis)</a>
+          <a href="/desafio-30-dias" class="cta-btn-secondary">🔥 Desafio 30 Dias (R$ 19,90)</a>
         </div>
       </section>
     </article>

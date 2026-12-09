@@ -1,0 +1,1029 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Caderno Digital A–Z — O Alfabeto da Gratidão | @cotocopositivo</title>
+  <meta name="description" content="Área de uso do caderno O Alfabeto da Gratidão: 26 exercícios práticos de A a Z em PT | EN, salvamento automático e gerador de PDF A4 imprimível.">
+  <meta name="theme-color" content="#FFFFFF">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="canonical" href="https://cotocopositivo.vercel.app/alfabeto-da-gratidao/acesso">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="CotocoPositivo">
+  <meta property="og:title" content="Caderno Digital A–Z — O Alfabeto da Gratidão | @cotocopositivo">
+  <meta property="og:description" content="26 exercícios práticos de A a Z em PT | EN com salvamento automático e PDF A4 imprimível.">
+  <meta property="og:url" content="https://cotocopositivo.vercel.app/alfabeto-da-gratidao/acesso">
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="icon" href="/assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #FFFFFF;
+      --deep: #082F49;
+      --accent: #0284C7;
+      --amber: #D97706;
+      --amber-bright: #F59E0B;
+      --amber-soft: #FEF3C7;
+      --border: rgba(8, 47, 73, 0.14);
+      --tint: rgba(2, 132, 199, 0.06);
+      --muted: #475569;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      background: var(--bg);
+      color: var(--deep);
+      font-family: 'Plus Jakarta Sans', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .topbar {
+      border-bottom: 1px solid var(--border);
+      background: var(--bg);
+      position: sticky;
+      top: 0;
+      z-index: 30;
+    }
+
+    .topbar-inner {
+      max-width: 1020px;
+      margin: 0 auto;
+      padding: 12px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      color: var(--deep);
+      font-weight: 800;
+      font-size: 1rem;
+      letter-spacing: -0.02em;
+    }
+
+    .brand-pill {
+      font-size: 0.7rem;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      padding: 3px 10px;
+      border-radius: 999px;
+      border: 1px solid var(--amber);
+      color: var(--amber);
+      background: var(--amber-soft);
+    }
+
+    .top-controls {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .lang-toggle {
+      display: inline-flex;
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      overflow: hidden;
+      background: #FFFFFF;
+    }
+
+    .lang-btn {
+      border: none;
+      background: transparent;
+      color: var(--muted);
+      font-family: inherit;
+      font-weight: 800;
+      font-size: 0.78rem;
+      padding: 6px 12px;
+      cursor: pointer;
+    }
+
+    .lang-btn.active {
+      background: var(--deep);
+      color: #FFFFFF;
+    }
+
+    .btn-print {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 8px 14px;
+      border-radius: 10px;
+      border: none;
+      background: linear-gradient(135deg, #F59E0B, #D97706);
+      color: #FFFFFF;
+      font-family: inherit;
+      font-weight: 800;
+      font-size: 0.85rem;
+      cursor: pointer;
+    }
+
+    .btn-print:hover { opacity: 0.94; }
+
+    .back-link {
+      text-decoration: none;
+      color: var(--accent);
+      font-weight: 700;
+      font-size: 0.85rem;
+    }
+
+    .page {
+      max-width: 1020px;
+      margin: 0 auto;
+      padding: 28px 20px 64px;
+    }
+
+    .dashboard-card {
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 24px;
+      background: linear-gradient(135deg, rgba(2, 132, 199, 0.05), rgba(245, 158, 11, 0.06));
+      margin-bottom: 24px;
+    }
+
+    .dashboard-top {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+      margin-bottom: 16px;
+    }
+
+    h1 {
+      font-size: clamp(1.55rem, 3.4vw, 2.2rem);
+      font-weight: 800;
+      letter-spacing: -0.03em;
+      line-height: 1.18;
+      margin-bottom: 6px;
+    }
+
+    .lead {
+      font-size: 0.96rem;
+      color: var(--muted);
+      max-width: 660px;
+    }
+
+    .stats-row {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .stat-pill {
+      background: #FFFFFF;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 10px 14px;
+      min-width: 138px;
+    }
+
+    .stat-label {
+      font-size: 0.72rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--muted);
+    }
+
+    .stat-value {
+      font-size: 1.25rem;
+      font-weight: 800;
+      color: var(--deep);
+    }
+
+    .progress-track {
+      width: 100%;
+      height: 10px;
+      border-radius: 999px;
+      background: rgba(8, 47, 73, 0.1);
+      overflow: hidden;
+      margin-bottom: 16px;
+    }
+
+    .progress-fill {
+      height: 100%;
+      width: 0%;
+      background: linear-gradient(90deg, #0284C7, #F59E0B);
+      transition: width 0.25s ease;
+    }
+
+    .filter-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .filter-pills {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .filter-btn {
+      padding: 7px 14px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: #FFFFFF;
+      color: var(--deep);
+      font-family: inherit;
+      font-weight: 700;
+      font-size: 0.82rem;
+      cursor: pointer;
+    }
+
+    .filter-btn.active {
+      background: var(--deep);
+      color: #FFFFFF;
+      border-color: var(--deep);
+    }
+
+    .az-jump {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 5px;
+      margin-bottom: 22px;
+    }
+
+    .jump-chip {
+      width: 30px;
+      height: 30px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: #FFFFFF;
+      color: var(--deep);
+      font-size: 0.78rem;
+      font-weight: 800;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .jump-chip.done {
+      background: #059669;
+      border-color: #059669;
+      color: #FFFFFF;
+    }
+
+    .cards-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 18px;
+    }
+
+    .letter-card {
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 20px;
+      background: #FFFFFF;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      scroll-margin-top: 76px;
+    }
+
+    .letter-card.is-done {
+      border-color: rgba(5, 150, 105, 0.55);
+      background: rgba(5, 150, 105, 0.02);
+    }
+
+    .card-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .card-title-wrap {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .letter-box {
+      width: 40px;
+      height: 40px;
+      border-radius: 10px;
+      background: var(--deep);
+      color: #FFFFFF;
+      font-weight: 800;
+      font-size: 1.15rem;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .letter-card.is-done .letter-box {
+      background: #059669;
+    }
+
+    .card-title {
+      font-size: 1.05rem;
+      font-weight: 800;
+      line-height: 1.25;
+    }
+
+    .sub-block {
+      padding: 11px 13px;
+      border-radius: 10px;
+      background: var(--tint);
+      font-size: 0.88rem;
+    }
+
+    .sub-block.amber {
+      background: rgba(245, 158, 11, 0.09);
+      border: 1px solid rgba(217, 119, 6, 0.22);
+    }
+
+    .sub-label {
+      display: block;
+      font-size: 0.7rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.07em;
+      color: var(--accent);
+      margin-bottom: 3px;
+    }
+
+    .sub-block.amber .sub-label {
+      color: var(--amber);
+    }
+
+    .card-textarea {
+      width: 100%;
+      min-height: 82px;
+      padding: 10px 12px;
+      border-radius: 10px;
+      border: 1.5px solid var(--border);
+      font-family: inherit;
+      font-size: 0.88rem;
+      color: var(--deep);
+      resize: vertical;
+    }
+
+    .card-textarea:focus {
+      outline: none;
+      border-color: var(--accent);
+    }
+
+    .card-actions {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-top: auto;
+    }
+
+    .save-hint {
+      font-size: 0.76rem;
+      color: var(--muted);
+      font-weight: 600;
+    }
+
+    .done-toggle {
+      padding: 8px 13px;
+      border-radius: 9px;
+      border: 1.5px solid var(--accent);
+      background: #FFFFFF;
+      color: var(--accent);
+      font-family: inherit;
+      font-weight: 800;
+      font-size: 0.8rem;
+      cursor: pointer;
+    }
+
+    .done-toggle.active {
+      background: #059669;
+      border-color: #059669;
+      color: #FFFFFF;
+    }
+
+    /* Hidden on screen, rendered cleanly for A4 print */
+    .print-workbook {
+      display: none;
+    }
+
+    @media print {
+      @page {
+        size: A4 portrait;
+        margin: 14mm;
+      }
+
+      body {
+        background: #FFFFFF !important;
+        color: #082F49 !important;
+      }
+
+      .no-print {
+        display: none !important;
+      }
+
+      .print-workbook {
+        display: block !important;
+        background: #FFFFFF;
+        color: #082F49;
+      }
+
+      .print-cover {
+        min-height: 258mm;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        border: 2px solid #082F49;
+        border-radius: 12px;
+        padding: 24mm 18mm;
+        page-break-after: always;
+        break-after: page;
+      }
+
+      .print-brand {
+        font-size: 11pt;
+        font-weight: 800;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+        color: #0284C7;
+      }
+
+      .print-cover-title {
+        font-size: 32pt;
+        font-weight: 800;
+        line-height: 1.12;
+        letter-spacing: -0.03em;
+        margin: 10mm 0 5mm;
+        color: #082F49;
+      }
+
+      .print-cover-sub {
+        font-size: 13pt;
+        color: #334155;
+        max-width: 140mm;
+      }
+
+      .print-cover-fields {
+        margin-top: 20mm;
+        display: flex;
+        flex-direction: column;
+        gap: 10mm;
+      }
+
+      .print-field-line {
+        border-bottom: 1px dotted #64748B;
+        padding-bottom: 3mm;
+        font-size: 10.5pt;
+        font-weight: 700;
+        color: #082F49;
+      }
+
+      .print-instructions {
+        min-height: 258mm;
+        padding: 12mm 10mm;
+        border: 1px solid #CBD5E1;
+        border-radius: 10px;
+        page-break-after: always;
+        break-after: page;
+      }
+
+      .print-instructions h2 {
+        font-size: 20pt;
+        font-weight: 800;
+        margin-bottom: 6mm;
+        color: #082F49;
+      }
+
+      .print-instructions p,
+      .print-instructions li {
+        font-size: 10.5pt;
+        line-height: 1.6;
+        color: #1E293B;
+        margin-bottom: 4mm;
+      }
+
+      .print-instructions ol {
+        padding-left: 6mm;
+        margin: 6mm 0;
+      }
+
+      .print-pair-page {
+        display: flex;
+        flex-direction: column;
+        gap: 10mm;
+        page-break-after: always;
+        break-after: page;
+      }
+
+      .print-pair-page:last-child {
+        page-break-after: auto;
+        break-after: auto;
+      }
+
+      .print-letter-block {
+        border: 1px solid #CBD5E1;
+        border-radius: 10px;
+        padding: 7mm 8mm;
+        background: #FFFFFF;
+      }
+
+      .print-letter-head {
+        display: flex;
+        align-items: center;
+        gap: 4mm;
+        margin-bottom: 4mm;
+      }
+
+      .print-letter-badge {
+        width: 10mm;
+        height: 10mm;
+        border-radius: 2.5mm;
+        background: #082F49;
+        color: #FFFFFF;
+        font-weight: 800;
+        font-size: 13pt;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+      }
+
+      .print-letter-name {
+        font-size: 13.5pt;
+        font-weight: 800;
+        color: #082F49;
+      }
+
+      .print-meta-box {
+        margin-bottom: 3.5mm;
+        font-size: 9.5pt;
+        line-height: 1.45;
+        color: #1E293B;
+      }
+
+      .print-meta-box strong {
+        color: #0284C7;
+        text-transform: uppercase;
+        font-size: 8pt;
+        letter-spacing: 0.05em;
+        display: block;
+      }
+
+      .print-meta-box.amber strong {
+        color: #D97706;
+      }
+
+      .print-dotted-area {
+        margin-top: 4mm;
+      }
+
+      .print-dotted-label {
+        font-size: 8pt;
+        font-weight: 800;
+        text-transform: uppercase;
+        letter-spacing: 0.05em;
+        color: #475569;
+        margin-bottom: 2mm;
+      }
+
+      .print-saved-note {
+        font-size: 9.5pt;
+        color: #082F49;
+        padding: 2mm 0;
+        border-bottom: 1px dotted #94A3B8;
+        margin-bottom: 2mm;
+      }
+
+      .print-dotted-line {
+        height: 8mm;
+        border-bottom: 1px dotted #94A3B8;
+      }
+
+      .print-page-footer {
+        display: flex;
+        justify-content: space-between;
+        font-size: 8pt;
+        color: #64748B;
+        margin-top: 2mm;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar no-print">
+    <div class="topbar-inner">
+      <a href="/" class="brand">
+        <span>@cotocopositivo</span>
+        <span class="brand-pill" id="ui-pill">Caderno A–Z</span>
+      </a>
+      <div class="top-controls">
+        <div class="lang-toggle" role="group" aria-label="Idioma / Language">
+          <button type="button" class="lang-btn active" id="lang-pt-btn" data-lang="pt">PT</button>
+          <button type="button" class="lang-btn" id="lang-en-btn" data-lang="en">EN</button>
+        </div>
+        <button type="button" id="btn-print-pdf" class="btn-print">🖨️ Baixar Caderno PDF A4</button>
+        <a href="/alfabeto-da-gratidao" class="back-link" id="ui-back-offer">← Oferta</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="page no-print">
+    <section class="dashboard-card">
+      <div class="dashboard-top">
+        <div>
+          <h1 id="ui-h1">O Alfabeto da Gratidão (A–Z)</h1>
+          <p class="lead" id="ui-lead">26 exercícios de 2 minutos para praticar clareza mental e gratidão aplicada sem hype. Tudo fica salvo automaticamente no seu navegador.</p>
+        </div>
+        <div class="stats-row">
+          <div class="stat-pill">
+            <div class="stat-label" id="ui-progress-label">Progresso</div>
+            <div class="stat-value" id="ui-progress-value">0/26 concluídas</div>
+          </div>
+          <div class="stat-pill">
+            <div class="stat-label" id="ui-streak-label">Sequência</div>
+            <div class="stat-value" id="ui-streak-value">0 dias</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="progress-track" aria-hidden="true">
+        <div class="progress-fill" id="ui-progress-fill"></div>
+      </div>
+
+      <div class="filter-bar">
+        <div class="filter-pills" role="group" aria-label="Filtrar letras">
+          <button type="button" class="filter-btn active" data-filter="all" id="filter-all-btn">Todas (26)</button>
+          <button type="button" class="filter-btn" data-filter="pending" id="filter-pending-btn">Pendentes</button>
+          <button type="button" class="filter-btn" data-filter="done" id="filter-done-btn">Concluídas</button>
+        </div>
+      </div>
+    </section>
+
+    <nav class="az-jump" id="az-jump-bar" aria-label="Atalho de A a Z"></nav>
+    <section class="cards-grid" id="alfabeto-cards-grid"></section>
+  </main>
+
+  <section class="print-workbook" id="print-workbook" aria-hidden="true"></section>
+
+  <script src="/js/alfabeto-data.js"></script>
+  <script>
+    (function () {
+      'use strict';
+
+      var STORAGE_KEY = 'cotoco_alfabeto_gratidao_v1';
+      var LANG_KEY = 'cotoco_alfabeto_lang_v1';
+      var data = Array.isArray(window.ALFABETO_GRATIDAO_DATA) ? window.ALFABETO_GRATIDAO_DATA : [];
+      var currentLang = 'pt';
+      var currentFilter = 'all';
+
+      var UI_COPY = {
+        pt: {
+          pill: 'Caderno A–Z',
+          printBtn: '🖨️ Baixar Caderno PDF A4',
+          backOffer: '← Oferta',
+          h1: 'O Alfabeto da Gratidão (A–Z)',
+          lead: '26 exercícios de 2 minutos para praticar clareza mental e gratidão aplicada sem hype. Tudo fica salvo automaticamente no seu navegador.',
+          progressLabel: 'Progresso',
+          completedSuffix: 'concluídas',
+          streakLabel: 'Sequência',
+          daysUnit: 'dias',
+          filterAll: 'Todas (26)',
+          filterPending: 'Pendentes',
+          filterDone: 'Concluídas',
+          insightLabel: 'Insight de 15 segundos',
+          commandLabel: 'Comando Prático de 2 minutos',
+          placeholder: 'Seu registro de 2 minutos (salvo automaticamente)...',
+          savedHint: '✓ Salvo automaticamente',
+          readyHint: 'Salvo localmente ao digitar',
+          markDone: 'Concluir',
+          markedDone: '✓ Concluída',
+          printCoverBrand: '@cotocopositivo • Caderno Imprimível A4',
+          printCoverTitle: 'O Alfabeto da Gratidão',
+          printCoverSub: '26 dias de clareza mental e gratidão aplicada em 2 minutos por dia — sem hype.',
+          printCoverName: 'Nome:',
+          printCoverDate: 'Data de início:',
+          printCoverFooter: 'cotocopositivo.vercel.app/alfabeto-da-gratidao',
+          printInstTitle: 'Como usar este caderno em 2 minutos por dia',
+          printInstIntro: 'Você não precisa de rituais longos nem de frases prontas. Este caderno foi desenhado para funcionar nos dias corridos:',
+          printInstSteps: [
+            '1. Escolha 1 letra por dia (de A até Z) logo após acordar ou na pausa do café.',
+            '2. Leia o Insight de 15 segundos para entender o mecanismo mental daquele dia.',
+            '3. Execute o Comando Prático de 2 minutos e preencha as linhas pontilhadas com honestidade.',
+            '4. Se pular um dia, não recomece do zero: apenas continue na próxima letra.'
+          ],
+          printInstClosing: 'Constância vence intensidade. Bom ciclo de 26 dias.',
+          printNotesLabel: 'Seu registro manuscrito:'
+        },
+        en: {
+          pill: 'A–Z Workbook',
+          printBtn: '🖨️ Download A4 PDF Workbook',
+          backOffer: '← Offer',
+          h1: 'The Gratitude Alphabet (A–Z)',
+          lead: '26 two-minute exercises for practical mental clarity and grounded gratitude with zero hype. Everything auto-saves locally in your browser.',
+          progressLabel: 'Progress',
+          completedSuffix: 'completed',
+          streakLabel: 'Streak',
+          daysUnit: 'days',
+          filterAll: 'All (26)',
+          filterPending: 'Pending',
+          filterDone: 'Completed',
+          insightLabel: '15-second Insight',
+          commandLabel: '2-minute Practical Command',
+          placeholder: 'Your 2-minute reflection (auto-saved)...',
+          savedHint: '✓ Auto-saved',
+          readyHint: 'Auto-saved locally as you type',
+          markDone: 'Complete',
+          markedDone: '✓ Completed',
+          printCoverBrand: '@cotocopositivo • Printable A4 Workbook',
+          printCoverTitle: 'The Gratitude Alphabet',
+          printCoverSub: '26 days of mental clarity and grounded gratitude in 2 minutes a day — zero hype.',
+          printCoverName: 'Name:',
+          printCoverDate: 'Start date:',
+          printCoverFooter: 'cotocopositivo.vercel.app/alfabeto-da-gratidao',
+          printInstTitle: 'How to use this workbook in 2 minutes a day',
+          printInstIntro: 'You do not need long rituals or forced positivity. This workbook is built for busy real-world days:',
+          printInstSteps: [
+            '1. Pick 1 letter per day (A through Z) right after waking up or during your morning coffee.',
+            '2. Read the 15-second Insight to understand the mental shift for that day.',
+            '3. Run the 2-minute Practical Command and fill in the dotted lines honestly.',
+            '4. If you miss a day, do not restart from zero: simply continue with the next letter.'
+          ],
+          printInstClosing: 'Consistency beats intensity. Enjoy your 26-day cycle.',
+          printNotesLabel: 'Your handwritten reflection:'
+        }
+      };
+
+      function loadState() {
+        try {
+          var raw = JSON.parse(localStorage.getItem(STORAGE_KEY) || '{}');
+          return {
+            notes: raw && typeof raw.notes === 'object' && raw.notes ? raw.notes : {},
+            done: Array.isArray(raw && raw.done) ? raw.done : []
+          };
+        } catch (_e) {
+          return { notes: {}, done: [] };
+        }
+      }
+
+      function saveState(state) {
+        try {
+          localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+        } catch (_e) {}
+      }
+
+      function calcStreak(doneList) {
+        var streak = 0;
+        var best = 0;
+        for (var i = 0; i < data.length; i += 1) {
+          if (doneList.indexOf(data[i].letter) !== -1) {
+            streak += 1;
+            if (streak > best) best = streak;
+          } else {
+            streak = 0;
+          }
+        }
+        return best;
+      }
+
+      function escapeHtml(str) {
+        return String(str || '')
+          .replace(/&/g, '&amp;')
+          .replace(/</g, '&lt;')
+          .replace(/>/g, '&gt;')
+          .replace(/"/g, '&quot;');
+      }
+
+      function updateUiCopy() {
+        var copy = UI_COPY[currentLang];
+        document.documentElement.lang = currentLang === 'en' ? 'en' : 'pt-BR';
+        document.getElementById('ui-pill').textContent = copy.pill;
+        document.getElementById('btn-print-pdf').textContent = copy.printBtn;
+        document.getElementById('ui-back-offer').textContent = copy.backOffer;
+        document.getElementById('ui-h1').textContent = copy.h1;
+        document.getElementById('ui-lead').textContent = copy.lead;
+        document.getElementById('ui-progress-label').textContent = copy.progressLabel;
+        document.getElementById('ui-streak-label').textContent = copy.streakLabel;
+        document.getElementById('filter-all-btn').textContent = copy.filterAll;
+        document.getElementById('filter-pending-btn').textContent = copy.filterPending;
+        document.getElementById('filter-done-btn').textContent = copy.filterDone;
+
+        document.getElementById('lang-pt-btn').classList.toggle('active', currentLang === 'pt');
+        document.getElementById('lang-en-btn').classList.toggle('active', currentLang === 'en');
+      }
+
+      function updateStats(state) {
+        var copy = UI_COPY[currentLang];
+        var doneCount = state.done.length;
+        var streak = calcStreak(state.done);
+        var pct = Math.round((doneCount / data.length) * 100);
+        document.getElementById('ui-progress-value').textContent = doneCount + '/26 ' + copy.completedSuffix;
+        document.getElementById('ui-streak-value').textContent = streak + ' ' + copy.daysUnit;
+        document.getElementById('ui-progress-fill').style.width = pct + '%';
+      }
+
+      function renderJumpBar(state) {
+        var bar = document.getElementById('az-jump-bar');
+        bar.innerHTML = data.map(function (item) {
+          var isDone = state.done.indexOf(item.letter) !== -1;
+          return '<a href="#letter-' + item.letter + '" class="jump-chip' + (isDone ? ' done' : '') + '">' + item.letter + '</a>';
+        }).join('');
+      }
+
+      function renderCards() {
+        var state = loadState();
+        var copy = UI_COPY[currentLang];
+        var grid = document.getElementById('alfabeto-cards-grid');
+
+        updateStats(state);
+        renderJumpBar(state);
+
+        var filtered = data.filter(function (item) {
+          var isDone = state.done.indexOf(item.letter) !== -1;
+          if (currentFilter === 'done') return isDone;
+          if (currentFilter === 'pending') return !isDone;
+          return true;
+        });
+
+        grid.innerHTML = filtered.map(function (item) {
+          var content = item[currentLang];
+          var isDone = state.done.indexOf(item.letter) !== -1;
+          var noteVal = state.notes[item.letter] || '';
+          return [
+            '<article class="letter-card' + (isDone ? ' is-done' : '') + '" id="letter-' + item.letter + '">',
+            '  <div class="card-head">',
+            '    <div class="card-title-wrap">',
+            '      <span class="letter-box">' + item.letter + '</span>',
+            '      <h2 class="card-title">' + escapeHtml(content.title) + '</h2>',
+            '    </div>',
+            '  </div>',
+            '  <div class="sub-block">',
+            '    <span class="sub-label">' + copy.insightLabel + '</span>',
+            '    <p>' + escapeHtml(content.insight) + '</p>',
+            '  </div>',
+            '  <div class="sub-block amber">',
+            '    <span class="sub-label">' + copy.commandLabel + '</span>',
+            '    <p>' + escapeHtml(content.command) + '</p>',
+            '  </div>',
+            '  <textarea class="card-textarea" data-note-letter="' + item.letter + '" placeholder="' + escapeHtml(copy.placeholder) + '">' + escapeHtml(noteVal) + '</textarea>',
+            '  <div class="card-actions">',
+            '    <span class="save-hint" data-status-letter="' + item.letter + '">' + (noteVal ? copy.savedHint : copy.readyHint) + '</span>',
+            '    <button type="button" class="done-toggle' + (isDone ? ' active' : '') + '" data-done-letter="' + item.letter + '">' + (isDone ? copy.markedDone : copy.markDone) + '</button>',
+            '  </div>',
+            '</article>'
+          ].join('');
+        }).join('');
+
+        renderPrintWorkbook(state);
+      }
+
+      function renderPrintWorkbook(state) {
+        var copy = UI_COPY[currentLang];
+        var container = document.getElementById('print-workbook');
+        if (!container) return;
+
+        var coverHtml = [
+          '<div class="print-cover">',
+          '  <div>',
+          '    <div class="print-brand">' + escapeHtml(copy.printCoverBrand) + '</div>',
+          '    <h1 class="print-cover-title">' + escapeHtml(copy.printCoverTitle) + '</h1>',
+          '    <p class="print-cover-sub">' + escapeHtml(copy.printCoverSub) + '</p>',
+          '    <div class="print-cover-fields">',
+          '      <div class="print-field-line">' + escapeHtml(copy.printCoverName) + '</div>',
+          '      <div class="print-field-line">' + escapeHtml(copy.printCoverDate) + '</div>',
+          '    </div>',
+          '  </div>',
+          '  <div class="print-page-footer">',
+          '    <span>' + escapeHtml(copy.printCoverFooter) + '</span>',
+          '    <span>A4 • 26 Dias / Days</span>',
+          '  </div>',
+          '</div>'
+        ].join('');
+
+        var instructionsHtml = [
+          '<div class="print-instructions">',
+          '  <div class="print-brand">@cotocopositivo</div>',
+          '  <h2 style="margin-top:4mm;">' + escapeHtml(copy.printInstTitle) + '</h2>',
+          '  <p>' + escapeHtml(copy.printInstIntro) + '</p>',
+          '  <ol>' + copy.printInstSteps.map(function (s) { return '<li>' + escapeHtml(s) + '</li>'; }).join('') + '</ol>',
+          '  <p style="font-weight:700;color:#0284C7;margin-top:8mm;">' + escapeHtml(copy.printInstClosing) + '</p>',
+          '</div>'
+        ].join('');
+
+        var pairsHtml = [];
+        for (var i = 0; i < data.length; i += 2) {
+          var pair = [data[i], data[i + 1]].filter(Boolean);
+          var pageNum = Math.floor(i / 2) + 1;
+          var blocks = pair.map(function (item) {
+            var content = item[currentLang];
+            var savedNote = (state.notes[item.letter] || '').trim();
+            var linesCount = savedNote ? 3 : 4;
+            var dottedLines = '';
+            for (var l = 0; l < linesCount; l += 1) {
+              dottedLines += '<div class="print-dotted-line"></div>';
+            }
+            return [
+              '<div class="print-letter-block">',
+              '  <div class="print-letter-head">',
+              '    <span class="print-letter-badge">' + item.letter + '</span>',
+              '    <span class="print-letter-name">' + escapeHtml(content.title) + '</span>',
+              '  </div>',
+              '  <div class="print-meta-box"><strong>' + escapeHtml(copy.insightLabel) + '</strong>' + escapeHtml(content.insight) + '</div>',
+              '  <div class="print-meta-box amber"><strong>' + escapeHtml(copy.commandLabel) + '</strong>' + escapeHtml(content.command) + '</div>',
+              '  <div class="print-dotted-area">',
+              '    <div class="print-dotted-label">' + escapeHtml(copy.printNotesLabel) + '</div>',
+              (savedNote ? '    <div class="print-saved-note">' + escapeHtml(savedNote) + '</div>' : ''),
+              dottedLines,
+              '  </div>',
+              '</div>'
+            ].join('');
+          }).join('');
+
+          pairsHtml.push(
+            '<div class="print-pair-page">' +
+              blocks +
+              '<div class="print-page-footer"><span>@cotocopositivo • ' + escapeHtml(copy.printCoverTitle) + '</span><span>' + pageNum + ' / 13</span></div>' +
+            '</div>'
+          );
+        }
+
+        container.innerHTML = coverHtml + instructionsHtml + pairsHtml.join('');
+      }
+
+      document.addEventListener('DOMContentLoaded', function () {
+        try {
+          var savedLang = localStorage.getItem(LANG_KEY);
+          if (savedLang === 'en' || savedLang === 'pt') currentLang = savedLang;
+        } catch (_e) {}
+
+        updateUiCopy();
+        renderCards();
+
+        document.getElementById('lang-pt-btn').addEventListener('click', function () {
+          currentLang = 'pt';
+          try { localStorage.setItem(LANG_KEY, 'pt'); } catch (_e) {}
+          updateUiCopy();
+          renderCards();
+        });
+
+        document.getElementById('lang-en-btn').addEventListener('click', function () {
+          currentLang = 'en';
+          try { localStorage.setItem(LANG_KEY, 'en'); } catch (_e) {}
+          updateUiCopy();
+          renderCards();
+        });
+
+        var filterBtns = document.querySelectorAll('.filter-btn');
+        for (var i = 0; i < filterBtns.length; i += 1) {
+          filterBtns[i].addEventListener('click', function () {
+            currentFilter = this.getAttribute('data-filter');
+            for (var j = 0; j < filterBtns.length; j += 1) {
+              filterBtns[j].classList.toggle('active', filterBtns[j] === this);
+            }
+            renderCards();
+          });
+        }
+
+        var grid = document.getElementById('alfabeto-cards-grid');
+        grid.addEventListener('input', function (ev) {
+          var target = ev.target;
+          var letter = target && target.getAttribute('data-note-letter');
+          if (!letter) return;
+          var state = loadState();
+          state.notes[letter] = target.value;
+          saveState(state);
+          var statusEl = grid.querySelector('[data-status-letter="' + letter + '"]');
+          if (statusEl) statusEl.textContent = UI_COPY[currentLang].savedHint;
+          renderPrintWorkbook(state);
+        });
+
+        grid.addEventListener('click', function (ev) {
+          var btn = ev.target && ev.target.closest('[data-done-letter]');
+          if (!btn) return;
+          var letter = btn.getAttribute('data-done-letter');
+          var state = loadState();
+          var idx = state.done.indexOf(letter);
+          if (idx === -1) state.done.push(letter);
+          else state.done.splice(idx, 1);
+          saveState(state);
+          renderCards();
+        });
+
+        document.getElementById('btn-print-pdf').addEventListener('click', function () {
+          renderPrintWorkbook(loadState());
+          window.print();
+        });
+      });
+    })();
+  </script>
+</body>
+</html>

@@ -121,6 +121,20 @@
         </div>
         <a href="/dia-1-gratis" class="btn" style="width:100%;">⚡ Testar Dia 01 Grátis</a>
       </article>
+      <article class="glass-card-subtle" style="display:flex;flex-direction:column;justify-content:space-between;gap:14px;border-color:rgba(245,158,11,0.5);">
+        <div>
+          <span class="badge badge-gold">✨ NOVO • 26 DIAS (2 MIN/DIA)</span>
+          <h2 style="margin: 12px 0 6px; font-size: 1.2rem;">O Alfabeto da Gratidão (A–Z)</h2>
+          <p style="font-size: 0.9rem; color: var(--text-muted); margin-bottom: 12px;">
+            26 exercícios práticos de clareza mental sem hype (PT | EN) + Caderno PDF A4 limpo. Teste A, B e C grátis.
+          </p>
+          <p style="font-size: 1.55rem; font-weight: 900; color: var(--gold);">R$ 14,90 <span style="font-size:0.8rem;font-weight:600;color:var(--text-muted);">avulso</span></p>
+        </div>
+        <div style="display:flex;flex-direction:column;gap:8px;">
+          <a href="/alfabeto-da-gratidao" class="btn btn-gold" style="width:100%;">✨ Testar A–C Grátis &amp; Ver</a>
+          <a href="https://pay.hotmart.com/L108783003K?off=alfabeto1490" data-checkout-alfabeto target="_blank" rel="noopener" class="btn btn-ghost btn-sm" style="width:100%;">Comprar Avulso (BRL) ↗</a>
+        </div>
+      </article>
     </section>
 
     <section class="glass-card" style="margin-bottom: 30px;">
@@ -170,9 +184,18 @@
         });
       }
       if (window.COTOCO_FUNNEL) {
-        window.COTOCO_FUNNEL.bindCheckoutLinks('ofertas_page');
-        window.COTOCO_FUNNEL.bindProtocoloFocoLinks('ofertas_page');
-        window.COTOCO_FUNNEL.bindMenteLeveLinks('ofertas_page');
+        if (typeof window.COTOCO_FUNNEL.bindCheckoutLinks === 'function') {
+          window.COTOCO_FUNNEL.bindCheckoutLinks('ofertas_page');
+        }
+        if (typeof window.COTOCO_FUNNEL.bindAlfabetoLinks === 'function') {
+          window.COTOCO_FUNNEL.bindAlfabetoLinks('ofertas_page');
+        }
+        if (typeof window.COTOCO_FUNNEL.bindProtocoloFocoLinks === 'function') {
+          window.COTOCO_FUNNEL.bindProtocoloFocoLinks('ofertas_page');
+        }
+        if (typeof window.COTOCO_FUNNEL.bindMenteLeveLinks === 'function') {
+          window.COTOCO_FUNNEL.bindMenteLeveLinks('ofertas_page');
+        }
       }
     });
   </script>
