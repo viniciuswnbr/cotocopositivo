@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contato &amp; Suporte — @cotocopositivo</title>
+  <meta name="description" content="Canal oficial de suporte, dúvidas sobre compras na Hotmart e backup da sua conta leve no @cotocopositivo.">
+  <meta name="theme-color" content="#0A0E17">
+  <link rel="canonical" href="https://cotocopositivo.vercel.app/contato">
+  <meta property="og:title" content="Contato & Suporte — @cotocopositivo">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="icon" href="/assets/icons/favicon.svg" type="image/svg+xml">
+</head>
+<body>
+  <nav class="nav-bar">
+    <a href="/" class="logo">
+      <span class="logo-accent">@cotocopositivo</span>
+      <span class="logo-tag">CONTATO</span>
+    </a>
+    <button class="nav-toggle" id="nav-toggle" aria-label="Abrir menu">☰</button>
+    <div class="nav-links" id="nav-links">
+      <a href="/">Início</a>
+      <a href="/ofertas">Ofertas</a>
+      <a href="/biblioteca">Biblioteca</a>
+      <a href="/jogos">Ferramentas & Jogos</a>
+      <a href="/contato" class="active">Contato</a>
+    </div>
+  </nav>
+
+  <main class="container">
+    <section class="glass-card" style="margin-bottom: 24px;">
+      <span class="badge badge-emerald">📩 SUPORTE &amp; ATENDIMENTO</span>
+      <h1 class="section-title" style="margin-top: 10px;">Contato e Suporte ao Aluno</h1>
+      <p class="section-subtitle" style="margin-bottom: 16px;">
+        Dúvidas sobre acesso ao PDF/áudios na Hotmart, reembolso, parcerias ou sugestões? Envie sua mensagem abaixo ou fale pelos canais oficiais.
+      </p>
+
+      <form id="support-form" style="display:flex;flex-direction:column;gap:12px;" novalidate>
+        <div class="oracle-row">
+          <input type="text" id="sup-name" class="input-neon" placeholder="Seu nome..." required>
+          <input type="email" id="sup-email" class="input-neon" placeholder="Seu e-mail para resposta..." required>
+        </div>
+        <select id="sup-topic" class="input-neon" aria-label="Assunto">
+          <option value="Acesso / Entrega Hotmart">Acesso / Entrega de Material (Hotmart)</option>
+          <option value="Dúvida sobre Protocolos">Dúvida sobre Protocolos</option>
+          <option value="Parcerias e Imprensa">Parcerias e Imprensa</option>
+          <option value="Privacidade / LGPD">Privacidade / Dados (LGPD)</option>
+        </select>
+        <textarea id="sup-msg" class="input-neon" rows="4" placeholder="Descreva sua dúvida ou solicitação..." required></textarea>
+        <div class="card-actions-row">
+          <button type="submit" class="btn">📩 Registrar Solicitação</button>
+          <a href="https://instagram.com/cotocopositivo" target="_blank" rel="noopener" class="btn btn-ghost">📸 Direct @cotocopositivo ↗</a>
+        </div>
+      </form>
+      <p id="sup-status" style="font-size:0.88rem;margin-top:10px;font-weight:700;min-height:20px;"></p>
+    </section>
+
+    <!-- Conta Leve por E-mail: Backup e Sincronização entre Navegadores -->
+    <section class="glass-card" style="border-color: rgba(255, 215, 0, 0.35);">
+      <span class="badge badge-gold">☁️ CONTA LEVE POR E-MAIL</span>
+      <h2 class="section-title" style="margin-top: 10px;">Salvar ou Restaurar Progresso em Outro Navegador</h2>
+      <p class="section-subtitle" style="margin-bottom: 14px;">
+        Vincule seu e-mail para gerar um código portátil com seus pontos, quizzes, certificado e trilha de 30 dias — assim você nunca perde seu progresso ao trocar de celular ou navegador.
+      </p>
+      <div class="oracle-row" style="margin-bottom: 12px;">
+        <input type="email" id="account-email" class="input-neon" placeholder="Seu e-mail (ex: voce@email.com)" aria-label="E-mail da conta leve">
+        <button type="button" id="account-export-btn" class="btn btn-gold">💾 Gerar Código de Backup</button>
+      </div>
+      <textarea id="account-code-box" class="input-neon" rows="3" placeholder="Cole aqui seu código de backup para restaurar em outro navegador..." aria-label="Código de backup"></textarea>
+      <div class="card-actions-row" style="margin-top: 10px;">
+        <button type="button" id="account-import-btn" class="btn btn-emerald btn-sm">📥 Restaurar Progresso do Código</button>
+      </div>
+      <p id="account-status" style="font-size:0.86rem;margin-top:10px;font-weight:700;min-height:20px;"></p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>🌿 <strong>@cotocopositivo</strong> • Contato &amp; Suporte</p>
+    <div class="footer-nav">
+      <a href="/">Início</a>
+      <a href="/ofertas">Ofertas</a>
+      <a href="/privacidade">Privacidade</a>
+      <a href="/termos">Termos</a>
+      <a href="/contato">Contato</a>
+    </div>
+  </footer>
+
+  <script src="js/app.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const form = document.getElementById('support-form');
+      const status = document.getElementById('sup-status');
+      form?.addEventListener('submit', (e) => {
+        e.preventDefault();
+        const name = (document.getElementById('sup-name')?.value || '').trim();
+        const email = (document.getElementById('sup-email')?.value || '').trim();
+        const topic = (document.getElementById('sup-topic')?.value || '').trim();
+        const msg = (document.getElementById('sup-msg')?.value || '').trim();
+        if (!name || !email || !msg) {
+          status.style.color = 'var(--gold)';
+          status.textContent = '⚠️ Preencha nome, e-mail e mensagem.';
+          return;
+        }
+        const tickets = JSON.parse(localStorage.getItem('cotoco_support_tickets') || '[]');
+        tickets.unshift({ name, email, topic, msg, ts: new Date().toISOString() });
+        localStorage.setItem('cotoco_support_tickets', JSON.stringify(tickets.slice(0, 20)));
+        status.style.color = 'var(--emerald)';
+        status.textContent = '✅ Solicitação registrada! Caso prefira resposta imediata, envie também no Direct @cotocopositivo.';
+        form.reset();
+      });
+
+      const emailEl = document.getElementById('account-email');
+      const codeBox = document.getElementById('account-code-box');
+      const accStatus = document.getElementById('account-status');
+      const savedEmail = localStorage.getItem('cotoco_account_email');
+      if (savedEmail && emailEl) emailEl.value = savedEmail;
+
+      const SYNC_KEYS = [
+        'cotoco_coins', 'cotoco_streak', 'cotoco_quiz_state_v1',
+        'cotoco_trilha_30d_v1', 'cotoco_xp_total', 'cotoco_xp_quizzes',
+        'cotoco_unlocked_cards', 'cotoco_account_email'
+      ];
+
+      document.getElementById('account-export-btn')?.addEventListener('click', () => {
+        const email = (emailEl?.value || '').trim();
+        if (email) localStorage.setItem('cotoco_account_email', email);
+        const payload = {};
+        SYNC_KEYS.forEach((k) => {
+          const v = localStorage.getItem(k);
+          if (v !== null) payload[k] = v;
+        });
+        const encoded = btoa(unescape(encodeURIComponent(JSON.stringify(payload))));
+        if (codeBox) codeBox.value = encoded;
+        accStatus.style.color = 'var(--emerald)';
+        accStatus.textContent = '✅ Código de backup gerado! Copie e guarde para restaurar em qualquer navegador.';
+      });
+
+      document.getElementById('account-import-btn')?.addEventListener('click', () => {
+        const raw = (codeBox?.value || '').trim();
+        if (!raw) {
+          accStatus.style.color = 'var(--gold)';
+          accStatus.textContent = '⚠️ Cole um código de backup válido primeiro.';
+          return;
+        }
+        try {
+          const decoded = JSON.parse(decodeURIComponent(escape(atob(raw))));
+          Object.keys(decoded).forEach((k) => {
+            if (SYNC_KEYS.includes(k)) localStorage.setItem(k, String(decoded[k]));
+          });
+          accStatus.style.color = 'var(--emerald)';
+          accStatus.textContent = '✅ Progresso restaurado com sucesso neste navegador!';
+        } catch (_) {
+          accStatus.style.color = 'var(--gold)';
+          accStatus.textContent = '⚠️ Código inválido. Verifique se copiou o texto completo.';
+        }
+      });
+    });
+  </script>
+</body>
+</html>

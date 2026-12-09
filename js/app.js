@@ -10,6 +10,8 @@ const NEWSLETTER_ENDPOINT = ''; // Opcional: cole aqui sua URL Formspree ou Web3
 
 let episodesCache = [];
 let activeTheme = 'Todos';
+let portalSearchQuery = '';
+let librarySearchQuery = '';
 let ytPlayerInstance = null;
 let ytPollInterval = null;
 let syncTimerInterval = null;
@@ -20,7 +22,8 @@ document.addEventListener('DOMContentLoaded', () => {
   initUtmTracking();
   initGamification();
   initPositiveStatus();
-  initVisitorCounter();
+  initCookieBanner();
+  initSearchInputs();
   initOracle();
   initRandomGameButton();
   initDailyDose();
@@ -56,24 +59,57 @@ async function loadToolsCount() {
       el.textContent = String(toolsCount);
     });
     if (mkGamesEl) {
-      mkGamesEl.textContent = String(totalEcosystem);
+      mkGamesEl.textContent = String(toolsCount);
     }
   } catch (_) {
     // Mantém fallback estático do HTML se offline ou file://
   }
 }
 
-function initVisitorCounter() {
-  const el = document.getElementById('visitor-counter-value');
-  if (!el) return;
-
-  let count = Number(localStorage.getItem('cotoco_visitas_positivas') || 65);
-  if (!sessionStorage.getItem('cotoco_visita_registrada')) {
-    count += 1;
-    localStorage.setItem('cotoco_visitas_positivas', String(count));
-    sessionStorage.setItem('cotoco_visita_registrada', '1');
+function initSearchInputs() {
+  const portalSearch = document.getElementById('portal-search-input');
+  if (portalSearch) {
+    portalSearch.addEventListener('input', () => {
+      portalSearchQuery = portalSearch.value.trim().toLowerCase();
+      const grid = document.getElementById('ia-episodes-grid');
+      if (grid && episodesCache.length) renderEpisodesGrid(grid, episodesCache);
+    });
   }
-  el.textContent = String(count);
+  const libSearch = document.getElementById('library-search-input');
+  if (libSearch) {
+    libSearch.addEventListener('input', () => {
+      librarySearchQuery = libSearch.value.trim().toLowerCase();
+      const libGrid = document.getElementById('library-books-grid');
+      if (libGrid && episodesCache.length) renderLibraryShelf(libGrid, episodesCache);
+    });
+  }
+}
+
+function initCookieBanner() {
+  const KEY = 'cotoco_cookie_consent_v1';
+  try {
+    if (localStorage.getItem(KEY)) return;
+  } catch (_) {
+    return;
+  }
+  const banner = document.createElement('div');
+  banner.id = 'cotoco-cookie-banner';
+  banner.setAttribute('role', 'region');
+  banner.setAttribute('aria-label', 'Aviso de cookies e privacidade');
+  banner.style.cssText = 'position:fixed;bottom:16px;left:16px;right:16px;max-width:720px;margin:0 auto;z-index:9999;background:rgba(16,23,38,0.96);border:1px solid rgba(0,240,255,0.35);border-radius:14px;padding:14px 16px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;box-shadow:0 12px 32px rgba(0,0,0,0.45);backdrop-filter:blur(12px);color:#F8FAFC;font-size:0.85rem;';
+  banner.innerHTML = `
+    <div style="flex:1;min-width:220px;">
+      Usamos cookies e armazenamento local para salvar seu progresso, pontos e melhorar sua experiência. Veja nossa <a href="/privacidade" style="color:#00F0FF;text-decoration:underline;">Política de Privacidade</a>.
+    </div>
+    <div style="display:flex;gap:8px;flex-wrap:wrap;">
+      <button type="button" id="cookie-accept-btn" class="btn btn-sm" style="padding:7px 14px;">Aceitar</button>
+    </div>
+  `;
+  document.body.appendChild(banner);
+  document.getElementById('cookie-accept-btn')?.addEventListener('click', () => {
+    try { localStorage.setItem(KEY, 'accepted'); } catch (_) {}
+    banner.remove();
+  });
 }
 
 function initMobileNav() {
@@ -184,6 +220,8 @@ async function loadPortalData() {
     if (!res.ok) throw new Error(`HTTP ${res.status}`);
     const data = await res.json();
     episodesCache = Array.isArray(data.episodios) ? data.episodios : [];
+    const epCountEl = document.getElementById('ecosystem-episodes-count');
+    if (epCountEl) epCountEl.textContent = String(episodesCache.length);
 
     if (featuredContainer && gridContainer && filterBar) {
       if (episodesCache.length === 0) {
@@ -206,8 +244,8 @@ async function loadPortalData() {
     console.error('Erro ao carregar portal IA Explica:', err);
     const fallbackHtml = `
       <div class="glass-card-subtle">
-        <p style="color: var(--gold); font-weight: 700;">Não foi possível carregar os dados de <code>public/data/ia-explica/index.json</code>.</p>
-        <p class="section-subtitle">Se você abriu o arquivo via <code>file://</code>, execute um servidor local (ex: <code>npx serve .</code>) ou acesse o portal publicado na Vercel.</p>
+        <p style="color: var(--gold); font-weight: 700;">Não foi possível carregar os episódios no momento.</p>
+        <p class="section-subtitle">Verifique sua conexão e tente atualizar a página em instantes.</p>
       </div>
     `;
     if (featuredContainer) featuredContainer.innerHTML = fallbackHtml;
@@ -474,10 +512,16 @@ function renderThemeFilters(container, episodes) {
 }
 
 function renderEpisodesGrid(container, episodes) {
-  const filtered =
+  let filtered =
     activeTheme === 'Todos'
       ? episodes
       : episodes.filter((e) => e.tema === activeTheme);
+  if (portalSearchQuery) {
+    filtered = filtered.filter((e) => {
+      const hay = `${e.titulo || ''} ${e.tema || ''} ${e.resumo || ''} ${e.livro_titulo || ''}`.toLowerCase();
+      return hay.includes(portalSearchQuery);
+    });
+  }
 
   if (filtered.length === 0) {
     container.innerHTML = '<p class="section-subtitle">Nenhum episódio encontrado para este tema.</p>';
@@ -622,6 +666,27 @@ async function openEpisodeModal(ep) {
 /* ==========================================================================
    Quiz Relâmpago (3 Perguntas) + Card Colecionável Digital
    ========================================================================== */
+function getSavedQuizState(epNum) {
+  try {
+    const all = JSON.parse(localStorage.getItem('cotoco_quiz_state_v1') || '{}');
+    return all[String(epNum)] || null;
+  } catch (_) {
+    return null;
+  }
+}
+
+function saveQuizState(epNum, quizState) {
+  try {
+    const all = JSON.parse(localStorage.getItem('cotoco_quiz_state_v1') || '{}');
+    if (quizState === null) {
+      delete all[String(epNum)];
+    } else {
+      all[String(epNum)] = quizState;
+    }
+    localStorage.setItem('cotoco_quiz_state_v1', JSON.stringify(all));
+  } catch (_) {}
+}
+
 function renderQuizSection(container, ep, detailed) {
   const questions = (detailed && detailed.quiz_questions) || ep.quiz_questions || [];
   if (questions.length === 0) {
@@ -630,7 +695,12 @@ function renderQuizSection(container, ep, detailed) {
   }
 
   const numStr = String(ep.numero).padStart(3, '0');
-  const state = { answered: 0, correct: 0 };
+  const persisted = getSavedQuizState(ep.numero);
+  const state = {
+    answered: persisted && persisted.answers ? Object.keys(persisted.answers).length : 0,
+    correct: persisted && typeof persisted.correct === 'number' ? persisted.correct : 0,
+    answers: (persisted && persisted.answers) ? { ...persisted.answers } : {}
+  };
 
   container.innerHTML = `
     <div class="quiz-box">
@@ -670,37 +740,58 @@ function renderQuizSection(container, ep, detailed) {
   const scoreBadge = container.querySelector('[data-quiz-score]');
   const resultArea = container.querySelector('.quiz-result-area');
 
+  function applyQuestionAnswer(qIdx, optIdx, persist) {
+    const qCard = container.querySelector(`.quiz-question-card[data-q="${qIdx}"]`);
+    if (!qCard || qCard.dataset.done === '1') return;
+
+    qCard.dataset.done = '1';
+    const qData = questions[qIdx];
+    const correctIdx = typeof qData.correta === 'number' ? qData.correta : qData.resposta_correta;
+    const isRight = optIdx === correctIdx;
+
+    if (persist) {
+      state.answered += 1;
+      if (isRight) state.correct += 1;
+      state.answers[String(qIdx)] = optIdx;
+      saveQuizState(ep.numero, { answers: state.answers, correct: state.correct });
+    }
+
+    qCard.querySelectorAll('.quiz-option').forEach((b, idx) => {
+      b.disabled = true;
+      if (idx === correctIdx) b.classList.add('correct');
+      else if (idx === optIdx && !isRight) b.classList.add('wrong');
+    });
+
+    const fb = qCard.querySelector(`[data-feedback="${qIdx}"]`);
+    if (fb) {
+      fb.textContent = `${isRight ? '✅ Correto!' : '💡 Quase!'} ${qData.explicacao || ''}`;
+      fb.style.color = isRight ? 'var(--emerald)' : 'var(--gold)';
+    }
+  }
+
+  // Restaurar estado salvo para sincronizar Home, Modal e Página do Episódio
+  Object.keys(state.answers).forEach((qKey) => {
+    applyQuestionAnswer(Number(qKey), Number(state.answers[qKey]), false);
+  });
+  if (scoreBadge) scoreBadge.textContent = `${state.correct} / ${questions.length} acertos`;
+  if (state.answered === questions.length) {
+    showQuizOutcome(resultArea, ep, state.correct, questions.length, () => {
+      saveQuizState(ep.numero, null);
+      renderQuizSection(container, ep, detailed);
+    });
+  }
+
   container.querySelectorAll('.quiz-option').forEach((btn) => {
     btn.addEventListener('click', () => {
       const qIdx = Number(btn.getAttribute('data-q'));
       const optIdx = Number(btn.getAttribute('data-opt'));
-      const qCard = container.querySelector(`.quiz-question-card[data-q="${qIdx}"]`);
-      if (!qCard || qCard.dataset.done === '1') return;
-
-      qCard.dataset.done = '1';
-      state.answered += 1;
-
-      const qData = questions[qIdx];
-      const correctIdx = typeof qData.correta === 'number' ? qData.correta : qData.resposta_correta;
-      const isRight = optIdx === correctIdx;
-      if (isRight) state.correct += 1;
-
-      qCard.querySelectorAll('.quiz-option').forEach((b, idx) => {
-        b.disabled = true;
-        if (idx === correctIdx) b.classList.add('correct');
-        else if (idx === optIdx && !isRight) b.classList.add('wrong');
-      });
-
-      const fb = qCard.querySelector(`[data-feedback="${qIdx}"]`);
-      if (fb) {
-        fb.textContent = `${isRight ? '✅ Correto!' : '💡 Quase!'} ${qData.explicacao || ''}`;
-        fb.style.color = isRight ? 'var(--emerald)' : 'var(--gold)';
-      }
+      applyQuestionAnswer(qIdx, optIdx, true);
 
       if (scoreBadge) scoreBadge.textContent = `${state.correct} / ${questions.length} acertos`;
 
       if (state.answered === questions.length) {
         showQuizOutcome(resultArea, ep, state.correct, questions.length, () => {
+          saveQuizState(ep.numero, null);
           renderQuizSection(container, ep, detailed);
         });
       }
@@ -1045,10 +1136,17 @@ function initLibraryCategoryFilters(episodes) {
 
 function renderLibraryShelf(container, episodes) {
   const allBooks = episodes.filter((ep) => ep.livro_apoio && ep.livro_apoio.titulo);
-  const books =
+  let books =
     activeBookCategory === 'Todos'
       ? allBooks
       : allBooks.filter((ep) => getBookCategory(ep) === activeBookCategory);
+  if (librarySearchQuery) {
+    books = books.filter((ep) => {
+      const l = ep.livro_apoio || {};
+      const hay = `${l.titulo || ''} ${l.autor || ''} ${ep.tema || ''} ${ep.titulo || ''}`.toLowerCase();
+      return hay.includes(librarySearchQuery);
+    });
+  }
 
   if (books.length === 0) {
     container.innerHTML = '<p class="section-subtitle">Nenhum livro encontrado nesta categoria no momento.</p>';
@@ -1439,6 +1537,8 @@ function initDailyDose() {
         if (res.ok) {
           const data = await res.json();
           episodesCache = Array.isArray(data.episodios) ? data.episodios : [];
+    const epCountEl = document.getElementById('ecosystem-episodes-count');
+    if (epCountEl) epCountEl.textContent = String(episodesCache.length);
         }
       } catch (_) {}
     }

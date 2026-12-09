@@ -67,7 +67,11 @@
       title: 'Mente Dispersa',
       badge: 'NÍVEL 1 • ALERTA DE RUÍDO',
       summary: 'Sua atenção está sendo fatiada por notificações, urgências externas e falta de um ritual de abertura do dia. Você gasta mais energia decidindo o que fazer do que executando.',
-      microAction: 'Micro-ação imediata: coloque o celular em outro cômodo por 25 minutos agora e escreva em um papel a ÚNICA tarefa que precisa sair hoje.'
+      microAction: 'Micro-ação imediata: coloque o celular em outro cômodo por 25 minutos agora e escreva em um papel a ÚNICA tarefa que precisa sair hoje.',
+      recommendedHref: '/desafio-30-dias',
+      recommendedTitle: 'Próximo passo recomendado: Desafio 30 Dias de Clareza Mental',
+      recommendedDesc: 'Estrutura sequencial de 30 dias com Planner PDF imprimível + 7 áudios matinais guiados (R$ 19,90 BRL).',
+      recommendedCta: '✨ Ir para o Desafio 30 Dias (R$ 19,90)'
     },
     {
       min: 6,
@@ -76,7 +80,11 @@
       title: 'Mente Sobrecarregada',
       badge: 'NÍVEL 2 • EXCESSO DE CARGA',
       summary: 'Você até entrega o que precisa, mas com custo mental alto. Há excesso de abas abertas na cabeça, decisões acumuladas e pouco espaço de silêncio entre uma demanda e outra.',
-      microAction: 'Micro-ação imediata: corte 3 fontes de ruído hoje (grupos silenciados, alertas não essenciais) e faça uma descarga mental de 3 linhas antes de dormir.'
+      microAction: 'Micro-ação imediata: corte 3 fontes de ruído hoje (grupos silenciados, alertas não essenciais) e faça uma descarga mental de 3 linhas antes de dormir.',
+      recommendedHref: '/protocolo-foco',
+      recommendedTitle: 'Próximo passo recomendado: Protocolo 21 Dias — Foco Matinal',
+      recommendedDesc: 'Caderno de 21 dias e roteiro prático para blindar suas 2 primeiras horas do dia e eliminar a sobrecarga (R$ 27,90 BRL).',
+      recommendedCta: '⚡ Ir para o Protocolo 21 Dias (R$ 27,90)'
     },
     {
       min: 11,
@@ -85,7 +93,11 @@
       title: 'Mente em Ajuste',
       badge: 'NÍVEL 3 • BASE EM CONSTRUÇÃO',
       summary: 'Você já possui bons pilares de clareza, mas ainda oscila quando a rotina aperta. O próximo salto não é trabalhar mais horas — é blindar seus primeiros 5 minutos da manhã.',
-      microAction: 'Micro-ação imediata: mantenha sua âncora matinal por 30 dias seguidos com registro visual para transformar esforço consciente em hábito automático.'
+      microAction: 'Micro-ação imediata: mantenha sua âncora matinal por 30 dias seguidos com registro visual para transformar esforço consciente em hábito automático.',
+      recommendedHref: '/desafio-mente-leve',
+      recommendedTitle: 'Próximo passo recomendado: Desafio 14 Dias — Mente Leve',
+      recommendedDesc: '14 roteiros diários de 5 minutos para vencer a procrastinação nos dias difíceis e manter constância com leveza (R$ 19,90 BRL).',
+      recommendedCta: '🌿 Ir para o Desafio 14 Dias (R$ 19,90)'
     }
   ];
 
@@ -355,8 +367,14 @@
     getEl('result-micro').textContent = level.microAction;
 
     var cta = getEl('result-checkout-cta');
+    var ctaTitle = getEl('result-cta-title');
+    var ctaDesc = getEl('result-cta-desc');
+    if (ctaTitle) ctaTitle.textContent = level.recommendedTitle;
+    if (ctaDesc) ctaDesc.textContent = level.recommendedDesc;
     if (cta) {
-      cta.setAttribute('href', getCheckoutHref());
+      cta.setAttribute('href', level.recommendedHref || getCheckoutHref());
+      cta.removeAttribute('target');
+      cta.textContent = level.recommendedCta;
     }
 
     var resultSection = getEl('diag-result');

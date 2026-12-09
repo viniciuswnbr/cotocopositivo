@@ -80,6 +80,10 @@ const FUNNEL_PAGES = [
   { route: '/', file: 'index.html', expectedCanonical: 'https://cotocopositivo.vercel.app/' },
   { route: '/wrapped', file: 'wrapped.html', expectedCanonical: 'https://cotocopositivo.vercel.app/wrapped' },
   { route: '/desafio-30-dias', file: 'desafio-30-dias.html', expectedCanonical: 'https://cotocopositivo.vercel.app/desafio-30-dias' },
+  { route: '/ofertas', file: 'ofertas.html', expectedCanonical: 'https://cotocopositivo.vercel.app/ofertas' },
+  { route: '/privacidade', file: 'privacidade.html', expectedCanonical: 'https://cotocopositivo.vercel.app/privacidade' },
+  { route: '/termos', file: 'termos.html', expectedCanonical: 'https://cotocopositivo.vercel.app/termos' },
+  { route: '/contato', file: 'contato.html', expectedCanonical: 'https://cotocopositivo.vercel.app/contato' },
   { route: '/obrigado-desafio', file: 'obrigado-desafio.html', expectedCanonical: 'https://cotocopositivo.vercel.app/obrigado-desafio' },
   { route: '/perguntas', file: 'perguntas.html', expectedCanonical: 'https://cotocopositivo.vercel.app/perguntas' }
 ];

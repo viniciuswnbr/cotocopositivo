@@ -1,0 +1,182 @@
+/* ==========================================================================
+   @cotocopositivo — Tema Visual Unificado para Páginas do Funil
+   Alinha Diagnóstico, Dia 01, Wrapped, Perguntas e Ofertas ao Portal (#0A0E17)
+   ========================================================================== */
+
+:root {
+  --bg: #0A0E17 !important;
+  --deep: #F8FAFC !important;
+  --accent: #00F0FF !important;
+  --border: rgba(0, 240, 255, 0.22) !important;
+  --tint: rgba(0, 240, 255, 0.08) !important;
+  --emerald: #10B981 !important;
+  --gold: #FFD700 !important;
+  --text-muted-unified: #94A3B8;
+}
+
+html, body {
+  background-color: #0A0E17 !important;
+  background-image:
+    radial-gradient(circle at 15% 10%, rgba(0, 240, 255, 0.08) 0%, transparent 40%),
+    radial-gradient(circle at 85% 20%, rgba(16, 185, 129, 0.08) 0%, transparent 40%),
+    radial-gradient(circle at 50% 90%, rgba(255, 215, 0, 0.05) 0%, transparent 45%) !important;
+  color: #F8FAFC !important;
+}
+
+.topbar {
+  background: rgba(10, 14, 23, 0.88) !important;
+  backdrop-filter: blur(16px);
+  border-bottom: 1px solid rgba(0, 240, 255, 0.22) !important;
+}
+
+.brand, .topbar a {
+  color: #F8FAFC !important;
+}
+
+.brand-pill, .eyebrow {
+  background: rgba(0, 240, 255, 0.1) !important;
+  border-color: rgba(0, 240, 255, 0.4) !important;
+  color: #00F0FF !important;
+}
+
+.card, .offer-box, .phase-box, .faq-item, .doc-mockup, .player-mockup, .micro-box, .question-card, .glass-card, .glass-card-subtle, .habit-card, .day-card, .summary-card, .stat-card {
+  background: rgba(16, 23, 38, 0.86) !important;
+  border-color: rgba(0, 240, 255, 0.22) !important;
+  color: #F8FAFC !important;
+}
+
+.offer-box {
+  border-color: rgba(255, 215, 0, 0.42) !important;
+  box-shadow: 0 0 28px rgba(255, 215, 0, 0.08);
+}
+
+.lead, .section-sub, .phase-box p, .faq-item p, .offer-box p, .price-anchor, .price-old, .price-note, .guarantee-line, .footer-note, footer, .subtitle {
+  color: #94A3B8 !important;
+}
+
+h1, h2, h3, h4, summary, .section-title, .result-title {
+  color: #F8FAFC !important;
+}
+
+.price-main, .price-now {
+  color: #FFD700 !important;
+}
+
+.price-pix {
+  color: #10B981 !important;
+}
+
+.btn-primary, .btn-pix, .btn-cta-light {
+  background: linear-gradient(135deg, #00F0FF, #10B981) !important;
+  color: #06101D !important;
+  border: none !important;
+  font-weight: 800 !important;
+}
+
+.btn-secondary {
+  background: rgba(255, 255, 255, 0.06) !important;
+  color: #F8FAFC !important;
+  border: 1px solid rgba(0, 240, 255, 0.28) !important;
+}
+
+.btn-secondary:hover {
+  background: rgba(0, 240, 255, 0.14) !important;
+}
+
+input[type="text"], input[type="email"], textarea, select {
+  background: rgba(10, 14, 23, 0.9) !important;
+  color: #F8FAFC !important;
+  border: 1px solid rgba(0, 240, 255, 0.28) !important;
+}
+
+.option-btn, .quiz-opt {
+  background: rgba(10, 14, 23, 0.72) !important;
+  color: #F8FAFC !important;
+  border-color: rgba(255, 255, 255, 0.14) !important;
+}
+
+.option-btn:hover, .quiz-opt:hover, .option-btn.selected, .quiz-opt.selected {
+  background: rgba(0, 240, 255, 0.16) !important;
+  border-color: #00F0FF !important;
+}
+
+.day-pill, .check-day-btn {
+  background: rgba(10, 14, 23, 0.78) !important;
+  color: #F8FAFC !important;
+  border-color: rgba(0, 240, 255, 0.24) !important;
+}
+
+.day-pill.done, .check-day-btn.done {
+  background: rgba(16, 185, 129, 0.22) !important;
+  border-color: #10B981 !important;
+  color: #34D399 !important;
+}
+
+.precheckout-disclosure {
+  background: rgba(0, 240, 255, 0.08);
+  border: 1px solid rgba(0, 240, 255, 0.28);
+  border-radius: 12px;
+  padding: 12px 14px;
+  font-size: 0.86rem;
+  color: #CBD5E1;
+  margin-top: 12px;
+  text-align: left;
+}
+
+.testimonials-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 14px;
+  margin-top: 14px;
+}
+
+.testimonial-card {
+  background: rgba(10, 14, 23, 0.78);
+  border: 1px solid rgba(16, 185, 129, 0.26);
+  border-radius: 14px;
+  padding: 14px;
+  font-size: 0.88rem;
+  color: #E2E8F0;
+}
+
+.testimonial-author {
+  margin-top: 8px;
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: #10B981;
+}
+
+.trilha-30-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(54px, 1fr));
+  gap: 8px;
+  margin-top: 14px;
+}
+
+.trilha-day-btn {
+  padding: 10px 6px;
+  border-radius: 10px;
+  border: 1px solid rgba(0, 240, 255, 0.25);
+  background: rgba(10, 14, 23, 0.8);
+  color: #F8FAFC;
+  font-weight: 700;
+  font-size: 0.82rem;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.trilha-day-btn.done {
+  background: rgba(16, 185, 129, 0.24);
+  border-color: #10B981;
+  color: #34D399;
+}
+
+.footer-note, footer {
+  border-top: 1px solid rgba(255, 255, 255, 0.08) !important;
+  padding-top: 18px;
+  margin-top: 28px;
+}
+
+.footer-note a, footer a {
+  color: #00F0FF !important;
+}
