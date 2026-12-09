@@ -19,9 +19,35 @@ const PRODUCTS = [
     audience: 'Pessoas que buscam foco, clareza mental e constância com apenas 5 minutos por manhã.',
     problem: 'Falta de rotina estruturada, mente dispersa e dificuldade em transformar reflexão em hábito diário.',
     highlights: [
-      'Planner PDF 30 dias pronto para imprimir',
+      'Planner PDF 30 dias pronto para imprimir (7 páginas A4)',
       '7 áudios matinais guiados de 5 minutos',
-      'Acesso vitalício por R$ 19,90 no Pix imediato'
+      'Acesso vitalício por R$ 19,90 no Pix imediato + Garantia de 7 dias'
+    ]
+  },
+  {
+    name: 'Protocolo Foco (Rota Direta — Desafio 30 Dias)',
+    code: 'protocolo-foco',
+    price: 'R$ 19,90 (Pagamento único)',
+    url: `${BASE_URL}/protocolo-foco`,
+    audience: 'Profissionais e estudantes com dificuldade de concentração contínua e excesso de distrações digitais.',
+    problem: 'Fragmentação da atenção, checagem compulsiva de celular e baixa entrega em blocos de trabalho.',
+    highlights: [
+      'Direciona para o protocolo completo de 30 dias com blocos de foco sem ruído',
+      'Checklist diário Manhã / Tarde / Noite com micro-ações executáveis',
+      'Inclui opção de compra como presente compartilhável para amigos'
+    ]
+  },
+  {
+    name: 'Desafio Mente Leve (Rota Direta — Clareza & Calma)',
+    code: 'desafio-mente-leve',
+    price: 'R$ 19,90 (Pagamento único)',
+    url: `${BASE_URL}/desafio-mente-leve`,
+    audience: 'Pessoas sobrecarregadas por ansiedade cotidiana, pensamentos acelerados à noite e fadiga decisória.',
+    problem: 'Excesso de estímulos, ruminação mental noturna e sensação de exaustão logo ao acordar.',
+    highlights: [
+      'Protocolo prático sem hype focado em regulação diária em 5 minutos',
+      'Exercícios de descarrego mental, respiração e prioridade única',
+      'Entrega digital imediata via Hotmart com garantia de 7 dias'
     ]
   }
 ];
@@ -77,9 +103,11 @@ function loadGuides() {
     const rawTitle = titleMatch ? decodeHtmlEntities(titleMatch[1]) : slug;
     const title = rawTitle.replace(/\s*\|\s*@cotocopositivo\s*$/i, '').trim();
     const description = descMatch ? decodeHtmlEntities(descMatch[1]) : '';
-    const url = canonMatch ? canonMatch[1].trim() : `${BASE_URL}/${slug}`;
+    const summaryMatch = html.match(/<div class="summary-box">[\s\S]*?<\/strong>([\s\S]*?)<\/div>/i);
+    const summary = summaryMatch ? decodeHtmlEntities(summaryMatch[1]) : '';
+    const url = canonMatch ? canonMatch[1].trim() : `${BASE_URL}/guias/${slug}`;
 
-    return { slug, file, title, description, url };
+    return { slug, file, title, description, summary, url };
   });
 }
 
@@ -151,7 +179,8 @@ function buildLlmsFullTxt(guides) {
   lines.push(`## Todos os ${guides.length} Guias Práticos (\`guias/*.html\`)`);
   lines.push('');
   for (const g of guides) {
-    lines.push(`- **[${g.title}](${g.url})** (\`guias/${g.file}\`): ${g.description}`);
+    const summaryNote = g.summary ? ` — Resumo prático: ${g.summary}` : '';
+    lines.push(`- **[${g.title}](${g.url})** (\`guias/${g.file}\`): ${g.description}${summaryNote}`);
   }
   lines.push('');
 

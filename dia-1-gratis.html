@@ -435,20 +435,20 @@
     <div class="topbar-inner">
       <a href="/" class="brand">
         <span>@cotocopositivo</span>
-        <span class="brand-pill">Amostra Viva • Dia 01</span>
+        <span class="brand-pill" data-i18n="day1.pill">Amostra Viva • Dia 01</span>
       </a>
       <nav class="nav-links" aria-label="Navegação rápida">
-        <a href="/diagnostico-mental">Termômetro 60s</a>
-        <a href="/desafio-30-dias">Desafio Completo</a>
+        <a href="/diagnostico-mental" data-i18n="nav.diag">Termômetro 60s</a>
+        <a href="/desafio-30-dias" data-i18n="nav.challenge">Desafio Completo</a>
       </nav>
     </div>
   </header>
 
   <main class="page">
     <section>
-      <span class="eyebrow">Amostra Grátis Interativa • Protocolo Aberto</span>
-      <h1>Dia 01 — Limpeza de Ruído &amp; Prioridade Única</h1>
-      <p class="lead">
+      <span class="eyebrow" data-i18n="day1.eyebrow">Amostra Grátis Interativa • Protocolo Aberto</span>
+      <h1 data-i18n="day1.h1">Dia 01 — Limpeza de Ruído &amp; Prioridade Única</h1>
+      <p class="lead" data-i18n="day1.lead">
         Execute o primeiro dia completo aqui mesmo no navegador. Suas marcações e anotações ficam salvas automaticamente no seu aparelho, sem cadastro.
       </p>
     </section>
@@ -457,7 +457,7 @@
       <div class="status-bar">
         <div class="status-head">
           <span id="dia1-progress-label">0 de 5 etapas concluídas (0%)</span>
-          <span class="save-badge" id="dia1-save-status">Salvo automaticamente neste navegador</span>
+          <span class="save-badge" id="dia1-save-status" data-i18n="day1.save_badge">Salvo automaticamente neste navegador</span>
         </div>
         <div class="progress-track">
           <div class="progress-fill" id="dia1-progress-fill"></div>
@@ -539,6 +539,7 @@
   </main>
 
   <script src="/config/funnel-config.js"></script>
+  <script src="/js/i18n-switcher.js"></script>
   <script src="/js/dia-1-gratis.js"></script>
 </body>
 </html>

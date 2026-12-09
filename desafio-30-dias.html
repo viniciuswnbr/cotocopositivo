@@ -443,36 +443,36 @@
     <div class="topbar-inner">
       <a href="/" class="brand">
         <span>@cotocopositivo</span>
-        <span class="brand-pill">Desafio 30 Dias</span>
+        <span class="brand-pill" data-i18n="d30.pill">Desafio 30 Dias</span>
       </a>
-      <a href="/dia-1-gratis" class="back-link">⚡ Testar Dia 01 Grátis</a>
+      <a href="/dia-1-gratis" class="back-link" data-i18n="nav.day1">⚡ Testar Dia 01 Grátis</a>
     </div>
   </header>
 
   <main class="page">
     <!-- Dobra 1: Promessa + Prova -->
     <section>
-      <span class="eyebrow">Protocolo Prático de 5 Minutos por Manhã</span>
-      <h1>Desafio 30 Dias de Clareza Mental: Folha Imprimível + Áudios Matinais</h1>
-      <p class="lead">
+      <span class="eyebrow" data-i18n="d30.eyebrow">Protocolo Prático de 5 Minutos por Manhã</span>
+      <h1 data-i18n="d30.h1">Desafio 30 Dias de Clareza Mental: Folha Imprimível + Áudios Matinais</h1>
+      <p class="lead" data-i18n="d30.lead">
         Transforme a faísca das reflexões do <strong>@cotocopositivo</strong> em um hábito diário mensurável. Sem aplicativos complexos, sem distrações — só você, papel e direção clara.
       </p>
 
       <div class="included-grid">
         <article class="feature-card">
           <span class="feature-icon" aria-hidden="true">📄</span>
-          <h2>Planner PDF 30 Dias Imprimível</h2>
-          <p>Diagramado em A4 para imprimir em casa e versão otimizada para leitura rápida no celular.</p>
+          <h2 data-i18n="d30.feat1_title">Planner PDF 30 Dias Imprimível</h2>
+          <p data-i18n="d30.feat1_desc">Diagramado em A4 para imprimir em casa e versão otimizada para leitura rápida no celular.</p>
         </article>
         <article class="feature-card">
           <span class="feature-icon" aria-hidden="true">🎧</span>
-          <h2>7 Áudios Guiados de 5 Min</h2>
-          <p>Áudios diretos para ouvir tomando café ou na caminhada matinal, ativando foco e calma.</p>
+          <h2 data-i18n="d30.feat2_title">7 Áudios Guiados de 5 Min</h2>
+          <p data-i18n="d30.feat2_desc">Áudios diretos para ouvir tomando café ou na caminhada matinal, ativando foco e calma.</p>
         </article>
         <article class="feature-card">
           <span class="feature-icon" aria-hidden="true">♾️</span>
-          <h2>Acesso Vitalício Imediato</h2>
-          <p>Pague uma única vez e baixe o material completo quantas vezes quiser, no seu ritmo.</p>
+          <h2 data-i18n="d30.feat3_title">Acesso Vitalício Imediato</h2>
+          <p data-i18n="d30.feat3_desc">Pague uma única vez e baixe o material completo quantas vezes quiser, no seu ritmo.</p>
         </article>
       </div>
     </section>
@@ -528,13 +528,18 @@
 
     <!-- Dobra 2: Ancoragem de Preço + CTA Pix -->
     <section id="oferta-pix" class="offer-box" aria-labelledby="offer-heading">
-      <h2 id="offer-heading" class="eyebrow">Oferta Especial de Boas-Vindas</h2>
+      <h2 id="offer-heading" class="eyebrow" data-i18n="d30.offer_badge">Oferta Especial de Boas-Vindas</h2>
       <p class="price-anchor">De <s>R$ 47,00</s> por apenas</p>
       <p class="price-main">R$ 19,90</p>
       <p class="price-note">Pagamento único em Real (BRL) • Liberação instantânea</p>
-      <a href="https://pay.hotmart.com/L108783003K?off=tjxbvq00" data-checkout-desafio class="btn-pix" target="_blank" rel="noopener">
+      <a href="https://pay.hotmart.com/L108783003K?off=tjxbvq00" data-checkout-desafio class="btn-pix" target="_blank" rel="noopener" data-i18n="d30.offer_cta">
         ⚡ Garantir Meu Kit por R$ 19,90 (BRL)
       </a>
+      <div style="margin-top: 12px;">
+        <button type="button" id="btn-gift-friend" data-i18n="d30.gift_cta" style="display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:12px 22px;border-radius:12px;border:1px solid rgba(255,215,0,0.55);background:rgba(255,215,0,0.1);color:#FDE047;font-weight:700;font-size:0.95rem;cursor:pointer;font-family:inherit;">
+          🎁 Comprar de Presente para um Amigo
+        </button>
+      </div>
       <div class="precheckout-disclosure">
         <strong>ℹ️ Resumo antes do clique:</strong> Produto <em>Desafio 30 Dias de Clareza Mental</em> • Valor anunciado: <strong>R$ 19,90 (BRL)</strong> • Entrega: acesso imediato no seu e-mail via Hotmart • Garantia incondicional de 7 dias. Caso o checkout abra em outro idioma/moeda, selecione <strong>Brasil (BRL)</strong> no topo da página da Hotmart.
       </div>
@@ -600,8 +605,18 @@
   </main>
 
   <script src="/config/funnel-config.js"></script>
+  <script src="/js/i18n-switcher.js"></script>
+  <script src="/js/canvas-exporter.js"></script>
   <script>
     document.addEventListener('DOMContentLoaded', function () {
+      var giftBtn = document.getElementById('btn-gift-friend');
+      if (giftBtn && window.CotocoCanvasExporter) {
+        giftBtn.addEventListener('click', function () {
+          window.CotocoCanvasExporter.openGiftModal({
+            accessUrl: 'https://cotocopositivo.vercel.app/obrigado-desafio'
+          });
+        });
+      }
       if (window.COTOCO_FUNNEL && typeof window.COTOCO_FUNNEL.bindCheckoutLinks === 'function') {
         window.COTOCO_FUNNEL.bindCheckoutLinks('desafio_sales_page');
       }

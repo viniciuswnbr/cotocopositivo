@@ -106,6 +106,7 @@
         <div style="display:flex;flex-direction:column;gap:8px;">
           <a href="/desafio-30-dias" class="btn btn-gold" style="width:100%;">✨ Ver Detalhes &amp; Trilha 30D</a>
           <a href="https://pay.hotmart.com/L108783003K?off=tjxbvq00" data-checkout-desafio target="_blank" rel="noopener" class="btn btn-ghost btn-sm" style="width:100%;">Ir para Checkout (BRL) ↗</a>
+          <button type="button" id="btn-gift-friend-ofertas" class="btn btn-ghost btn-sm" style="width:100%;border-color:rgba(255,215,0,0.45);color:#FFD700;">🎁 Comprar de Presente para um Amigo</button>
         </div>
       </article>
 
@@ -156,9 +157,18 @@
   </footer>
 
   <script src="/config/funnel-config.js"></script>
+  <script src="/js/canvas-exporter.js"></script>
   <script src="js/app.js"></script>
   <script>
     document.addEventListener('DOMContentLoaded', function () {
+      var giftBtnOfertas = document.getElementById('btn-gift-friend-ofertas');
+      if (giftBtnOfertas && window.CotocoCanvasExporter) {
+        giftBtnOfertas.addEventListener('click', function () {
+          window.CotocoCanvasExporter.openGiftModal({
+            accessUrl: 'https://cotocopositivo.vercel.app/obrigado-desafio'
+          });
+        });
+      }
       if (window.COTOCO_FUNNEL) {
         window.COTOCO_FUNNEL.bindCheckoutLinks('ofertas_page');
         window.COTOCO_FUNNEL.bindProtocoloFocoLinks('ofertas_page');

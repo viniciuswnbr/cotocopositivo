@@ -11,6 +11,8 @@
 
 ## Produtos Ativos (Pagamento Único)
 - [Desafio 30 Dias de Clareza Mental](https://cotocopositivo.vercel.app/desafio-30-dias) — **R$ 19,90 (Pix / Pagamento único)**: Falta de rotina estruturada, mente dispersa e dificuldade em transformar reflexão em hábito diário.
+- [Protocolo Foco (Rota Direta — Desafio 30 Dias)](https://cotocopositivo.vercel.app/protocolo-foco) — **R$ 19,90 (Pagamento único)**: Fragmentação da atenção, checagem compulsiva de celular e baixa entrega em blocos de trabalho.
+- [Desafio Mente Leve (Rota Direta — Clareza & Calma)](https://cotocopositivo.vercel.app/desafio-mente-leve) — **R$ 19,90 (Pagamento único)**: Excesso de estímulos, ruminação mental noturna e sensação de exaustão logo ao acordar.
 
 ## Ferramentas Gratuitas
 - [Termômetro de Clareza Mental (60s)](https://cotocopositivo.vercel.app/diagnostico-mental): Quiz interativo de 5 perguntas com diagnóstico instantâneo e cartão PNG 1080x1350 compartilhável.
@@ -25,19 +27,49 @@
 - [Perguntas Práticas (FAQ)](https://cotocopositivo.vercel.app/perguntas): Respostas diretas sobre rotina matinal, procrastinação, sono, gratidão, estoicismo e foco.
 - [Ferramentas & Jogos](https://cotocopositivo.vercel.app/jogos): Jogos cognitivos e treino positivo.
 
-## 18 Guias Práticos (guias/*.html)
+## 48 Guias Práticos (guias/*.html)
+- [Como Acalmar a Mente Ansiosa em 5 Minutos Sem Técnicas Complexas](https://cotocopositivo.vercel.app/guias/como-acalmar-a-mente-ansiosa-em-5-minutos)
 - [Como Acalmar a Ansiedade no Trabalho em Menos de 5 Minutos](https://cotocopositivo.vercel.app/guias/como-acalmar-ansiedade-no-trabalho)
+- [Como Começar a Meditar em 3 Minutos Mesmo Com a Mente Agitada](https://cotocopositivo.vercel.app/guias/como-comecar-a-meditar-em-3-minutos)
+- [Como Construir Clareza Mental em 5 Minutos com Escrita Expressiva](https://cotocopositivo.vercel.app/guias/como-construir-clareza-mental-com-escrita-expressiva)
 - [Como Ter Consistência nos Estudos Mesmo Trabalhando o Dia Todo](https://cotocopositivo.vercel.app/guias/como-construir-consistencia-nos-estudos)
+- [Como Criar o Hábito de Ler Todo Dia Mesmo Com Pouco Tempo](https://cotocopositivo.vercel.app/guias/como-criar-habito-de-leitura-diaria)
+- [Como Criar uma Rotina Matinal Sem Celular nos Primeiros 30 Minutos](https://cotocopositivo.vercel.app/guias/como-criar-rotina-matinal-sem-celular)
+- [Como Desacelerar a Mente no Fim de Semana Sem Sentir Culpa](https://cotocopositivo.vercel.app/guias/como-desacelerar-a-mente-no-fim-de-semana)
+- [Como Dizer Não Sem Culpa no Trabalho e Proteger Suas Prioridades](https://cotocopositivo.vercel.app/guias/como-dizer-nao-sem-culpa-no-trabalho)
+- [Como Dormir Melhor Desligando Telas 45 Minutos Antes de Deitar](https://cotocopositivo.vercel.app/guias/como-dormir-melhor-desligando-telas)
 - [Como Dormir Melhor Sem Telas e Desacelerar a Mente](https://cotocopositivo.vercel.app/como-dormir-melhor-sem-telas)
+- [Como Estudar Sem Se Distrair com o Celular Mesmo em Casa](https://cotocopositivo.vercel.app/guias/como-estudar-sem-se-distrair-com-o-celular)
+- [Como Evitar o Burnout Silencioso Antes de Chegar à Exaustão](https://cotocopositivo.vercel.app/guias/como-evitar-burnout-silencioso-no-trabalho)
+- [Como Fazer Pausas Ativas Entre Blocos de Trabalho Para Render Mais](https://cotocopositivo.vercel.app/guias/como-fazer-pausa-ativa-entre-blocos-de-trabalho)
+- [Como Superar o Perfeccionismo Que Trava Seus Projetos Antes de Começar](https://cotocopositivo.vercel.app/guias/como-lidar-com-perfeccionismo-que-trava)
+- [Como Lidar com Sobrecarga de Informação e Excesso de Conteúdo](https://cotocopositivo.vercel.app/guias/como-lidar-com-sobrecarga-de-informacao)
+- [Como Limpar a Mente Antes de Uma Prova ou Apresentação Importante](https://cotocopositivo.vercel.app/guias/como-limpar-a-mente-antes-de-uma-prova-ou-apresentacao)
+- [Como Manter a Calma em Reuniões Difíceis e Responder com Lucidez](https://cotocopositivo.vercel.app/guias/como-manter-a-calma-em-reunioes-dificeis)
+- [Como Manter a Disciplina em Dias Sem Nenhuma Motivação](https://cotocopositivo.vercel.app/guias/como-manter-disciplina-em-dias-sem-motivacao)
+- [Como Montar um Checklist Diário Simples Que Você Realmente Cumpre](https://cotocopositivo.vercel.app/guias/como-montar-checklist-diario-que-funciona)
+- [Como Organizar a Semana no Domingo em Apenas 15 Minutos](https://cotocopositivo.vercel.app/guias/como-organizar-a-semana-no-domingo-em-15-minutos)
 - [Como Organizar o Dia Quando Você Já Acorda Mentalmente Cansado](https://cotocopositivo.vercel.app/guias/como-organizar-o-dia-com-mente-cansada)
+- [Como Parar de Checar o WhatsApp a Cada Minuto Durante o Dia](https://cotocopositivo.vercel.app/guias/como-parar-de-checar-o-whatsapp-a-cada-minuto)
 - [Como Parar de Pensar Demais à Noite e Desligar a Mente](https://cotocopositivo.vercel.app/guias/como-parar-de-pensar-demais-a-noite)
+- [Como Parar de Procrastinar à Noite e Aproveitar o Fim do Dia](https://cotocopositivo.vercel.app/guias/como-parar-de-procrastinar-a-noite)
 - [Como Parar de Procrastinar Hoje com a Regra dos 2 Minutos](https://cotocopositivo.vercel.app/como-parar-de-procrastinar)
+- [Como Parar de Se Comparar nas Redes Sociais e Recuperar Sua Paz](https://cotocopositivo.vercel.app/guias/como-parar-de-se-comparar-nas-redes-sociais)
+- [Como Recuperar o Ritmo Após Uma Semana Caótica Sem Desistir de Tudo](https://cotocopositivo.vercel.app/guias/como-recuperar-o-ritmo-apos-uma-semana-caotica)
+- [Como Reduzir o Uso de Redes Sociais Sem Precisar Deletar Sua Conta](https://cotocopositivo.vercel.app/guias/como-reduzir-uso-de-redes-sociais-sem-radicalismo)
+- [Como Retomar o Foco Rápido Depois de Uma Interrupção Inevitável](https://cotocopositivo.vercel.app/guias/como-retomar-o-foco-depois-de-uma-interrupcao)
+- [Como Superar a Sensação de Estar Atrasado na Vida e Focar no Seu Ritmo](https://cotocopositivo.vercel.app/guias/como-superar-a-sensacao-de-estar-atrasado-na-vida)
+- [Como Ter Foco nos Estudos e no Trabalho Sem Depender de Motivação](https://cotocopositivo.vercel.app/guias/como-ter-foco-nos-estudos-e-trabalho)
+- [Como Ter Mais Energia Durante o Dia Sem Exagerar no Café](https://cotocopositivo.vercel.app/guias/como-ter-mais-energia-sem-exagerar-no-cafe)
 - [Como Ter Mais Foco e Clareza Mental no Dia a Dia](https://cotocopositivo.vercel.app/como-ter-mais-foco-e-clareza-mental)
+- [Como Transformar Metas Anuais em Passos Semanais Executáveis](https://cotocopositivo.vercel.app/guias/como-transformar-metas-anuais-em-passos-semanais)
+- [Como Vencer a Fadiga de Decisão e Chegar Inteiro ao Fim do Dia](https://cotocopositivo.vercel.app/guias/como-vencer-a-fadiga-de-decisao)
 - [Como Vencer a Procrastinação Crônica Sem Força de Vontade](https://cotocopositivo.vercel.app/guias/como-vencer-a-procrastinacao-cronica)
 - [Controle de Ansiedade com Estoicismo Aplicado](https://cotocopositivo.vercel.app/controle-de-ansiedade-estoicismo)
 - [Detox de Dopamina Prático para Recuperar Seu Foco em 7 Dias](https://cotocopositivo.vercel.app/guias/detox-dopamina-para-voltar-a-focar)
 - [Disciplina Matinal Realista Sem Precisar Acordar às 5h da Manhã](https://cotocopositivo.vercel.app/guias/disciplina-matinal-sem-acordar-as-5h)
 - [Estoicismo Prático: Como Parar de Sofrer pelo Que Você Não Controla](https://cotocopositivo.vercel.app/guias/estoicismo-aplicado-ao-estresse-diario)
+- [Exercício de Gratidão Diária Simples Que Não Parece Clichê](https://cotocopositivo.vercel.app/guias/exercicio-de-gratidao-diaria-simples)
 - [Foco Profundo no Trabalho: Como Produzir 4 Horas em 90 Minutos](https://cotocopositivo.vercel.app/guias/foco-profundo-no-trabalho-remoto)
 - [Hábitos Atômicos na Prática: 4 Leis em 5 Minutos](https://cotocopositivo.vercel.app/habitos-atomicos-na-pratica)
 - [Hábitos Atômicos na Prática: Como Começar Pequeno e Não Parar](https://cotocopositivo.vercel.app/guias/habitos-atomicos-para-iniciantes)
