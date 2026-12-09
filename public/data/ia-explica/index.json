@@ -14,6 +14,19 @@
       "youtube_video_id": "Zw2jruUJcG0",
       "youtube_url": "https://www.youtube.com/watch?v=Zw2jruUJcG0",
       "livro_titulo": "O Poder do Hábito",
+      "livro_apoio": {
+        "titulo": "O Poder do Hábito",
+        "autor": "Charles Duhigg",
+        "categoria": "Hábitos",
+        "plataforma": "Amazon",
+        "url": "https://www.amazon.com.br/s?k=O+Poder+do+Habito+Charles+Duhigg",
+        "pilares": [
+          "1. Deixa: identifique o gatilho que inicia o comportamento automático.",
+          "2. Rotina: substitua a ação mantendo o mesmo contexto.",
+          "3. Recompensa: preserve o alívio ou prazer que fecha o ciclo.",
+          "4. Hábitos Angulares: pequenas vitórias que puxam outras mudanças."
+        ]
+      },
       "data": "2026-12-04",
       "duracao": "02:25",
       "arquivo": "ep_059.json"
@@ -29,6 +42,19 @@
       "youtube_video_id": "8gkZIoyspoc",
       "youtube_url": "https://www.youtube.com/watch?v=8gkZIoyspoc",
       "livro_titulo": "Criatividade S.A.",
+      "livro_apoio": {
+        "titulo": "Criatividade S.A.",
+        "autor": "Ed Catmull",
+        "categoria": "Inovação",
+        "plataforma": "Amazon",
+        "url": "https://www.amazon.com.br/s?k=Criatividade+S.A.+Ed+Catmull",
+        "pilares": [
+          "1. Segurança para Errar: proteja ideias novas antes de julgá-las.",
+          "2. Braintrust: feedback honesto e sem hierarquia de ego.",
+          "3. Iteração Rápida: transforme protótipos imperfeitos em excelência.",
+          "4. Pessoas Acima de Ideias: times fortes consertam ideias medianas."
+        ]
+      },
       "data": "2026-12-04",
       "duracao": "02:23",
       "arquivo": "ep_058.json"
@@ -44,6 +70,19 @@
       "youtube_video_id": "9I0fAzZCrw8",
       "youtube_url": "https://www.youtube.com/watch?v=9I0fAzZCrw8",
       "livro_titulo": "Rápido e Devagar: Duas Formas de Pensar",
+      "livro_apoio": {
+        "titulo": "Rápido e Devagar: Duas Formas de Pensar",
+        "autor": "Daniel Kahneman",
+        "categoria": "Mentalidade",
+        "plataforma": "Amazon",
+        "url": "https://www.amazon.com.br/s?k=Rapido+e+Devagar+Daniel+Kahneman",
+        "pilares": [
+          "1. Sistema 1: pensamento rápido, intuitivo e sujeito a atalhos.",
+          "2. Sistema 2: raciocínio lento, analítico e deliberado.",
+          "3. Vieses Cognitivos: reconheça ilusões de julgamento antes de decidir.",
+          "4. Pausa Estratégica: desacelere decisões complexas para reduzir erros."
+        ]
+      },
       "data": "2026-12-04",
       "duracao": "02:52",
       "arquivo": "ep_057.json"
