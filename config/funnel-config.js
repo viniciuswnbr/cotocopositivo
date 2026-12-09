@@ -6,7 +6,7 @@
   // Mantenha URLs distintas abaixo assim que cada oferta BRL+Pix estiver publicada na Hotmart.
   var CHECKOUT_DESAFIO_URL = 'https://pay.hotmart.com/L108783003K?off=tjxbvq00';
   var FALLBACK_DESAFIO_URL = '/desafio-30-dias#oferta-pix';
-  var HOTMART_ALFABETO_URL = 'https://pay.hotmart.com/V108876948L';
+  var HOTMART_ALFABETO_URL = 'https://pay.hotmart.com/V108876948L?checkoutMode=10';
   var FALLBACK_ALFABETO_URL = '/alfabeto-da-gratidao#oferta-alfabeto';
 
   var PRODUCTS_CATALOG = {
@@ -85,6 +85,11 @@
       var sckVal = incoming.get('sck') || opts.sck || defaults.sck || '';
       if (sckVal) {
         target.searchParams.set('sck', sckVal);
+      }
+
+      var srcVal = incoming.get('src') || opts.src || defaults.src || '';
+      if (srcVal) {
+        target.searchParams.set('src', srcVal);
       }
 
       // Hint de idioma/localização pt-BR para checkout

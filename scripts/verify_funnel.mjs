@@ -64,8 +64,18 @@ if (fs.existsSync(configPath)) {
   );
   assert(
     typeof funnelConfig.HOTMART_ALFABETO_URL === 'string' &&
-      funnelConfig.HOTMART_ALFABETO_URL.startsWith('https://'),
-    'HOTMART_ALFABETO_URL is configured as HTTPS URL'
+      funnelConfig.HOTMART_ALFABETO_URL === 'https://pay.hotmart.com/V108876948L?checkoutMode=10',
+    'HOTMART_ALFABETO_URL is configured as official V108876948L?checkoutMode=10'
+  );
+  const alfabetoGiftUrl = funnelConfig.buildCheckoutUrl({
+    baseUrl: funnelConfig.HOTMART_ALFABETO_URL,
+    sck: 'alfabeto_presente'
+  });
+  assert(
+    alfabetoGiftUrl.includes('V108876948L') &&
+      alfabetoGiftUrl.includes('checkoutMode=10') &&
+      alfabetoGiftUrl.includes('sck=alfabeto_presente'),
+    'buildCheckoutUrl preserves checkoutMode=10 and sck=alfabeto_presente for Alfabeto gift flow'
   );
   const utmUrl = funnelConfig.buildCheckoutUrl({
     search: '?utm_source=youtube&utm_medium=shorts&utm_campaign=clareza_2026'

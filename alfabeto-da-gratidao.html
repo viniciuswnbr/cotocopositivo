@@ -575,7 +575,7 @@
 
       <div class="offer-cta-stack">
         <a
-          href="https://pay.hotmart.com/V108876948L"
+          href="https://pay.hotmart.com/V108876948L?checkoutMode=10&sck=alfabeto_gratidao"
           data-checkout-alfabeto
           target="_blank"
           rel="noopener"
@@ -739,10 +739,10 @@
               ? window.COTOCO_FUNNEL.buildCheckoutUrl({
                   baseUrl: window.COTOCO_FUNNEL.HOTMART_ALFABETO_URL,
                   fallbackUrl: window.COTOCO_FUNNEL.FALLBACK_ALFABETO_URL,
-                  sck: 'alfabeto_gratidao',
+                  sck: 'alfabeto_presente',
                   defaults: { utm_campaign: 'alfabeto_gratidao', utm_content: 'gift_friend' }
                 })
-              : 'https://pay.hotmart.com/V108876948L';
+              : 'https://pay.hotmart.com/V108876948L?checkoutMode=10&sck=alfabeto_presente';
 
             window.CotocoCanvasExporter.openGiftModal({
               size: 'square',
