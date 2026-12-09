@@ -1,8 +1,43 @@
 User-agent: *
 Allow: /
+Allow: /llms.txt
+Allow: /llms-full.txt
 Disallow: /admin
 Disallow: /obrigado-desafio
 Disallow: /teleprompter
 Disallow: /produto/
 
+# AI Search & Answer Engine Bots
+User-agent: OAI-SearchBot
+Allow: /
+Allow: /llms.txt
+Allow: /llms-full.txt
+
+User-agent: ChatGPT-User
+Allow: /
+Allow: /llms.txt
+Allow: /llms-full.txt
+
+User-agent: PerplexityBot
+Allow: /
+Allow: /llms.txt
+Allow: /llms-full.txt
+
+User-agent: Google-Extended
+Allow: /
+Allow: /llms.txt
+Allow: /llms-full.txt
+
+User-agent: ClaudeBot
+Allow: /
+Allow: /llms.txt
+Allow: /llms-full.txt
+
+User-agent: Applebot-Extended
+Allow: /
+Allow: /llms.txt
+Allow: /llms-full.txt
+
+# LLMs Documentation: https://cotocopositivo.vercel.app/llms.txt
+# LLMs Full Catalog: https://cotocopositivo.vercel.app/llms-full.txt
 Sitemap: https://cotocopositivo.vercel.app/sitemap.xml

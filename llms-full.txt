@@ -1,0 +1,74 @@
+# @cotocopositivo — Catálogo Completo de Produtos, Ferramentas e Guias (llms-full.txt)
+
+> Ecossistema de conteúdo e ferramentas práticas sobre clareza mental, foco, hábitos atômicos, controle de ansiedade e neurociência aplicada.
+
+## Produtos Digitais Ativos (Pagamento Único em BRL)
+
+### Desafio 30 Dias de Clareza Mental (`desafio-30-dias`)
+- **Preço:** R$ 19,90 (Pix / Pagamento único)
+- **URL:** https://cotocopositivo.vercel.app/desafio-30-dias
+- **Público-alvo:** Pessoas que buscam foco, clareza mental e constância com apenas 5 minutos por manhã.
+- **Problema que resolve:** Falta de rotina estruturada, mente dispersa e dificuldade em transformar reflexão em hábito diário.
+- **Diferenciais:**
+  - Planner PDF 30 dias pronto para imprimir
+  - 7 áudios matinais guiados de 5 minutos
+  - Acesso vitalício por R$ 19,90 no Pix imediato
+
+### Protocolo 21 Dias: Foco & Disciplina Matinal (`protocolo-foco`)
+- **Preço:** R$ 27,90 (Pix / Pagamento único)
+- **URL:** https://cotocopositivo.vercel.app/protocolo-foco
+- **Público-alvo:** Profissionais e estudantes que perdem as primeiras horas do dia com celular, ruído e distrações.
+- **Problema que resolve:** Manhãs caóticas, procrastinação matinal e baixa produtividade nas primeiras 2 horas do dia.
+- **Diferenciais:**
+  - Amostra interativa do Dia 1 antes da compra
+  - Checklist prático de 21 dias para blindar a manhã
+  - Acesso imediato por R$ 27,90 no Pix
+
+### Desafio 14 Dias: Destravar Procrastinação & Ansiedade (`desafio-mente-leve`)
+- **Preço:** R$ 19,90 (Pix / Pagamento único)
+- **URL:** https://cotocopositivo.vercel.app/desafio-mente-leve
+- **Público-alvo:** Pessoas travadas pela sobrecarga mental, perfeccionismo e ansiedade diante de tarefas.
+- **Problema que resolve:** Paralisia na hora de agir, excesso de tensão e ciclo de culpa por adiar prioridades.
+- **Diferenciais:**
+  - Micro-ações diárias de 5 minutos para sair da paralisia
+  - Amostra interativa do Dia 1 no navegador
+  - Acesso imediato por R$ 19,90 no Pix
+
+## Ferramentas Gratuitas Interativas
+
+### Termômetro de Clareza Mental (60s)
+- **URL:** https://cotocopositivo.vercel.app/diagnostico-mental
+- **Descrição:** Quiz interativo de 5 perguntas com diagnóstico instantâneo e cartão PNG 1080x1350 compartilhável.
+
+### Amostra Grátis — Dia 01 Interativo
+- **URL:** https://cotocopositivo.vercel.app/dia-1-gratis
+- **Descrição:** Protocolo vivo do Dia 01 (Manhã, Tarde e Noite) salvo localmente no navegador + trilha dos 30 dias.
+
+### Gerador de Hábito em 2 Minutos (7 Dias)
+- **URL:** https://cotocopositivo.vercel.app/gerador-de-habito
+- **Descrição:** Ferramenta gratuita para definir 1 hábito âncora, horário gatilho e micro-versão de 2 minutos, com tracker de 7 dias em localStorage e cartão PNG.
+
+### Wrapped / Retrospectiva Pessoal
+- **URL:** https://cotocopositivo.vercel.app/wrapped
+- **Descrição:** Fluxo interativo em 4 perguntas (ou geração em 1 clique com a Reflexão de Hoje) que renderiza cartão visual em Canvas para Stories (1080x1920) e Feed (1080x1350).
+
+## Todos os 18 Guias Práticos (`guias/*.html`)
+
+- **[Como Acalmar a Ansiedade no Trabalho em Menos de 5 Minutos](https://cotocopositivo.vercel.app/guias/como-acalmar-ansiedade-no-trabalho)** (`guias/como-acalmar-ansiedade-no-trabalho.html`): Excesso de abas abertas e urgências simultâneas colocam o corpo em estado de alerta contínuo. Veja como baixar o ruído rápido.
+- **[Como Ter Consistência nos Estudos Mesmo Trabalhando o Dia Todo](https://cotocopositivo.vercel.app/guias/como-construir-consistencia-nos-estudos)** (`guias/como-construir-consistencia-nos-estudos.html`): Quem trabalha o dia inteiro não precisa de planos perfeitos de 4 horas; precisa de 40 minutos diários blindados.
+- **[Como Dormir Melhor Sem Telas e Desacelerar a Mente](https://cotocopositivo.vercel.app/como-dormir-melhor-sem-telas)** (`guias/como-dormir-melhor-sem-telas.html`): Protocolo noturno de 10 minutos para dormir melhor sem celular na cama: descarga mental no papel, corte de luz azul e respiração lenta.
+- **[Como Organizar o Dia Quando Você Já Acorda Mentalmente Cansado](https://cotocopositivo.vercel.app/guias/como-organizar-o-dia-com-mente-cansada)** (`guias/como-organizar-o-dia-com-mente-cansada.html`): Nos dias de baixa bateria, listas com 15 tarefas só geram paralisia. Aprenda a operar em modo de economia inteligente.
+- **[Como Parar de Pensar Demais à Noite e Desligar a Mente](https://cotocopositivo.vercel.app/guias/como-parar-de-pensar-demais-a-noite)** (`guias/como-parar-de-pensar-demais-a-noite.html`): Deitar na cama e começar a revisar problemas do trabalho transforma o quarto em extensão do escritório.
+- **[Como Parar de Procrastinar Hoje com a Regra dos 2 Minutos](https://cotocopositivo.vercel.app/como-parar-de-procrastinar)** (`guias/como-parar-de-procrastinar.html`): Guia direto para vencer a procrastinação sem depender de motivação: reduza o atrito inicial em 2 minutos, corte distrações e execute sua prioridade única.
+- **[Como Ter Mais Foco e Clareza Mental no Dia a Dia](https://cotocopositivo.vercel.app/como-ter-mais-foco-e-clareza-mental)** (`guias/como-ter-mais-foco-e-clareza-mental.html`): Método direto para recuperar o foco profundo e reduzir a névoa mental: corte de ruído, prioridade única e blocos limpos de execução.
+- **[Como Vencer a Procrastinação Crônica Sem Força de Vontade](https://cotocopositivo.vercel.app/guias/como-vencer-a-procrastinacao-cronica)** (`guias/como-vencer-a-procrastinacao-cronica.html`): Quando adiar vira padrão diário, o problema não é falta de caráter — é excesso de atrito mental e ausência de micro-compromissos.
+- **[Controle de Ansiedade com Estoicismo Aplicado](https://cotocopositivo.vercel.app/controle-de-ansiedade-estoicismo)** (`guias/controle-de-ansiedade-estoicismo.html`): Técnicas práticas de estoicismo para reduzir a ansiedade no dia a dia: círculo de controle, respiração 4-6 e ação concreta contra a ruminação.
+- **[Detox de Dopamina Prático para Recuperar Seu Foco em 7 Dias](https://cotocopositivo.vercel.app/guias/detox-dopamina-para-voltar-a-focar)** (`guias/detox-dopamina-para-voltar-a-focar.html`): Vídeos curtos e rolagens infinitas recalibram seu cérebro para rejeitar tarefas lentas como ler, estudar ou planejar.
+- **[Disciplina Matinal Realista Sem Precisar Acordar às 5h da Manhã](https://cotocopositivo.vercel.app/guias/disciplina-matinal-sem-acordar-as-5h)** (`guias/disciplina-matinal-sem-acordar-as-5h.html`): Você não precisa de um ritual de duas horas ao amanhecer. Precisa proteger os primeiros 20 minutos do dia contra o ruído.
+- **[Estoicismo Prático: Como Parar de Sofrer pelo Que Você Não Controla](https://cotocopositivo.vercel.app/guias/estoicismo-aplicado-ao-estresse-diario)** (`guias/estoicismo-aplicado-ao-estresse-diario.html`): Grande parte da ansiedade diária vem de gastar energia tentando controlar reações alheias, trânsito, mercado ou o passado.
+- **[Foco Profundo no Trabalho: Como Produzir 4 Horas em 90 Minutos](https://cotocopositivo.vercel.app/guias/foco-profundo-no-trabalho-remoto)** (`guias/foco-profundo-no-trabalho-remoto.html`): Trabalhar 10 horas fragmentadas cansa mais e entrega menos do que um único bloco de foco profundo sem interrupções.
+- **[Hábitos Atômicos na Prática: 4 Leis em 5 Minutos](https://cotocopositivo.vercel.app/habitos-atomicos-na-pratica)** (`guias/habitos-atomicos-na-pratica.html`): Como aplicar Hábitos Atômicos na rotina real: deixe o hábito óbvio, atrativo, fácil em 2 minutos e satisfatório com registro visual diário.
+- **[Hábitos Atômicos na Prática: Como Começar Pequeno e Não Parar](https://cotocopositivo.vercel.app/guias/habitos-atomicos-para-iniciantes)** (`guias/habitos-atomicos-para-iniciantes.html`): Grandes transformações quebram na segunda semana porque exigem energia demais. Hábitos atômicos sobrevivem até nos dias ruins.
+- **[Plano de 21 Dias para Retomar o Controle da Rotina e do Foco](https://cotocopositivo.vercel.app/guias/plano-21-dias-para-retomar-o-controle)** (`guias/plano-21-dias-para-retomar-o-controle.html`): Sair do piloto automático não exige virar outra pessoa da noite para o dia — exige 3 semanas de ajustes simples e acumulativos.
+- **[Como Usar a Regra dos 5 Segundos para Destravar Tarefas Chatas](https://cotocopositivo.vercel.app/guias/regra-dos-5-segundos-contra-preguica)** (`guias/regra-dos-5-segundos-contra-preguica.html`): Entre a ideia de agir e a desculpa mental existem poucos segundos. Agir antes da hesitação corta a negociação interna.
+- **[Rotina Matinal de 5 Minutos (Sem Acordar às 5h)](https://cotocopositivo.vercel.app/rotina-matinal-5-minutos)** (`guias/rotina-matinal-5-minutos.html`): Como montar uma rotina matinal de 5 minutos realista: hidratação, luz natural e definição da prioridade única antes de abrir notificações.

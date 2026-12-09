@@ -1,36 +1,48 @@
 # @cotocopositivo
 
-> Portal oficial do ecossistema @cotocopositivo: neurociência aplicada, IA Explica, ferramentas de bem-estar, hábitos práticos e retrospectiva pessoal.
+> Portal oficial do ecossistema @cotocopositivo: neurociência aplicada, estoicismo prático, IA Explica, ferramentas gratuitas de bem-estar, hábitos em 2 minutos e protocolos digitais de pagamento único.
 
 ## Sobre o Projeto
 - **Marca:** @cotocopositivo
 - **URL:** https://cotocopositivo.vercel.app
 - **YouTube:** https://www.youtube.com/@cotocopositivo
 - **Instagram:** https://instagram.com/cotocopositivo
+- **Documentação Completa para LLMs:** https://cotocopositivo.vercel.app/llms-full.txt
 
-## Páginas e Ferramentas Principais
-- [Portal Principal](https://cotocopositivo.vercel.app/): Vitrine do programa IA Explica, termômetro de impacto positivo e acesso rápido às ferramentas.
-- [Wrapped / Retrospectiva Pessoal](https://cotocopositivo.vercel.app/wrapped): Fluxo interativo em 4 perguntas (ou geração em 1 clique com a Reflexão de Hoje) que renderiza um cartão visual minimalista em `<canvas>` para Stories (`1080x1920`) e Feed (`1080x1350`).
+## Produtos Ativos (Pagamento Único)
+- [Desafio 30 Dias de Clareza Mental](https://cotocopositivo.vercel.app/desafio-30-dias) — **R$ 19,90 (Pix / Pagamento único)**: Falta de rotina estruturada, mente dispersa e dificuldade em transformar reflexão em hábito diário.
+- [Protocolo 21 Dias: Foco & Disciplina Matinal](https://cotocopositivo.vercel.app/protocolo-foco) — **R$ 27,90 (Pix / Pagamento único)**: Manhãs caóticas, procrastinação matinal e baixa produtividade nas primeiras 2 horas do dia.
+- [Desafio 14 Dias: Destravar Procrastinação & Ansiedade](https://cotocopositivo.vercel.app/desafio-mente-leve) — **R$ 19,90 (Pix / Pagamento único)**: Paralisia na hora de agir, excesso de tensão e ciclo de culpa por adiar prioridades.
+
+## Ferramentas Gratuitas
+- [Termômetro de Clareza Mental (60s)](https://cotocopositivo.vercel.app/diagnostico-mental): Quiz interativo de 5 perguntas com diagnóstico instantâneo e cartão PNG 1080x1350 compartilhável.
+- [Amostra Grátis — Dia 01 Interativo](https://cotocopositivo.vercel.app/dia-1-gratis): Protocolo vivo do Dia 01 (Manhã, Tarde e Noite) salvo localmente no navegador + trilha dos 30 dias.
+- [Gerador de Hábito em 2 Minutos (7 Dias)](https://cotocopositivo.vercel.app/gerador-de-habito): Ferramenta gratuita para definir 1 hábito âncora, horário gatilho e micro-versão de 2 minutos, com tracker de 7 dias em localStorage e cartão PNG.
+- [Wrapped / Retrospectiva Pessoal](https://cotocopositivo.vercel.app/wrapped): Fluxo interativo em 4 perguntas (ou geração em 1 clique com a Reflexão de Hoje) que renderiza cartão visual em Canvas para Stories (1080x1920) e Feed (1080x1350).
+
+## Páginas Principais do Portal
+- [Portal Principal](https://cotocopositivo.vercel.app/): Vitrine do programa IA Explica, escada de clareza mental e acesso às ferramentas.
 - [IA Explica — Episódios](https://cotocopositivo.vercel.app/episodio): Explicações em 3 níveis (Iniciante, Sábio, Mestre Positivo), comparador contrafactual e quiz interativo.
 - [Biblioteca Positiva](https://cotocopositivo.vercel.app/biblioteca): Curadoria de livros com 4 pilares práticos.
-- [Desafio 30 Dias de Clareza Mental](https://cotocopositivo.vercel.app/desafio-30-dias): Kit com Planner PDF 30 dias imprimível + 7 áudios matinais guiados de 5 minutos.
-- [Termômetro de Clareza Mental (60s)](https://cotocopositivo.vercel.app/diagnostico-mental): Quiz interativo de 5 perguntas com diagnóstico instantâneo e card PNG 1080x1350 compartilhável.
-- [Amostra Grátis — Dia 01 Interativo](https://cotocopositivo.vercel.app/dia-1-gratis): Protocolo vivo do Dia 01 (Manhã, Tarde e Noite) salvo localmente no navegador + trilha dos 30 dias.
-- [Gerador de Hábito em 2 Minutos (7 Dias)](https://cotocopositivo.vercel.app/gerador-de-habito): Ferramenta gratuita para definir 1 hábito âncora, horário gatilho e micro-versão de 2 minutos, com tracker de 7 dias em `localStorage` e cartão PNG via Canvas API.
-- [Perguntas Práticas (FAQ SEO)](https://cotocopositivo.vercel.app/perguntas): Respostas diretas sobre rotina matinal, procrastinação, sono, gratidão, estoicismo e foco em casa.
-- [Confirmação do Desafio 30 Dias](https://cotocopositivo.vercel.app/obrigado-desafio): Página pós-compra com instruções de acesso ao kit e próximo degrau da jornada.
-- [Ferramentas & Jogos](https://cotocopositivo.vercel.app/jogos): Jogos cognitivos e ferramentas de treino positivo.
+- [Perguntas Práticas (FAQ)](https://cotocopositivo.vercel.app/perguntas): Respostas diretas sobre rotina matinal, procrastinação, sono, gratidão, estoicismo e foco.
+- [Ferramentas & Jogos](https://cotocopositivo.vercel.app/jogos): Jogos cognitivos e treino positivo.
 
-## Guias Práticos por Dor (SEO)
-- [Como Parar de Procrastinar](https://cotocopositivo.vercel.app/como-parar-de-procrastinar)
-- [Rotina Matinal de 5 Minutos](https://cotocopositivo.vercel.app/rotina-matinal-5-minutos)
-- [Controle de Ansiedade com Estoicismo](https://cotocopositivo.vercel.app/controle-de-ansiedade-estoicismo)
-- [Como Ter Mais Foco e Clareza Mental](https://cotocopositivo.vercel.app/como-ter-mais-foco-e-clareza-mental)
-- [Como Dormir Melhor Sem Telas](https://cotocopositivo.vercel.app/como-dormir-melhor-sem-telas)
-- [Hábitos Atômicos na Prática](https://cotocopositivo.vercel.app/habitos-atomicos-na-pratica)
-
-## Reflexões & Episódios Canônicos
-- [Reflexão #056 — Neuroplasticidade e IA em 21 Dias](https://cotocopositivo.vercel.app/reflexao/056)
-- [Reflexão #055 — Rápido e Devagar com Prompts Críticos](https://cotocopositivo.vercel.app/reflexao/055)
-- [Reflexão #054 — A Única Coisa: Foco Profundo](https://cotocopositivo.vercel.app/reflexao/054)
-- [Reflexão #053 — Higiene da Dopamina](https://cotocopositivo.vercel.app/reflexao/053)
+## 18 Guias Práticos (guias/*.html)
+- [Como Acalmar a Ansiedade no Trabalho em Menos de 5 Minutos](https://cotocopositivo.vercel.app/guias/como-acalmar-ansiedade-no-trabalho)
+- [Como Ter Consistência nos Estudos Mesmo Trabalhando o Dia Todo](https://cotocopositivo.vercel.app/guias/como-construir-consistencia-nos-estudos)
+- [Como Dormir Melhor Sem Telas e Desacelerar a Mente](https://cotocopositivo.vercel.app/como-dormir-melhor-sem-telas)
+- [Como Organizar o Dia Quando Você Já Acorda Mentalmente Cansado](https://cotocopositivo.vercel.app/guias/como-organizar-o-dia-com-mente-cansada)
+- [Como Parar de Pensar Demais à Noite e Desligar a Mente](https://cotocopositivo.vercel.app/guias/como-parar-de-pensar-demais-a-noite)
+- [Como Parar de Procrastinar Hoje com a Regra dos 2 Minutos](https://cotocopositivo.vercel.app/como-parar-de-procrastinar)
+- [Como Ter Mais Foco e Clareza Mental no Dia a Dia](https://cotocopositivo.vercel.app/como-ter-mais-foco-e-clareza-mental)
+- [Como Vencer a Procrastinação Crônica Sem Força de Vontade](https://cotocopositivo.vercel.app/guias/como-vencer-a-procrastinacao-cronica)
+- [Controle de Ansiedade com Estoicismo Aplicado](https://cotocopositivo.vercel.app/controle-de-ansiedade-estoicismo)
+- [Detox de Dopamina Prático para Recuperar Seu Foco em 7 Dias](https://cotocopositivo.vercel.app/guias/detox-dopamina-para-voltar-a-focar)
+- [Disciplina Matinal Realista Sem Precisar Acordar às 5h da Manhã](https://cotocopositivo.vercel.app/guias/disciplina-matinal-sem-acordar-as-5h)
+- [Estoicismo Prático: Como Parar de Sofrer pelo Que Você Não Controla](https://cotocopositivo.vercel.app/guias/estoicismo-aplicado-ao-estresse-diario)
+- [Foco Profundo no Trabalho: Como Produzir 4 Horas em 90 Minutos](https://cotocopositivo.vercel.app/guias/foco-profundo-no-trabalho-remoto)
+- [Hábitos Atômicos na Prática: 4 Leis em 5 Minutos](https://cotocopositivo.vercel.app/habitos-atomicos-na-pratica)
+- [Hábitos Atômicos na Prática: Como Começar Pequeno e Não Parar](https://cotocopositivo.vercel.app/guias/habitos-atomicos-para-iniciantes)
+- [Plano de 21 Dias para Retomar o Controle da Rotina e do Foco](https://cotocopositivo.vercel.app/guias/plano-21-dias-para-retomar-o-controle)
+- [Como Usar a Regra dos 5 Segundos para Destravar Tarefas Chatas](https://cotocopositivo.vercel.app/guias/regra-dos-5-segundos-contra-preguica)
+- [Rotina Matinal de 5 Minutos (Sem Acordar às 5h)](https://cotocopositivo.vercel.app/rotina-matinal-5-minutos)
