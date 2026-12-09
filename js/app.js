@@ -194,7 +194,7 @@ function initOracle() {
     const match = respostas.find((r) => r.keys.some((k) => q.includes(k)));
     text.textContent = match
       ? match.msg
-      : 'Calibração Neural Cotoco: faça uma pausa consciente de 60 segundos, organize sua próxima prioridade em 1 frase curta e escolha um dos 12 jogos para renovar sua dopamina limpa.';
+      : 'Calibração Neural Cotoco: faça uma pausa consciente de 60 segundos, organize sua próxima prioridade em 1 frase curta e escolha um dos jogos interativos do portal para renovar sua dopamina limpa.';
     box.style.display = 'block';
   };
 
