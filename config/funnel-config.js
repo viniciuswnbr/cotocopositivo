@@ -6,7 +6,7 @@
   // Mantenha URLs distintas abaixo assim que cada oferta BRL+Pix estiver publicada na Hotmart.
   var CHECKOUT_DESAFIO_URL = 'https://pay.hotmart.com/L108783003K?off=tjxbvq00';
   var FALLBACK_DESAFIO_URL = '/desafio-30-dias#oferta-pix';
-  var HOTMART_ALFABETO_URL = 'https://pay.hotmart.com/L108783003K?off=alfabeto1490';
+  var HOTMART_ALFABETO_URL = 'https://pay.hotmart.com/V108876948L';
   var FALLBACK_ALFABETO_URL = '/alfabeto-da-gratidao#oferta-alfabeto';
 
   var PRODUCTS_CATALOG = {
