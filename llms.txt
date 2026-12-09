@@ -11,8 +11,6 @@
 
 ## Produtos Ativos (Pagamento Único)
 - [Desafio 30 Dias de Clareza Mental](https://cotocopositivo.vercel.app/desafio-30-dias) — **R$ 19,90 (Pix / Pagamento único)**: Falta de rotina estruturada, mente dispersa e dificuldade em transformar reflexão em hábito diário.
-- [Protocolo 21 Dias: Foco & Disciplina Matinal](https://cotocopositivo.vercel.app/protocolo-foco) — **R$ 27,90 (Pix / Pagamento único)**: Manhãs caóticas, procrastinação matinal e baixa produtividade nas primeiras 2 horas do dia.
-- [Desafio 14 Dias: Destravar Procrastinação & Ansiedade](https://cotocopositivo.vercel.app/desafio-mente-leve) — **R$ 19,90 (Pix / Pagamento único)**: Paralisia na hora de agir, excesso de tensão e ciclo de culpa por adiar prioridades.
 
 ## Ferramentas Gratuitas
 - [Termômetro de Clareza Mental (60s)](https://cotocopositivo.vercel.app/diagnostico-mental): Quiz interativo de 5 perguntas com diagnóstico instantâneo e cartão PNG 1080x1350 compartilhável.

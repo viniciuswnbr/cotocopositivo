@@ -14,26 +14,6 @@
   - 7 áudios matinais guiados de 5 minutos
   - Acesso vitalício por R$ 19,90 no Pix imediato
 
-### Protocolo 21 Dias: Foco & Disciplina Matinal (`protocolo-foco`)
-- **Preço:** R$ 27,90 (Pix / Pagamento único)
-- **URL:** https://cotocopositivo.vercel.app/protocolo-foco
-- **Público-alvo:** Profissionais e estudantes que perdem as primeiras horas do dia com celular, ruído e distrações.
-- **Problema que resolve:** Manhãs caóticas, procrastinação matinal e baixa produtividade nas primeiras 2 horas do dia.
-- **Diferenciais:**
-  - Amostra interativa do Dia 1 antes da compra
-  - Checklist prático de 21 dias para blindar a manhã
-  - Acesso imediato por R$ 27,90 no Pix
-
-### Desafio 14 Dias: Destravar Procrastinação & Ansiedade (`desafio-mente-leve`)
-- **Preço:** R$ 19,90 (Pix / Pagamento único)
-- **URL:** https://cotocopositivo.vercel.app/desafio-mente-leve
-- **Público-alvo:** Pessoas travadas pela sobrecarga mental, perfeccionismo e ansiedade diante de tarefas.
-- **Problema que resolve:** Paralisia na hora de agir, excesso de tensão e ciclo de culpa por adiar prioridades.
-- **Diferenciais:**
-  - Micro-ações diárias de 5 minutos para sair da paralisia
-  - Amostra interativa do Dia 1 no navegador
-  - Acesso imediato por R$ 19,90 no Pix
-
 ## Ferramentas Gratuitas Interativas
 
 ### Termômetro de Clareza Mental (60s)

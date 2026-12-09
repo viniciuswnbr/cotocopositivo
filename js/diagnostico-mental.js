@@ -81,10 +81,10 @@
       badge: 'NÍVEL 2 • EXCESSO DE CARGA',
       summary: 'Você até entrega o que precisa, mas com custo mental alto. Há excesso de abas abertas na cabeça, decisões acumuladas e pouco espaço de silêncio entre uma demanda e outra.',
       microAction: 'Micro-ação imediata: corte 3 fontes de ruído hoje (grupos silenciados, alertas não essenciais) e faça uma descarga mental de 3 linhas antes de dormir.',
-      recommendedHref: '/protocolo-foco',
-      recommendedTitle: 'Próximo passo recomendado: Protocolo 21 Dias — Foco Matinal',
-      recommendedDesc: 'Caderno de 21 dias e roteiro prático para blindar suas 2 primeiras horas do dia e eliminar a sobrecarga (R$ 27,90 BRL).',
-      recommendedCta: '⚡ Ir para o Protocolo 21 Dias (R$ 27,90)'
+      recommendedHref: '/desafio-30-dias',
+      recommendedTitle: 'Próximo passo recomendado: Desafio 30 Dias de Clareza Mental',
+      recommendedDesc: 'Estrutura prática de 30 dias com Planner PDF imprimível + 7 áudios matinais para aliviar a sobrecarga mental (R$ 19,90 BRL).',
+      recommendedCta: '✨ Ir para o Desafio 30 Dias (R$ 19,90)'
     },
     {
       min: 11,
@@ -94,10 +94,10 @@
       badge: 'NÍVEL 3 • BASE EM CONSTRUÇÃO',
       summary: 'Você já possui bons pilares de clareza, mas ainda oscila quando a rotina aperta. O próximo salto não é trabalhar mais horas — é blindar seus primeiros 5 minutos da manhã.',
       microAction: 'Micro-ação imediata: mantenha sua âncora matinal por 30 dias seguidos com registro visual para transformar esforço consciente em hábito automático.',
-      recommendedHref: '/desafio-mente-leve',
-      recommendedTitle: 'Próximo passo recomendado: Desafio 14 Dias — Mente Leve',
-      recommendedDesc: '14 roteiros diários de 5 minutos para vencer a procrastinação nos dias difíceis e manter constância com leveza (R$ 19,90 BRL).',
-      recommendedCta: '🌿 Ir para o Desafio 14 Dias (R$ 19,90)'
+      recommendedHref: '/desafio-30-dias',
+      recommendedTitle: 'Próximo passo recomendado: Desafio 30 Dias de Clareza Mental',
+      recommendedDesc: 'Planner PDF imprimível com 30 missões de 5 minutos + 7 áudios matinais guiados para manter constância sem sobrecarga (R$ 19,90 BRL).',
+      recommendedCta: '✨ Ir para o Desafio 30 Dias (R$ 19,90)'
     }
   ];
 

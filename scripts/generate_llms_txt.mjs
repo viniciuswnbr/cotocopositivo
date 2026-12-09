@@ -23,32 +23,6 @@ const PRODUCTS = [
       '7 áudios matinais guiados de 5 minutos',
       'Acesso vitalício por R$ 19,90 no Pix imediato'
     ]
-  },
-  {
-    name: 'Protocolo 21 Dias: Foco & Disciplina Matinal',
-    code: 'protocolo-foco',
-    price: 'R$ 27,90 (Pix / Pagamento único)',
-    url: `${BASE_URL}/protocolo-foco`,
-    audience: 'Profissionais e estudantes que perdem as primeiras horas do dia com celular, ruído e distrações.',
-    problem: 'Manhãs caóticas, procrastinação matinal e baixa produtividade nas primeiras 2 horas do dia.',
-    highlights: [
-      'Amostra interativa do Dia 1 antes da compra',
-      'Checklist prático de 21 dias para blindar a manhã',
-      'Acesso imediato por R$ 27,90 no Pix'
-    ]
-  },
-  {
-    name: 'Desafio 14 Dias: Destravar Procrastinação & Ansiedade',
-    code: 'desafio-mente-leve',
-    price: 'R$ 19,90 (Pix / Pagamento único)',
-    url: `${BASE_URL}/desafio-mente-leve`,
-    audience: 'Pessoas travadas pela sobrecarga mental, perfeccionismo e ansiedade diante de tarefas.',
-    problem: 'Paralisia na hora de agir, excesso de tensão e ciclo de culpa por adiar prioridades.',
-    highlights: [
-      'Micro-ações diárias de 5 minutos para sair da paralisia',
-      'Amostra interativa do Dia 1 no navegador',
-      'Acesso imediato por R$ 19,90 no Pix'
-    ]
   }
 ];
 

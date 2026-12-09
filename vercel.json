@@ -167,6 +167,16 @@
       "source": "/podcast-reflexoes",
       "destination": "/?utm_source=spotify_reflexoes&utm_medium=podcast",
       "permanent": false
+    },
+    {
+      "source": "/protocolo-foco",
+      "destination": "/desafio-30-dias",
+      "permanent": true
+    },
+    {
+      "source": "/desafio-mente-leve",
+      "destination": "/desafio-30-dias",
+      "permanent": true
     }
   ]
 }
