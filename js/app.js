@@ -237,6 +237,7 @@ async function loadPortalData() {
     }
 
     if (libraryGrid) {
+      await hydrateLibraryBooks(episodesCache);
       initLibraryCategoryFilters(episodesCache);
       renderLibraryShelf(libraryGrid, episodesCache);
     }
@@ -256,6 +257,20 @@ async function loadPortalData() {
 /* ==========================================================================
    Episódio em Destaque + Leitor Sincronizado + Quiz Relâmpago
    ========================================================================== */
+async function hydrateLibraryBooks(episodes) {
+  const missing = episodes.filter((ep) => !(ep.livro_apoio && ep.livro_apoio.titulo) && ep.arquivo);
+  if (missing.length === 0) return;
+  await Promise.all(
+    missing.map(async (ep) => {
+      const detailed = await fetchEpisodeDetail(ep);
+      if (detailed && detailed.livro_apoio) ep.livro_apoio = detailed.livro_apoio;
+      if (detailed && detailed.ferramenta_treino && !ep.ferramenta_treino) {
+        ep.ferramenta_treino = detailed.ferramenta_treino;
+      }
+    })
+  );
+}
+
 async function fetchEpisodeDetail(ep) {
   if (!ep || !ep.arquivo) return null;
   try {
