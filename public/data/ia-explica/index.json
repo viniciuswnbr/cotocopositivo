@@ -1,8 +1,23 @@
 {
   "programa": "IA Explica",
   "ecossistema": "@cotocopositivo",
-  "atualizado_em": "2026-12-04",
+  "atualizado_em": "2026-12-10",
   "episodios": [
+    {
+      "arquivo": "ep_063.json",
+      "categoria": "Inovação Científica",
+      "data": "2026-12-10",
+      "duracao": "02:34",
+      "estilo_visual": "01",
+      "livro_titulo": "Astrophysics for People in a Hurry",
+      "numero": 63,
+      "tema": "Sara Seager (2018)",
+      "titulo": "Olhando Além das Estrelas",
+      "voice_id": "pt-BR-ThalitaMultilingualNeural",
+      "voice_profile": "thalita",
+      "youtube_url": "https://www.youtube.com/watch?v=_sR1DqJjIxM",
+      "youtube_video_id": "_sR1DqJjIxM"
+    },
     {
       "numero": 59,
       "titulo": "Energia e Rádio Feitos de Sucata",

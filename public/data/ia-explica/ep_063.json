@@ -1,0 +1,93 @@
+{
+  "categoria": "Inovação Científica",
+  "challenge_24h": "Dedique 15 minutos do seu dia hoje para observar o céu noturno e pesquisar sobre um exoplaneta recém-descoberto, anotando a distância dele em anos-luz.",
+  "collector_card": {
+    "creativity": 95,
+    "inventor_name": "Sara Seager",
+    "persistence": 90,
+    "rarity": "Platina",
+    "social_impact": 88
+  },
+  "counterfactual": {
+    "with_invention": "Com a revolução liderada por Sara Seager, a astrofísica ganhou métodos claros para identificar bioassinaturas, acelerando a busca por vida fora do sistema solar.",
+    "without_invention": "Sem os modelos matemáticos e a visão inovadora de Sara Seager, a humanidade continuaria limitada a buscar mundos habitáveis sem saber exatamente quais gases procurar nas atmosferas distantes."
+  },
+  "data": "2026-12-10",
+  "duracao": "02:34",
+  "estilo_visual": "01",
+  "hook_metric": "MUNDOS INVISÍVEIS",
+  "livro_apoio": {
+    "autor": "Neil deGrasse Tyson",
+    "editora": "Gryphon",
+    "plataforma": "Amazon",
+    "titulo": "Astrophysics for People in a Hurry",
+    "url": "https://www.amazon.com.br/s?k=Astrophysics+for+People+in+a+Hurry+Neil+deGrasse+Tyson&utm_source=cotocopositivo&utm_medium=iaexplica"
+  },
+  "next_episode_teaser": "No próximo episódio, descubra como a inteligência artificial aprendeu a enxergar o mundo!",
+  "niveis": {
+    "iniciante": "O iniciante positivo aprende que a observação atenta é o primeiro passo para qualquer grande descoberta.",
+    "mestre_positivo": "O mestre positivo transforma conceitos complexos em ferramentas práticas que mudam o mundo.",
+    "sabio": "O sábio positivo entende que a persistência supera a descrença inicial dos céticos."
+  },
+  "numero": 63,
+  "quiz_questions": [
+    {
+      "alternativas": [
+        "A descoberta de exoplanetas e atmosferas alienígenas",
+        "A invenção do primeiro telescópio espacial",
+        "O mapeamento completo da Via Láctea"
+      ],
+      "pergunta": "Qual foi a grande contribuição de Sara Seager na astrofísica moderna?",
+      "resposta_correta": 0
+    },
+    {
+      "alternativas": [
+        "2008",
+        "2018",
+        "2022"
+      ],
+      "pergunta": "Em que ano ocorreu a consagração do método revolucionário de busca por mundos habitáveis?",
+      "resposta_correta": 1
+    },
+    {
+      "alternativas": [
+        "A Coragem para Liderar",
+        "Astrophysics for People in a Hurry",
+        "O Poder do Hábito"
+      ],
+      "pergunta": "Qual é o livro de apoio recomendado para este episódio?",
+      "resposta_correta": 1
+    }
+  ],
+  "roteiro_teleprompter": [
+    "No ano de 2018, a astrofísica enfrentava um desafio monumental na busca por planetas fora do nosso sistema solar.",
+    "A humanidade sabia que existiam milhares de mundos lá fora, mas ignorava completamente do que eram feitos.",
+    "As ferramentas tradicionais focavam apenas no tamanho, deixando de lado a análise química das atmosferas distantes.",
+    "O método antigo era lento, impreciso e incapaz de apontar onde a vida poderia realmente florescer.",
+    "Foi então que Sara Seager mudou o jogo ao criar equações matemáticas focadas em bioassinaturas gasosas.",
+    "Ela percebeu que certos gases específicos revelavam a presença de processos biológicos em planetas distantes.",
+    "A comunidade científica duvidou inicialmente, pois a margem de erro parecia grande demais para ser superada.",
+    "Mas Sara não recuou e testou centenas de combinações teóricas no laboratório e no papel.",
+    "O resultado foi um salto tecnológico que transformou telescópios comuns em caçadores de atmosferas habitáveis.",
+    "De repente, o invisível tornou-se visível e a exploração espacial entrou em uma nova era de precisão.",
+    "A virada mostrou que olhar para longe exige coragem para questionar os limites do conhecimento estabelecido.",
+    "O iniciante positivo aprende que a observação atenta é o primeiro passo para qualquer grande descoberta.",
+    "O sábio positivo entende que a persistência supera a descrença inicial dos céticos.",
+    "O mestre positivo transforma conceitos complexos em ferramentas práticas que mudam o mundo.",
+    "A curiosidade bem direcionada é a chave que abre as portas do futuro.",
+    "O livro de apoio essencial para entender essa jornada é Astrophysics for People in a Hurry, escrito por Neil deGrasse Tyson e publicado pela editora Gryphon.",
+    "Primeiro pilar: A simplicidade na explicação dos grandes mistérios do cosmos.",
+    "Segundo pilar: A conexão direta entre a ciência de ponta e o cotidiano humano.",
+    "Terceiro pilar: A valorização do tempo e do foco na busca por respostas reais.",
+    "Quarto pilar: A inspiração para novas gerações olharem além do horizonte visível.",
+    "Explorar o universo começa com a coragem de fazer as perguntas certas hoje.",
+    "Qual é o limite que você vai desafiar para expandir a sua própria visão do mundo?"
+  ],
+  "tema": "Sara Seager (2018)",
+  "thumbnail_webp": "/assets/thumbs/ep_063.webp",
+  "titulo": "Olhando Além das Estrelas",
+  "voice_id": "pt-BR-ThalitaMultilingualNeural",
+  "voice_profile": "thalita",
+  "youtube_url": "https://www.youtube.com/watch?v=_sR1DqJjIxM",
+  "youtube_video_id": "_sR1DqJjIxM"
+}
