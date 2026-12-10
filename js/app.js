@@ -263,21 +263,39 @@ function initOracle() {
 /* ==========================================================================
    Carregamento Unificado de index.json (Home + Biblioteca)
    ========================================================================== */
+function updateEpisodeCountElements(count) {
+  const value = String(count);
+  const epCountEl = document.getElementById('ecosystem-episodes-count');
+  if (epCountEl) epCountEl.textContent = value;
+  const mkEl = document.getElementById('mk-episodes');
+  if (mkEl) mkEl.textContent = value;
+  document.querySelectorAll('[data-episodes-count]').forEach((el) => {
+    el.textContent = value;
+  });
+}
+
 async function loadPortalData() {
   const featuredContainer = document.getElementById('ia-featured-episode');
   const gridContainer = document.getElementById('ia-episodes-grid');
   const filterBar = document.getElementById('ia-theme-filters');
   const libraryGrid = document.getElementById('library-books-grid');
+  const hasCountEl = Boolean(
+    document.getElementById('ecosystem-episodes-count') ||
+    document.getElementById('mk-episodes') ||
+    document.querySelector('[data-episodes-count]')
+  );
 
-  if (!featuredContainer && !libraryGrid) return;
+  if (!featuredContainer && !libraryGrid && !hasCountEl) return;
 
   try {
     const res = await fetch(INDEX_URL);
     if (!res.ok) throw new Error(`HTTP ${res.status}`);
     const data = await res.json();
     episodesCache = Array.isArray(data.episodios) ? data.episodios : [];
-    const epCountEl = document.getElementById('ecosystem-episodes-count');
-    if (epCountEl) epCountEl.textContent = String(episodesCache.length);
+    updateEpisodeCountElements(episodesCache.length);
+    if (window.CotocoI18n && typeof window.CotocoI18n.onLanguageChange === 'function') {
+      window.CotocoI18n.onLanguageChange(() => updateEpisodeCountElements(episodesCache.length));
+    }
 
     if (featuredContainer && gridContainer && filterBar) {
       if (episodesCache.length === 0) {
@@ -364,6 +382,10 @@ async function renderFeaturedEpisode(container, ep) {
           <span class="badge badge-gold">${tr('🔥 Mais Recente', '🔥 Latest')} • EP #${numStr}</span>
           <span class="badge">${escapeHtml(getEpTema(ep))}</span>
           <span class="badge badge-emerald">${escapeHtml(getEpVisual(ep))}</span>
+        </div>
+        <div class="ep-author-badge">
+          <img src="/public/brand/foto-perfil-1080x1080.jpg" alt="Shev — @cotocopositivo" class="ep-author-avatar" width="32" height="32">
+          <span>@cotocopositivo</span>
         </div>
         <h3 style="font-size: 1.45rem; line-height: 1.25; margin-bottom: 10px;">
           ${escapeHtml(getEpTitle(ep))}
@@ -1275,6 +1297,9 @@ function renderLibraryShelf(container, episodes) {
               </div>
               <div class="book-cover-title">${escapeHtml(livro.titulo)}</div>
               <div class="book-cover-author">${tr('por', 'by')} ${escapeHtml(livro.autor || tr('Autor recomendado', 'Recommended author'))}</div>
+              <div style="font-size: 0.8rem; color: #C8E1E1; line-height: 1.35;">
+                📺 ${escapeHtml(getEpTitle(ep))}
+              </div>
               <div class="book-cover-pillars">
                 ${pilares.map((p) => `<span class="book-pillar-chip">${escapeHtml(p)}</span>`).join('')}
               </div>
@@ -2171,8 +2196,18 @@ function renderRelatedBooksShelf(baseEp, allBooks) {
   if (!shelf || !baseEp || !baseEp.livro_apoio) return;
 
   const baseCat = getBookCategory(baseEp);
-  const sameCat = allBooks.filter((e) => e.numero !== baseEp.numero && getBookCategory(e) === baseCat);
-  const related = (sameCat.length > 0 ? sameCat : allBooks.filter((e) => e.numero !== baseEp.numero)).slice(0, 3);
+  const baseBookTitle = (baseEp.livro_apoio.titulo || '').trim().toLowerCase();
+  const seenBooks = new Set([baseBookTitle]);
+  const deduped = (list) =>
+    list.filter((e) => {
+      const key = ((e.livro_apoio && e.livro_apoio.titulo) || '').trim().toLowerCase();
+      if (!key || seenBooks.has(key)) return false;
+      seenBooks.add(key);
+      return true;
+    });
+  const sameCat = deduped(allBooks.filter((e) => e.numero !== baseEp.numero && getBookCategory(e) === baseCat));
+  const fallbackPool = deduped(allBooks.filter((e) => e.numero !== baseEp.numero));
+  const related = [...sameCat, ...fallbackPool].slice(0, 3);
 
   shelf.innerHTML = `
     <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;">

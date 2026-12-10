@@ -161,8 +161,8 @@
     'idx.step2_cta': '⚡ Try Day 01 Free',
     'idx.step3_badge': 'Step 3 • R$ 19,90 (BRL)',
     'idx.step3_title': 'Full Protocol (R$ 19,90 BRL)',
-    'idx.step3_desc': 'Desafio 30 Dias de Clareza Mental (PDF + 7 Audios • Content in Portuguese).',
-    'idx.step3_cta': '✨ Explore Desafio 30 Dias',
+    'idx.step3_desc': '30-Day Mental Clarity Challenge (PDF + 7 Audios • Content in Portuguese).',
+    'idx.step3_cta': '✨ Explore 30-Day Challenge',
 
     // Index — Hero & Status
     'idx.hero_badge': '🤖 NEURO-ALGORITHMIC ECOSYSTEM • @COTOCOPOSITIVO',
@@ -204,7 +204,7 @@
     'mk.palette_title': 'Official Brand Palette',
     'mk.socials_title': '7 Official Social Networks',
     'mk.yt_title': 'YouTube Channel Numbers',
-    'mk.yt_note': 'Reference from 2026-12-10 (marked TODO-REVIEW to verify before production deploy).',
+    'mk.yt_note': 'Source: YouTube • Reference: 2026-12-10.',
     'mk.yt_subs': 'SUBSCRIBERS',
     'mk.yt_videos': 'VIDEOS',
     'mk.yt_views': 'VIEWS',
@@ -246,7 +246,7 @@
     'idx.card1_desc_html': 'Listen to the <em>IA Explica</em> and <em>Reflexões</em> podcasts on Spotify and read in-depth articles on Substack.',
     'idx.card2_badge': '📚 PRACTICAL GUIDES & BOOKS',
     'idx.card2_title': 'Hotmart & Amazon',
-    'idx.card2_desc_html': 'Explore <em>Simple Well-Being Techniques in 3 Steps</em>, <em>Desafio 30 Dias</em>, and our official book curation (Content in Portuguese).',
+    'idx.card2_desc_html': 'Explore <em>Simple Well-Being Techniques in 3 Steps</em>, <em>30-Day Challenge</em>, and our official book curation (Content in Portuguese).',
     'idx.card2_guide_btn': 'Well-Being Guide ↗',
     'idx.card2_all_btn': 'View All',
     'idx.card3_badge': '🤝 INDEPENDENT COMMUNITY',
@@ -257,7 +257,7 @@
 
     // Index — Footer
     'idx.footer_tagline_html': '🌿 <strong>@cotocopositivo</strong> • Cultivating habits, neuroplasticity, and digital well-being.',
-    'idx.footer_counter_html': '📚 <span id="ecosystem-episodes-count">7</span> episodes on the portal • 🧩 <span data-tools-count>12</span> free tools',
+    'idx.footer_counter_html': '📚 <span id="ecosystem-episodes-count">8</span> episodes on the portal • 🧩 <span data-tools-count>12</span> free tools',
 
     // Diagnostico Mental
     'diag.pill': '60s Thermometer',

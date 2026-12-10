@@ -1,4 +1,4 @@
-const CACHE_NAME = 'cotocopositivo-pwa-v5';
+const CACHE_NAME = 'cotocopositivo-pwa-v6';
 
 const CORE_ASSETS = [
   '/',

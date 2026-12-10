@@ -1504,6 +1504,7 @@ a {
   flex-shrink: 0;
   border-radius: 999px;
   border: 2px solid #7FE3E0;
+  overflow: hidden;
   box-shadow: 0 0 12px rgba(127, 227, 224, 0.25);
   transition: transform 0.2s ease, box-shadow 0.2s ease;
 }
