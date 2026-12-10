@@ -31,7 +31,7 @@ module.exports = (req, res) => {
 
   let title = '@cotocopositivo — Neurociência, IA & Positividade Prática';
   let description = 'Ferramentas práticas de clareza mental, hábitos e reflexões do ecossistema @cotocopositivo.';
-  let imageUrl = `${BASE_URL}/assets/thumbs/ep_056.webp`;
+  let imageUrl = `${BASE_URL}/public/brand/og-default.jpg`;
   let canonicalUrl = `${BASE_URL}/`;
   let redirectUrl = '/';
 

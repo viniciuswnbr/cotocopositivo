@@ -52,6 +52,14 @@ const PAGES = [
     enUrl: `${BASE_URL}/en/biblioteca`,
     enTitle: 'Official Library & 4 Pillars — @cotocopositivo',
     enDesc: 'Curated books from IA Explica episodes with 4 practical pillars, book club poll, and community story suggestions.'
+  },
+  {
+    src: 'sobre-midia-kit.html',
+    ptUrl: `${BASE_URL}/sobre-midia-kit`,
+    enFile: 'en/sobre-midia-kit.html',
+    enUrl: `${BASE_URL}/en/sobre-midia-kit`,
+    enTitle: 'About & Media Kit — @cotocopositivo',
+    enDesc: 'Meet the creator of CotocoPositivo, portal metrics, and download official Media Kit assets.'
   }
 ];
 
@@ -69,9 +77,11 @@ fs.mkdirSync(path.join(ROOT, 'en'), { recursive: true });
 
 for (const page of PAGES) {
   const srcPath = path.join(ROOT, page.src);
-  let ptHtml = fs.readFileSync(srcPath, 'utf8');
-  ptHtml = injectHreflang(ptHtml, page.ptUrl, page.enUrl);
-  fs.writeFileSync(srcPath, ptHtml, 'utf8');
+  const origPtHtml = fs.readFileSync(srcPath, 'utf8');
+  const ptHtml = injectHreflang(origPtHtml, page.ptUrl, page.enUrl);
+  if (!origPtHtml.includes('hreflang="pt-BR"') && ptHtml !== origPtHtml) {
+    fs.writeFileSync(srcPath, ptHtml, 'utf8');
+  }
 
   let enHtml = ptHtml
     .replace(/<html\s+lang="pt-BR"/i, '<html lang="en"')

@@ -1484,3 +1484,251 @@ a {
   -webkit-text-fill-color: transparent;
   line-height: 1.15;
 }
+
+
+/* ==========================================================================
+   Nova Identidade Visual — Shev (@cotocopositivo)
+   Paleta: #06121A | #102A35 | #FFFFFF | #C8E1E1 | #7FE3E0 | #E8A94C
+   ========================================================================== */
+
+.nav-brand-group {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+}
+
+.nav-avatar-link {
+  display: inline-flex;
+  align-items: center;
+  flex-shrink: 0;
+  border-radius: 999px;
+  border: 2px solid #7FE3E0;
+  box-shadow: 0 0 12px rgba(127, 227, 224, 0.25);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.nav-avatar-link:hover {
+  transform: scale(1.06);
+  box-shadow: 0 0 18px rgba(127, 227, 224, 0.45);
+}
+
+.nav-avatar-img {
+  width: 40px;
+  height: 40px;
+  border-radius: 999px;
+  object-fit: cover;
+  display: block;
+}
+
+/* Seção "Quem é o Cotoco" na Home */
+.quem-e-section {
+  background: #102A35;
+  border: 1px solid rgba(127, 227, 224, 0.25);
+  border-radius: var(--radius-lg);
+  padding: 28px;
+  margin-bottom: 36px;
+}
+
+.quem-e-grid {
+  display: grid;
+  grid-template-columns: 200px 1fr;
+  gap: 28px;
+  align-items: center;
+}
+
+.quem-e-photo {
+  width: 200px;
+  height: 200px;
+  border-radius: 20px;
+  object-fit: cover;
+  border: 2px solid #7FE3E0;
+  box-shadow: 0 8px 28px rgba(6, 18, 26, 0.65);
+  display: block;
+}
+
+/* Selo de autor nos cards de episódio */
+.ep-author-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 8px;
+  margin-bottom: 4px;
+  font-size: 0.8rem;
+  color: #C8E1E1;
+  font-weight: 600;
+}
+
+.ep-author-avatar {
+  width: 32px;
+  height: 32px;
+  border-radius: 999px;
+  object-fit: cover;
+  border: 1.5px solid #7FE3E0;
+  flex-shrink: 0;
+}
+
+/* Seção Reflexões na Home */
+.reflexoes-section {
+  background: #102A35;
+  border: 1px solid rgba(127, 227, 224, 0.25);
+  border-radius: var(--radius-lg);
+  padding: 28px;
+  margin-bottom: 36px;
+}
+
+.reflexoes-grid {
+  display: grid;
+  grid-template-columns: 1.15fr 1fr;
+  gap: 24px;
+  align-items: center;
+}
+
+.reflexoes-cover {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border-radius: 16px;
+  background: linear-gradient(135deg, #06121A 0%, #102A35 60%, #163C4B 100%);
+  border: 1px solid rgba(127, 227, 224, 0.35);
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Capa tipográfica escura dos livros na /biblioteca */
+.book-cover-header {
+  background: #102A35;
+  border: 1px solid rgba(127, 227, 224, 0.28);
+  border-radius: 14px;
+  padding: 18px;
+  margin-bottom: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.book-cover-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.book-cover-title {
+  font-size: 1.22rem;
+  font-weight: 800;
+  color: #FFFFFF;
+  line-height: 1.25;
+}
+
+.book-cover-author {
+  font-size: 0.86rem;
+  color: #7FE3E0;
+  font-weight: 600;
+}
+
+.book-cover-pillars {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.book-pillar-chip {
+  font-size: 0.72rem;
+  font-weight: 700;
+  padding: 3px 9px;
+  border-radius: 999px;
+  background: #06121A;
+  color: #C8E1E1;
+  border: 1px solid rgba(127, 227, 224, 0.24);
+}
+
+/* Faixa de banner nas páginas Desafio 30 Dias e Ofertas */
+.page-brand-banner {
+  position: relative;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  border: 1px solid rgba(127, 227, 224, 0.28);
+  background: #102A35;
+  margin-bottom: 24px;
+}
+
+.page-brand-banner-img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+  opacity: 0.92;
+}
+
+.page-brand-banner-bar {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 14px 20px;
+  background: rgba(6, 18, 26, 0.92);
+  border-top: 1px solid rgba(127, 227, 224, 0.2);
+}
+
+/* /sobre-midia-kit */
+.mk-hero-grid {
+  display: grid;
+  grid-template-columns: 280px 1fr;
+  gap: 28px;
+  align-items: center;
+}
+
+.mk-hero-vertical {
+  width: 100%;
+  max-width: 280px;
+  border-radius: 18px;
+  border: 2px solid #7FE3E0;
+  object-fit: cover;
+  display: block;
+}
+
+.mk-palette-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 12px;
+  margin-top: 14px;
+}
+
+.mk-swatch {
+  background: #06121A;
+  border: 1px solid rgba(127, 227, 224, 0.22);
+  border-radius: 12px;
+  padding: 12px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.mk-swatch-color {
+  width: 32px;
+  height: 32px;
+  border-radius: 8px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  flex-shrink: 0;
+}
+
+@media (max-width: 768px) {
+  .quem-e-grid,
+  .reflexoes-grid,
+  .mk-hero-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .quem-e-photo,
+  .mk-hero-vertical {
+    margin: 0 auto;
+  }
+
+  .page-brand-banner-img {
+    height: 130px;
+  }
+}

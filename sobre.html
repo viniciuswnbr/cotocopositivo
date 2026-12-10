@@ -5,14 +5,13 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Sobre & Mídia Kit Vivo — @cotocopositivo</title>
   <meta name="description" content="Mídia Kit Vivo e propósito institucional do ecossistema @cotocopositivo: métricas em tempo real e contato para parcerias e palestras.">
-  <meta name="theme-color" content="#0A0E17">
+  <meta name="theme-color" content="#06121A">
   <link rel="canonical" href="https://cotocopositivo.vercel.app/sobre">
   <link rel="manifest" href="manifest.json">
   <link rel="stylesheet" href="css/style.css">
-  <link rel="icon" href="/favicon.ico" sizes="48x48">
-  <link rel="icon" href="/assets/icons/favicon.svg" type="image/svg+xml">
-  <link rel="icon" href="/assets/icons/favicon-32x32.png" type="image/png" sizes="32x32">
-  <link rel="apple-touch-icon" href="/assets/icons/icon-192.png">
+  <link rel="icon" href="/public/brand/favicon.ico" sizes="48x48">
+    <link rel="icon" href="/public/brand/favicon-32x32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="/public/brand/apple-touch-icon.png">
 
   <!-- Google Analytics 4 (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-64HMT6K3PV"></script>
@@ -31,21 +30,27 @@
       y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
     })(window, document, "clarity", "script", "zpmadpo0q0");
   </script>
+  <meta property="og:image" content="https://cotocopositivo.vercel.app/public/brand/og-default.jpg">
 </head>
 <body>
 
   <nav class="nav-bar">
-    <a href="index.html" class="logo">
+    <div class="nav-brand-group">
+      <a href="/sobre-midia-kit" class="nav-avatar-link" title="Sobre &amp; Mídia Kit — @cotocopositivo">
+        <img src="/public/brand/foto-perfil-1080x1080.jpg" alt="Shev — @cotocopositivo" class="nav-avatar-img" width="40" height="40">
+      </a>
+      <a href="index.html" class="logo">
       <span class="logo-accent">@cotocopositivo</span>
       <span class="logo-tag" data-i18n="sob.tag">MÍDIA KIT</span>
     </a>
+    </div>
     <button class="nav-toggle" id="nav-toggle" aria-label="Abrir menu">☰</button>
     <div class="nav-links" id="nav-links">
       <a href="index.html" data-i18n="nav.home">Início</a>
       <a href="biblioteca.html" class="nav-gold" data-i18n="nav.library">Biblioteca</a>
       <a href="desafio-30-dias.html" class="nav-emerald" data-i18n="nav.challenge">Desafio 30 Dias</a>
       <a href="jogos.html" data-i18n="nav.games">Ferramentas & Jogos</a>
-      <a href="sobre.html" class="active" data-i18n="nav.about">Mídia Kit</a>
+      <a href="/sobre-midia-kit" class="active" data-i18n="nav.about">Mídia Kit</a>
     </div>
   </nav>
 
@@ -116,14 +121,31 @@
   </main>
 
   <footer class="footer">
-    <p data-i18n-html="sob.footer_html">🌿 <strong>@cotocopositivo</strong> • Mídia Kit Vivo & Parcerias</p>
+    <p data-i18n-html="idx.footer_tagline_html">🌿 <strong>@cotocopositivo</strong> • Cultivando hábitos, neuroplasticidade e bem-estar digital.</p>
+    <div class="visitor-counter" aria-label="Acervo do ecossistema" data-i18n-aria-label="idx.footer_counter_aria" data-i18n-html="idx.footer_counter_html">
+      📚 <span id="ecosystem-episodes-count">7</span> episódios no portal • 🧩 <span data-tools-count>12</span> ferramentas gratuitas
+    </div>
+    <div class="social-links">
+      <a href="https://www.youtube.com/@cotocopositivo" target="_blank" rel="noopener" class="social-pill">▶ YouTube</a>
+      <a href="https://spotifycreators-web.app.link/e/zC6fRLC8Q6b" target="_blank" rel="noopener" class="social-pill">🎧 Spotify</a>
+      <a href="https://cotocopositivo.substack.com" target="_blank" rel="noopener" class="social-pill">📖 Substack</a>
+      <a href="https://instagram.com/cotocopositivo" target="_blank" rel="noopener" class="social-pill">📸 Instagram</a>
+      <a href="https://www.tiktok.com/@cotocopositivo" target="_blank" rel="noopener" class="social-pill">🎵 TikTok</a>
+      <a href="https://www.threads.net/@cotocopositivo" target="_blank" rel="noopener" class="social-pill">🧵 Threads</a>
+      <a href="https://www.facebook.com/profile.php?id=61592308025021" target="_blank" rel="noopener" class="social-pill">📘 Facebook</a>
+    </div>
     <div class="footer-nav">
-      <a href="index.html" data-i18n="nav.home">Início</a>
-      <a href="biblioteca.html" data-i18n="nav.library">Biblioteca</a>
-      <a href="desafio-30-dias.html" data-i18n="nav.challenge">Desafio 30 Dias</a>
-      <a href="certificado.html" data-i18n="nav.cert_short">Certificado</a>
+      <a href="/index.html" data-i18n="nav.home">Início</a>
+      <a href="/biblioteca.html" data-i18n="nav.library">Biblioteca &amp; 4 Pilares</a>
+      <a href="/diagnostico-mental" data-i18n="nav.diag">Termômetro 60s</a>
+      <a href="/dia-1-gratis" data-i18n="nav.day1">Dia 01 Grátis</a>
+      <a href="/gerador-de-habito" data-i18n="nav.habit_gen">Gerador de Hábito</a>
       <a href="/ofertas" data-i18n="nav.offers">Ofertas</a>
-      <a href="comunidade.html" data-i18n="nav.community">Comunidade</a>
+      <a href="/desafio-30-dias.html" data-i18n="nav.challenge">Desafio 30 Dias</a>
+      <a href="/certificado.html" data-i18n="nav.certificate">Certificado Mestre Positivo</a>
+      <a href="/jogos.html" data-i18n="nav.games">Ferramentas &amp; Jogos</a>
+      <a href="/sobre-midia-kit" data-i18n="nav.about">Sobre &amp; Mídia Kit</a>
+      <a href="/comunidade.html" data-i18n="nav.community">Comunidade</a>
       <a href="/privacidade" data-i18n="nav.privacy">Privacidade</a>
       <a href="/termos" data-i18n="nav.terms">Termos</a>
       <a href="/contato" data-i18n="nav.contact">Contato</a>

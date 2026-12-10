@@ -611,6 +611,10 @@ function renderEpisodesGrid(container, episodes) {
               <span class="badge badge-gold">EP #${numStr}</span>
               <span class="badge">${escapeHtml(getEpTema(ep))}</span>
             </div>
+            <div class="ep-author-badge">
+              <img src="/public/brand/foto-perfil-1080x1080.jpg" alt="Shev — @cotocopositivo" class="ep-author-avatar" width="32" height="32">
+              <span>@cotocopositivo</span>
+            </div>
             <h3>${escapeHtml(getEpTitle(ep))}</h3>
             ${isEnLang() && ep.titulo_en ? `<div style="font-size: 0.74rem; color: var(--text-muted); margin-top: 4px;">PT: ${escapeHtml(ep.titulo)}</div>` : ''}
             <p style="margin-top: 8px;">${escapeHtml(getEpResumo(ep))}</p>
@@ -1261,17 +1265,25 @@ function renderLibraryShelf(container, episodes) {
       return `
         <article class="glass-card-subtle book-card">
           <div>
+            <div class="book-cover-header">
+              <div class="book-cover-top">
+                <div style="display:flex;align-items:center;gap:8px;">
+                  <img src="/public/brand/foto-perfil-1080x1080.jpg" alt="Shev — @cotocopositivo" class="ep-author-avatar" width="32" height="32">
+                  <span class="badge badge-gold">EP #${numStr}</span>
+                </div>
+                <span class="badge badge-emerald">${escapeHtml(translateBookCategory(cat))}</span>
+              </div>
+              <div class="book-cover-title">${escapeHtml(livro.titulo)}</div>
+              <div class="book-cover-author">${tr('por', 'by')} ${escapeHtml(livro.autor || tr('Autor recomendado', 'Recommended author'))}</div>
+              <div class="book-cover-pillars">
+                ${pilares.map((p) => `<span class="book-pillar-chip">${escapeHtml(p)}</span>`).join('')}
+              </div>
+            </div>
             <div class="ep-meta-row">
-              <span class="badge badge-gold">EP #${numStr}</span>
-              <span class="badge badge-emerald">${escapeHtml(translateBookCategory(cat))}</span>
               <span class="badge">${escapeHtml(getEpTema(ep))}</span>
             </div>
-            <h3 style="font-size: 1.2rem;">${escapeHtml(livro.titulo)}</h3>
-            <div style="font-size: 0.88rem; color: var(--gold); font-weight: 700; margin-top: 2px;">
-              ${tr('por', 'by')} ${escapeHtml(livro.autor || tr('Autor recomendado', 'Recommended author'))}
-            </div>
 
-            <div style="font-size: 0.74rem; font-weight: 800; color: var(--cyan); letter-spacing: 0.08em; margin-top: 14px;">
+            <div style="font-size: 0.74rem; font-weight: 800; color: var(--cyan); letter-spacing: 0.08em; margin-top: 10px;">
               ${tr('OS 4 PILARES DA OBRA', 'THE 4 PILLARS OF THE BOOK')}
             </div>
             <ul class="pillars-list">
@@ -1832,6 +1844,7 @@ function initBookClubPoll() {
     {
       id: 'essencialismo',
       title: 'Essencialismo',
+      titleEn: 'Essencialismo (Essentialism)',
       author: 'Greg McKeown',
       desc: 'A disciplinada busca por menos para fazer apenas o que realmente importa.',
       descEn: 'The disciplined pursuit of less to focus only on what truly matters.'
@@ -1839,6 +1852,7 @@ function initBookClubPoll() {
     {
       id: 'meditacoes',
       title: 'Meditações',
+      titleEn: 'Meditações (Meditations)',
       author: 'Marco Aurélio',
       desc: 'Estoicismo prático para manter serenidade, foco e clareza sob pressão.',
       descEn: 'Practical stoicism to stay calm, focused, and clear under pressure.'
@@ -1846,6 +1860,7 @@ function initBookClubPoll() {
     {
       id: 'poder_agora',
       title: 'O Poder do Agora',
+      titleEn: 'O Poder do Agora (The Power of Now)',
       author: 'Eckhart Tolle',
       desc: 'Como silenciar o ruído mental e ancorar sua energia no momento presente.',
       descEn: 'How to silence mental noise and anchor your energy in the present moment.'
@@ -1878,7 +1893,7 @@ function initBookClubPoll() {
                 <span class="badge ${isVoted ? 'badge-emerald' : 'badge-gold'}">${pct}%</span>
                 <span style="font-size:0.78rem;color:var(--text-muted);">${count} ${tr('votos', 'votes')}</span>
               </div>
-              <h3 style="font-size:1.08rem;margin:10px 0 4px;">${escapeHtml(b.title)}</h3>
+              <h3 style="font-size:1.08rem;margin:10px 0 4px;">${escapeHtml(isEnLang() && b.titleEn ? b.titleEn : b.title)}</h3>
               <div style="font-size:0.82rem;color:var(--cyan);font-weight:700;margin-bottom:6px;">${escapeHtml(b.author)}</div>
               <p style="font-size:0.84rem;color:var(--text-muted);">${escapeHtml(isEnLang() ? b.descEn : b.desc)}</p>
             </div>
