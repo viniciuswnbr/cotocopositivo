@@ -250,7 +250,7 @@ function initOracle() {
     const match = respostas.find((r) => r.keys.some((k) => q.includes(k)));
     text.textContent = match
       ? match.msg
-      : 'Calibração Neural Cotoco: faça uma pausa consciente de 60 segundos, organize sua próxima prioridade em 1 frase curta e escolha um dos jogos interativos do portal para renovar sua dopamina limpa.';
+      : 'Calibração Neural Cotoco Positivo: faça uma pausa consciente de 60 segundos, organize sua próxima prioridade em 1 frase curta e escolha um dos jogos interativos do portal para renovar sua dopamina limpa.';
     box.style.display = 'block';
   };
 
@@ -366,6 +366,7 @@ async function renderFeaturedEpisode(container, ep) {
   container.innerHTML = `
     <div class="featured-episode" style="margin-bottom: 0;">
       <div>
+        ${ep.youtube_video_id ? `
         <div class="video-wrapper">
           <iframe
             id="yt-featured-player"
@@ -376,6 +377,7 @@ async function renderFeaturedEpisode(container, ep) {
             allowfullscreen>
           </iframe>
         </div>
+        ` : ''}
       </div>
       <div>
         <div class="ep-meta-row">
@@ -747,7 +749,7 @@ async function openEpisodeModal(ep) {
       <button class="btn btn-gold btn-sm" id="modal-pocket-btn">${tr('📱 Baixar Resumo de Bolso (1080x1920)', '📱 Download Pocket Summary (1080x1920)')}</button>
       <a href="${escapeHtml(trainUrl)}" class="btn btn-emerald btn-sm">${tr('🎮 Treinar essa habilidade agora', '🎮 Practice this skill now')}</a>
       <a href="teleprompter.html?ep=${ep.numero}" class="btn btn-sm">🎙️ Teleprompter</a>
-      <a href="https://www.youtube.com/watch?v=${encodeURIComponent(ep.youtube_video_id)}" target="_blank" rel="noopener" class="btn btn-ghost btn-sm">▶ YouTube</a>
+      ${ep.youtube_video_id ? `<a href="https://www.youtube.com/watch?v=${encodeURIComponent(ep.youtube_video_id)}" target="_blank" rel="noopener" class="btn btn-ghost btn-sm">▶ YouTube</a>` : ''}
     </div>
 
     <div id="modal-quiz-container"></div>
@@ -955,7 +957,7 @@ function buildCollectibleSvg(ep) {
   const numStr = String(ep.numero).padStart(3, '0');
   const safeTitle = escapeHtml(ep.titulo).slice(0, 56);
   const safeTheme = escapeHtml(ep.tema || 'IA Explica');
-  const safeBook = escapeHtml((ep.livro_apoio && ep.livro_apoio.titulo) || ep.livro_titulo || 'Curadoria Cotoco');
+  const safeBook = escapeHtml((ep.livro_apoio && ep.livro_apoio.titulo) || ep.livro_titulo || 'Curadoria Cotoco Positivo');
 
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 492" width="100%" height="auto">
     <defs>
@@ -1295,10 +1297,9 @@ function renderLibraryShelf(container, episodes) {
                 </div>
                 <span class="badge badge-emerald">${escapeHtml(translateBookCategory(cat))}</span>
               </div>
-              <div class="book-cover-title">${escapeHtml(livro.titulo)}</div>
-              <div class="book-cover-author">${tr('por', 'by')} ${escapeHtml(livro.autor || tr('Autor recomendado', 'Recommended author'))}</div>
-              <div style="font-size: 0.8rem; color: #C8E1E1; line-height: 1.35;">
-                📺 ${escapeHtml(getEpTitle(ep))}
+              <div class="book-cover-title">${escapeHtml(getEpTitle(ep))}</div>
+              <div class="book-cover-author">
+                📚 ${tr('Livro recomendado:', 'Recommended book:')} ${escapeHtml(livro.titulo)} ${tr('por', 'by')} ${escapeHtml(livro.autor || tr('Autor recomendado', 'Recommended author'))}
               </div>
               <div class="book-cover-pillars">
                 ${pilares.map((p) => `<span class="book-pillar-chip">${escapeHtml(p)}</span>`).join('')}
