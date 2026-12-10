@@ -89,6 +89,14 @@
       "destination": "/api/episodio"
     },
     {
+      "source": "/episodio",
+      "destination": "/views/episodio.html"
+    },
+    {
+      "source": "/episodio.html",
+      "destination": "/views/episodio.html"
+    },
+    {
       "source": "/reflexao/:id",
       "has": [
         {
