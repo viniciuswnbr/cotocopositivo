@@ -177,6 +177,7 @@
     'idx.tab_episodes': '📺 Episodes & Summaries',
     'idx.tab_deck_html': '🃏 My Deck (<span id="deck-count-badge">0/0</span>)',
     'idx.search_placeholder': '🔍 Search episodes, topics, or books (e.g., dopamine, water, habits)...',
+    'idx.search_aria': 'Search episodes and books',
     'idx.featured_badge': 'FEATURED • IA EXPLICA #059',
     'idx.featured_tag': 'Energy',
     'idx.featured_sub': 'Kelvin Doe (2012) • Recommended book: The Power of Habit',
@@ -351,18 +352,26 @@
     'bib.nl_title': 'Pack: Top 10 Lessons from Positive Masters',
     'bib.nl_desc_html': 'Get our weekly <em>IA Explica</em> curation and unlock instant download of the special PDF with 10 essential principles (in Portuguese).',
     'bib.nl_ph': 'Enter your best email...',
+    'bib.nl_aria': 'Your best email',
     'bib.nl_btn': '⬇️ Unlock PDF Pack Now',
     'bib.poll_badge': '🗳️ LIVE POLL • 1 CLICK',
     'bib.poll_title': 'Next IA Explica Book',
     'bib.poll_sub': 'Choose which book you want broken down into 3 Levels and 4 Pillars in the next episode:',
+    'bib.poll_total_0': '0 votes',
     'bib.shelf_badge': '📚 AUTO SHELF • IA EXPLICA',
     'bib.shelf_title': 'Official Library & The 4 Pillars of Each Book',
     'bib.shelf_sub_html': 'Every book recommended in <em>IA Explica</em> episodes is gathered here with its 4 practical pillars and direct links.',
     'bib.search_ph': '🔍 Search book, author, or topic...',
+    'bib.search_aria': 'Search the library',
     'bib.shelf_loading': 'Interactive shelf with curated books from IA Explica episodes.',
     'bib.story_badge': '💡 COMMUNITY COLLABORATION',
     'bib.story_title': 'Suggest a Real Positive Story',
     'bib.story_sub_html': 'Know an inventor, scientist, book, or overcoming story that deserves an <em>IA Explica</em> episode? Send your suggestion to our editorial queue.',
+    'bib.story_cat_aria': 'Story category',
+    'bib.cat_innovation': 'Innovation',
+    'bib.cat_mindset': 'Mindset',
+    'bib.cat_habits': 'Habits',
+    'bib.cat_biographies': 'Biographies',
     'bib.story_title_ph': 'Story title or topic (e.g., How Ada Lovelace imagined programming)...',
     'bib.story_ref_ph': 'Inventor, person, or reference book...',
     'bib.story_author_ph': 'Your name or @ (optional)',
@@ -635,6 +644,20 @@
         pel.setAttribute('placeholder', EN_DICT[pkey]);
       } else {
         pel.setAttribute('placeholder', pel.getAttribute('data-i18n-ph-pt'));
+      }
+    }
+
+    var ariaNodes = document.querySelectorAll('[data-i18n-aria-label]');
+    for (var a = 0; a < ariaNodes.length; a += 1) {
+      var ael = ariaNodes[a];
+      var akey = ael.getAttribute('data-i18n-aria-label');
+      if (!ael.hasAttribute('data-i18n-aria-pt')) {
+        ael.setAttribute('data-i18n-aria-pt', ael.getAttribute('aria-label') || '');
+      }
+      if (currentLang === 'en' && EN_DICT[akey]) {
+        ael.setAttribute('aria-label', EN_DICT[akey]);
+      } else {
+        ael.setAttribute('aria-label', ael.getAttribute('data-i18n-aria-pt'));
       }
     }
 

@@ -31,6 +31,9 @@
       y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
     })(window, document, "clarity", "script", "zpmadpo0q0");
   </script>
+  <link rel="alternate" hreflang="pt-BR" href="https://cotocopositivo.vercel.app/biblioteca">
+  <link rel="alternate" hreflang="en" href="https://cotocopositivo.vercel.app/en/biblioteca">
+  <link rel="alternate" hreflang="x-default" href="https://cotocopositivo.vercel.app/biblioteca">
 </head>
 <body>
 
@@ -65,7 +68,7 @@
         </div>
       </div>
       <form id="newsletter-form" class="newsletter-form-row" novalidate>
-        <input type="email" id="newsletter-email" class="input-neon" data-i18n-placeholder="bib.nl_ph" placeholder="Digite seu melhor e-mail..." required aria-label="Seu melhor e-mail">
+        <input type="email" id="newsletter-email" class="input-neon" data-i18n-placeholder="bib.nl_ph" data-i18n-aria-label="bib.nl_aria" placeholder="Digite seu melhor e-mail..." required aria-label="Seu melhor e-mail">
         <button type="submit" class="btn btn-gold" id="newsletter-submit-btn" data-i18n="bib.nl_btn">⬇️ Liberar Pack em PDF Agora</button>
       </form>
       <p id="newsletter-status" style="font-size: 0.86rem; margin-top: 10px; min-height: 20px; color: var(--emerald); font-weight: 700;"></p>
@@ -79,7 +82,7 @@
           <h2 class="section-title" data-i18n="bib.poll_title">Próximo Livro do IA Explica</h2>
           <p class="section-subtitle" data-i18n="bib.poll_sub">Escolha qual obra você quer ver destrinchada nos 3 Níveis e 4 Pilares no próximo episódio:</p>
         </div>
-        <span class="stat-pill stat-pill-cyan" id="poll-total-votes">0 votos</span>
+        <span class="stat-pill stat-pill-cyan" id="poll-total-votes" data-i18n="bib.poll_total_0">0 votos</span>
       </div>
       <div class="poll-grid" id="book-club-poll"></div>
     </section>
@@ -98,7 +101,7 @@
       </div>
 
       <div class="oracle-row" style="margin-bottom: 14px;">
-        <input type="search" id="library-search-input" class="input-neon" data-i18n-placeholder="bib.search_ph" placeholder="🔍 Buscar livro, autor ou tema..." aria-label="Buscar na biblioteca">
+        <input type="search" id="library-search-input" class="input-neon" data-i18n-placeholder="bib.search_ph" data-i18n-aria-label="bib.search_aria" placeholder="🔍 Buscar livro, autor ou tema..." aria-label="Buscar na biblioteca">
       </div>
       <div class="filter-bar" id="library-category-filters" aria-label="Filtrar livros por categoria"></div>
 
@@ -128,11 +131,11 @@
           <input type="text" id="story-reference" class="input-neon" data-i18n-placeholder="bib.story_ref_ph" placeholder="Inventor, pessoa ou livro de referência..." required>
         </div>
         <div class="oracle-row">
-          <select id="story-category" class="input-neon" aria-label="Categoria da história">
-            <option value="Inovação">Inovação</option>
-            <option value="Mentalidade">Mentalidade</option>
-            <option value="Hábitos">Hábitos</option>
-            <option value="Biografias">Biografias</option>
+          <select id="story-category" class="input-neon" aria-label="Categoria da história" data-i18n-aria-label="bib.story_cat_aria">
+            <option value="Inovação" data-i18n="bib.cat_innovation">Inovação</option>
+            <option value="Mentalidade" data-i18n="bib.cat_mindset">Mentalidade</option>
+            <option value="Hábitos" data-i18n="bib.cat_habits">Hábitos</option>
+            <option value="Biografias" data-i18n="bib.cat_biographies">Biografias</option>
           </select>
           <input type="text" id="story-author" class="input-neon" data-i18n-placeholder="bib.story_author_ph" placeholder="Seu nome ou @ (opcional)">
         </div>

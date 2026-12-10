@@ -4,8 +4,8 @@
  * Quiz Relâmpago + Card Colecionável, Resumo de Bolso (1080x1920) e Biblioteca.
  */
 
-const INDEX_URL = 'public/data/ia-explica/index.json';
-const DATA_DIR = 'public/data/ia-explica/';
+const INDEX_URL = '/public/data/ia-explica/index.json';
+const DATA_DIR = '/public/data/ia-explica/';
 const NEWSLETTER_ENDPOINT = ''; // Opcional: cole aqui sua URL Formspree ou Web3Forms
 
 let episodesCache = [];
@@ -42,13 +42,21 @@ document.addEventListener('DOMContentLoaded', () => {
   loadToolsCount();
   if (window.CotocoI18n && typeof window.CotocoI18n.onLanguageChange === 'function') {
     window.CotocoI18n.onLanguageChange(() => {
+      renderHeaderRankBar();
+      if (typeof window.__cotocoRenderPoll === 'function') window.__cotocoRenderPoll();
       if (!episodesCache.length) return;
       const featured = document.getElementById('ia-featured-episode');
       const filters = document.getElementById('ia-theme-filters');
       const grid = document.getElementById('ia-episodes-grid');
+      const libFilters = document.getElementById('library-category-filters');
+      const libGrid = document.getElementById('library-books-grid');
+      const deckGrid = document.getElementById('ia-deck-grid');
       if (featured) renderFeaturedEpisode(featured, episodesCache[0]);
       if (filters) renderThemeFilters(filters, episodesCache);
       if (grid) renderEpisodesGrid(grid, episodesCache);
+      if (libFilters) initLibraryCategoryFilters(episodesCache);
+      if (libGrid) renderLibraryShelf(libGrid, episodesCache);
+      if (deckGrid) renderDeckGrid(deckGrid, episodesCache);
     });
   }
 });
@@ -65,7 +73,7 @@ async function loadToolsCount() {
   if (!countEls.length && !mkGamesEl) return;
 
   try {
-    const res = await fetch('public/data/tools.json');
+    const res = await fetch('/public/data/tools.json');
     if (!res.ok) return;
     const data = await res.json();
     const toolsCount = Array.isArray(data.ferramentas)
@@ -349,15 +357,15 @@ async function renderFeaturedEpisode(container, ep) {
     ${buildCounterfactualHtml(ep, detailed, 'featured-cf')}
 
     <!-- PAINEL DO LEITOR SINCRONIZADO -->
-    <div id="reader-sync-panel" class="reader-sync-panel" aria-label="Leitor Sincronizado do Episódio">
+    <div id="reader-sync-panel" class="reader-sync-panel" aria-label="${tr('Leitor Sincronizado do Episódio', 'Episode Synced Reader')}">
       <div class="reader-controls">
         <div>
-          <span class="badge">📖 LEITOR SINCRONIZADO</span>
-          <span style="font-size: 0.82rem; color: var(--text-muted); margin-left: 8px;">Acompanhe os blocos da história enquanto o vídeo toca</span>
+          <span class="badge">${tr('📖 LEITOR SINCRONIZADO', '📖 SYNCED READER')}</span>
+          <span style="font-size: 0.82rem; color: var(--text-muted); margin-left: 8px;">${tr('Acompanhe os blocos da história enquanto o vídeo toca', 'Follow the story blocks while the video plays')}</span>
         </div>
         <div class="card-actions-row">
-          <button class="btn btn-emerald btn-sm" id="reader-autosync-btn">▶ Auto-Avançar Blocos</button>
-          <button class="btn btn-ghost btn-sm" id="reader-close-btn">Fechar</button>
+          <button class="btn btn-emerald btn-sm" id="reader-autosync-btn">${tr('▶ Auto-Avançar Blocos', '▶ Auto-Advance Blocks')}</button>
+          <button class="btn btn-ghost btn-sm" id="reader-close-btn">${tr('Fechar', 'Close')}</button>
         </div>
       </div>
       <div class="reader-blocks-list" id="reader-blocks-list">
@@ -739,10 +747,10 @@ function renderQuizSection(container, ep, detailed) {
     <div class="quiz-box">
       <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px;">
         <div>
-          <span class="badge badge-gold">⚡ QUIZ RELÂMPAGO • EP #${numStr}</span>
-          <h4 style="margin-top: 6px; font-size: 1.05rem;">Responda 3 perguntas para desbloquear seu Card Colecionável Digital</h4>
+          <span class="badge badge-gold">${tr('⚡ QUIZ RELÂMPAGO', '⚡ LIGHTNING QUIZ')} • EP #${numStr}</span>
+          <h4 style="margin-top: 6px; font-size: 1.05rem;">${tr('Responda 3 perguntas para desbloquear seu Card Colecionável Digital', 'Answer 3 questions to unlock your Digital Collectible Card')}</h4>
         </div>
-        <span class="stat-pill stat-pill-cyan" data-quiz-score>0 / ${questions.length} acertos</span>
+        <span class="stat-pill stat-pill-cyan" data-quiz-score>0 / ${questions.length} ${tr('acertos', 'correct')}</span>
       </div>
 
       <div class="quiz-questions-list">
@@ -797,7 +805,7 @@ function renderQuizSection(container, ep, detailed) {
 
     const fb = qCard.querySelector(`[data-feedback="${qIdx}"]`);
     if (fb) {
-      fb.textContent = `${isRight ? '✅ Correto!' : '💡 Quase!'} ${qData.explicacao || ''}`;
+      fb.textContent = `${isRight ? tr('✅ Correto!', '✅ Correct!') : tr('💡 Quase!', '💡 Almost!')} ${qData.explicacao || ''}`;
       fb.style.color = isRight ? 'var(--emerald)' : 'var(--gold)';
     }
   }
@@ -806,7 +814,7 @@ function renderQuizSection(container, ep, detailed) {
   Object.keys(state.answers).forEach((qKey) => {
     applyQuestionAnswer(Number(qKey), Number(state.answers[qKey]), false);
   });
-  if (scoreBadge) scoreBadge.textContent = `${state.correct} / ${questions.length} acertos`;
+  if (scoreBadge) scoreBadge.textContent = `${state.correct} / ${questions.length} ${tr('acertos', 'correct')}`;
   if (state.answered === questions.length) {
     showQuizOutcome(resultArea, ep, state.correct, questions.length, () => {
       saveQuizState(ep.numero, null);
@@ -820,7 +828,7 @@ function renderQuizSection(container, ep, detailed) {
       const optIdx = Number(btn.getAttribute('data-opt'));
       applyQuestionAnswer(qIdx, optIdx, true);
 
-      if (scoreBadge) scoreBadge.textContent = `${state.correct} / ${questions.length} acertos`;
+      if (scoreBadge) scoreBadge.textContent = `${state.correct} / ${questions.length} ${tr('acertos', 'correct')}`;
 
       if (state.answered === questions.length) {
         showQuizOutcome(resultArea, ep, state.correct, questions.length, () => {
@@ -844,14 +852,14 @@ function showQuizOutcome(resultArea, ep, correct, total, onRetry) {
     resultArea.innerHTML = `
       <div class="collectible-wrap">
         <div style="flex: 1; min-width: 220px;">
-          <span class="badge badge-emerald">🏆 CARD COLECIONÁVEL DESBLOQUEADO!</span>
-          <h4 style="margin: 8px 0 6px; font-size: 1.1rem;">Você acertou ${correct} de ${total} perguntas!</h4>
+          <span class="badge badge-emerald">${tr('🏆 CARD COLECIONÁVEL DESBLOQUEADO!', '🏆 COLLECTIBLE CARD UNLOCKED!')}</span>
+          <h4 style="margin: 8px 0 6px; font-size: 1.1rem;">${tr(`Você acertou ${correct} de ${total} perguntas!`, `You got ${correct} out of ${total} questions right!`)}</h4>
           <p style="font-size: 0.88rem; color: var(--text-muted); margin-bottom: 12px;">
-            +20 Moedas Positivas creditadas. Baixe seu Card Colecionável Digital do episódio #${String(ep.numero).padStart(3, '0')}.
+            ${tr(`+20 Moedas Positivas creditadas. Baixe seu Card Colecionável Digital do episódio #${String(ep.numero).padStart(3, '0')}.`, `+20 Positive Coins credited. Download your Digital Collectible Card for episode #${String(ep.numero).padStart(3, '0')}.`)}
           </p>
           <div class="card-actions-row">
-            <button class="btn btn-gold btn-sm" data-dl-card-png>⬇️ Baixar Card (PNG)</button>
-            <button class="btn btn-ghost btn-sm" data-dl-card-svg>⬇️ Baixar Vetor (SVG)</button>
+            <button class="btn btn-gold btn-sm" data-dl-card-png>${tr('⬇️ Baixar Card (PNG)', '⬇️ Download Card (PNG)')}</button>
+            <button class="btn btn-ghost btn-sm" data-dl-card-svg>${tr('⬇️ Baixar Vetor (SVG)', '⬇️ Download Vector (SVG)')}</button>
           </div>
         </div>
         <div class="collectible-preview">${svgMarkup}</div>
@@ -868,8 +876,8 @@ function showQuizOutcome(resultArea, ep, correct, total, onRetry) {
   } else {
     resultArea.innerHTML = `
       <div class="glass-card-subtle" style="border-color: rgba(255, 215, 0, 0.35);">
-        <p style="font-weight: 700; color: var(--gold);">Você acertou ${correct} de ${total}. Acerte pelo menos 2 para desbloquear o Card Colecionável!</p>
-        <button class="btn btn-sm" style="margin-top: 10px;" data-retry-quiz>🔄 Tentar Novamente</button>
+        <p style="font-weight: 700; color: var(--gold);">${tr(`Você acertou ${correct} de ${total}. Acerte pelo menos 2 para desbloquear o Card Colecionável!`, `You got ${correct} out of ${total}. Get at least 2 right to unlock the Collectible Card!`)}</p>
+        <button class="btn btn-sm" style="margin-top: 10px;" data-retry-quiz>${tr('🔄 Tentar Novamente', '🔄 Try Again')}</button>
       </div>
     `;
     resultArea.querySelector('[data-retry-quiz]').addEventListener('click', onRetry);
@@ -1145,6 +1153,18 @@ function getBookCategory(ep) {
   return 'Mentalidade';
 }
 
+function translateBookCategory(cat) {
+  if (!isEnLang()) return cat;
+  const map = {
+    Todos: 'All',
+    Mentalidade: 'Mindset',
+    'Hábitos': 'Habits',
+    'Inovação': 'Innovation',
+    Biografias: 'Biographies'
+  };
+  return map[cat] || cat;
+}
+
 function initLibraryCategoryFilters(episodes) {
   const filterBar = document.getElementById('library-category-filters');
   const libraryGrid = document.getElementById('library-books-grid');
@@ -1154,7 +1174,7 @@ function initLibraryCategoryFilters(episodes) {
   filterBar.innerHTML = categories
     .map(
       (c) =>
-        `<button class="filter-chip ${c === activeBookCategory ? 'active' : ''}" data-book-cat="${escapeHtml(c)}">${escapeHtml(c)}</button>`
+        `<button class="filter-chip ${c === activeBookCategory ? 'active' : ''}" data-book-cat="${escapeHtml(c)}">${escapeHtml(translateBookCategory(c))}</button>`
     )
     .join('');
 
@@ -1182,7 +1202,7 @@ function renderLibraryShelf(container, episodes) {
   }
 
   if (books.length === 0) {
-    container.innerHTML = '<p class="section-subtitle">Nenhum livro encontrado nesta categoria no momento.</p>';
+    container.innerHTML = `<p class="section-subtitle">${tr('Nenhum livro encontrado nesta categoria no momento.', 'No books found in this category right now.')}</p>`;
     renderRelatedBooksShelf(allBooks[0], allBooks);
     return;
   }
@@ -1200,16 +1220,16 @@ function renderLibraryShelf(container, episodes) {
           <div>
             <div class="ep-meta-row">
               <span class="badge badge-gold">EP #${numStr}</span>
-              <span class="badge badge-emerald">${escapeHtml(cat)}</span>
+              <span class="badge badge-emerald">${escapeHtml(translateBookCategory(cat))}</span>
               <span class="badge">${escapeHtml(ep.tema)}</span>
             </div>
             <h3 style="font-size: 1.2rem;">${escapeHtml(livro.titulo)}</h3>
             <div style="font-size: 0.88rem; color: var(--gold); font-weight: 700; margin-top: 2px;">
-              por ${escapeHtml(livro.autor || 'Autor recomendado')}
+              ${tr('por', 'by')} ${escapeHtml(livro.autor || tr('Autor recomendado', 'Recommended author'))}
             </div>
 
             <div style="font-size: 0.74rem; font-weight: 800; color: var(--cyan); letter-spacing: 0.08em; margin-top: 14px;">
-              OS 4 PILARES DA OBRA
+              ${tr('OS 4 PILARES DA OBRA', 'THE 4 PILLARS OF THE BOOK')}
             </div>
             <ul class="pillars-list">
               ${pilares.map((p) => `<li>${escapeHtml(p)}</li>`).join('')}
@@ -1218,11 +1238,11 @@ function renderLibraryShelf(container, episodes) {
 
           <div class="card-actions-row" style="padding-top: 12px; border-top: 1px solid var(--border-subtle);">
             <a href="${escapeHtml(livro.url)}" target="_blank" rel="noopener" class="btn btn-gold btn-sm" data-track-book="${escapeHtml(livro.titulo)}" data-track-author="${escapeHtml(livro.autor || '')}" data-track-ep="${ep.numero}">
-              Comprar na ${escapeHtml(livro.plataforma || 'Amazon')} ↗
+              ${tr('Comprar na', 'Buy on')} ${escapeHtml(livro.plataforma || 'Amazon')} ↗
             </a>
-            <button class="btn btn-sm" data-lib-related="${ep.numero}">✨ Similares</button>
-            <button class="btn btn-ghost btn-sm" data-lib-pocket="${ep.numero}">📱 Bolso</button>
-            <a href="${escapeHtml(trainUrl)}" class="btn btn-emerald btn-sm">🎮 Treinar</a>
+            <button class="btn btn-sm" data-lib-related="${ep.numero}">${tr('✨ Similares', '✨ Similar')}</button>
+            <button class="btn btn-ghost btn-sm" data-lib-pocket="${ep.numero}">${tr('📱 Bolso', '📱 Pocket')}</button>
+            <a href="${escapeHtml(trainUrl)}" class="btn btn-emerald btn-sm">${tr('🎮 Treinar', '🎮 Practice')}</a>
           </div>
         </article>
       `;
@@ -1440,15 +1460,15 @@ const XP_KEY = 'cotoco_xp_points';
 
 function getRankInfo(pts) {
   if (pts >= 150) {
-    return { name: 'Mestre Positivo', icon: '👑', min: 150, next: null, pct: 100 };
+    return { name: tr('Mestre Positivo', 'Positive Master'), icon: '👑', min: 150, next: null, pct: 100 };
   }
   if (pts >= 80) {
-    return { name: 'Sábio', icon: '🦉', min: 80, next: 150, nextName: 'Mestre Positivo', pct: Math.round(((pts - 80) / 70) * 100) };
+    return { name: tr('Sábio', 'Sage'), icon: '🦉', min: 80, next: 150, nextName: tr('Mestre Positivo', 'Positive Master'), pct: Math.round(((pts - 80) / 70) * 100) };
   }
   if (pts >= 30) {
-    return { name: 'Iniciante', icon: '⚡', min: 30, next: 80, nextName: 'Sábio', pct: Math.round(((pts - 30) / 50) * 100) };
+    return { name: tr('Iniciante', 'Beginner'), icon: '⚡', min: 30, next: 80, nextName: tr('Sábio', 'Sage'), pct: Math.round(((pts - 30) / 50) * 100) };
   }
-  return { name: 'Visitante', icon: '🌱', min: 0, next: 30, nextName: 'Iniciante', pct: Math.round((pts / 30) * 100) };
+  return { name: tr('Visitante', 'Visitor'), icon: '🌱', min: 0, next: 30, nextName: tr('Iniciante', 'Beginner'), pct: Math.round((pts / 30) * 100) };
 }
 
 function initGamification() {
@@ -1460,7 +1480,7 @@ function initGamification() {
     bar = document.createElement('div');
     bar.id = 'header-rank-bar';
     bar.className = 'header-rank-bar';
-    bar.setAttribute('aria-label', 'Progresso de Patente no Portal');
+    bar.setAttribute('aria-label', tr('Progresso de Patente no Portal', 'Portal Rank Progress'));
     nav.insertAdjacentElement('afterend', bar);
   }
   renderHeaderRankBar();
@@ -1469,15 +1489,16 @@ function initGamification() {
 function renderHeaderRankBar() {
   const bar = document.getElementById('header-rank-bar');
   if (!bar) return;
+  bar.setAttribute('aria-label', tr('Progresso de Patente no Portal', 'Portal Rank Progress'));
 
   const pts = Number(localStorage.getItem(XP_KEY) || 0);
   const rank = getRankInfo(pts);
   const nextLabel = rank.next
-    ? `Faltam ${rank.next - pts} pts para ${rank.nextName}`
-    : 'Patente Máxima Alcançada!';
+    ? tr(`Faltam ${rank.next - pts} pts para ${rank.nextName}`, `${rank.next - pts} pts left to ${rank.nextName}`)
+    : tr('Patente Máxima Alcançada!', 'Max Rank Reached!');
 
   const certButtonHtml = pts >= 150
-    ? `<a href="certificado.html" class="rank-cert-btn">🏆 Emitir Certificado Mestre Positivo</a>`
+    ? `<a href="/certificado.html" class="rank-cert-btn">${tr('🏆 Emitir Certificado Mestre Positivo', '🏆 Claim Positive Master Certificate')}</a>`
     : '';
 
   bar.innerHTML = `
@@ -1765,9 +1786,27 @@ function initBookClubPoll() {
   const POLL_KEY = 'cotoco_book_poll_v1';
   const USER_VOTE_KEY = 'cotoco_book_user_vote';
   const books = [
-    { id: 'essencialismo', title: 'Essencialismo', author: 'Greg McKeown', desc: 'A disciplinada busca por menos para fazer apenas o que realmente importa.' },
-    { id: 'meditacoes', title: 'Meditações', author: 'Marco Aurélio', desc: 'Estoicismo prático para manter serenidade, foco e clareza sob pressão.' },
-    { id: 'poder_agora', title: 'O Poder do Agora', author: 'Eckhart Tolle', desc: 'Como silenciar o ruído mental e ancorar sua energia no momento presente.' }
+    {
+      id: 'essencialismo',
+      title: 'Essencialismo',
+      author: 'Greg McKeown',
+      desc: 'A disciplinada busca por menos para fazer apenas o que realmente importa.',
+      descEn: 'The disciplined pursuit of less to focus only on what truly matters.'
+    },
+    {
+      id: 'meditacoes',
+      title: 'Meditações',
+      author: 'Marco Aurélio',
+      desc: 'Estoicismo prático para manter serenidade, foco e clareza sob pressão.',
+      descEn: 'Practical stoicism to stay calm, focused, and clear under pressure.'
+    },
+    {
+      id: 'poder_agora',
+      title: 'O Poder do Agora',
+      author: 'Eckhart Tolle',
+      desc: 'Como silenciar o ruído mental e ancorar sua energia no momento presente.',
+      descEn: 'How to silence mental noise and anchor your energy in the present moment.'
+    }
   ];
 
   const loadVotes = () => {
@@ -1782,7 +1821,7 @@ function initBookClubPoll() {
     const votes = loadVotes();
     const userVote = localStorage.getItem(USER_VOTE_KEY);
     const total = books.reduce((sum, b) => sum + (votes[b.id] || 0), 0);
-    if (totalEl) totalEl.textContent = `${total} votos`;
+    if (totalEl) totalEl.textContent = `${total} ${tr('votos', 'votes')}`;
 
     container.innerHTML = books
       .map((b) => {
@@ -1794,18 +1833,18 @@ function initBookClubPoll() {
             <div>
               <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;">
                 <span class="badge ${isVoted ? 'badge-emerald' : 'badge-gold'}">${pct}%</span>
-                <span style="font-size:0.78rem;color:var(--text-muted);">${count} votos</span>
+                <span style="font-size:0.78rem;color:var(--text-muted);">${count} ${tr('votos', 'votes')}</span>
               </div>
               <h3 style="font-size:1.08rem;margin:10px 0 4px;">${escapeHtml(b.title)}</h3>
               <div style="font-size:0.82rem;color:var(--cyan);font-weight:700;margin-bottom:6px;">${escapeHtml(b.author)}</div>
-              <p style="font-size:0.84rem;color:var(--text-muted);">${escapeHtml(b.desc)}</p>
+              <p style="font-size:0.84rem;color:var(--text-muted);">${escapeHtml(isEnLang() ? b.descEn : b.desc)}</p>
             </div>
             <div>
               <div class="poll-bar-track" style="margin-bottom:10px;">
                 <div class="poll-bar-fill" style="width:${pct}%;"></div>
               </div>
               <button class="btn ${isVoted ? 'btn-emerald' : 'btn-sm'} btn-sm" style="width:100%;" data-poll-vote="${b.id}">
-                ${isVoted ? '✓ Seu Voto Atual' : 'Votar neste Livro'}
+                ${isVoted ? tr('✓ Seu Voto Atual', '✓ Your Current Vote') : tr('Votar neste Livro', 'Vote for this Book')}
               </button>
             </div>
           </div>
@@ -1825,13 +1864,14 @@ function initBookClubPoll() {
           currentVotes[chosen] = (currentVotes[chosen] || 0) + 1;
           localStorage.setItem(POLL_KEY, JSON.stringify(currentVotes));
           localStorage.setItem(USER_VOTE_KEY, chosen);
-          showCotocoToast('🗳️ Voto registrado no Clube do Livro!');
+          showCotocoToast(tr('🗳️ Voto registrado no Clube do Livro!', '🗳️ Vote recorded in the Book Club!'));
         }
         render();
       });
     });
   };
 
+  window.__cotocoRenderPoll = render;
   render();
 }
 
@@ -2069,9 +2109,9 @@ function renderRelatedBooksShelf(baseEp, allBooks) {
   shelf.innerHTML = `
     <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;">
       <div>
-        <span class="badge badge-gold">✨ QUEM LEU "${escapeHtml(baseEp.livro_apoio.titulo.toUpperCase())}" TAMBÉM GOSTOU</span>
+        <span class="badge badge-gold">${tr('✨ QUEM LEU', '✨ READERS OF')} "${escapeHtml(baseEp.livro_apoio.titulo.toUpperCase())}" ${tr('TAMBÉM GOSTOU', 'ALSO LIKED')}</span>
         <p class="section-subtitle" style="font-size:0.86rem;margin-top:4px;">
-          Cruzamento automático na categoria <strong>${escapeHtml(baseCat)}</strong> com links afiliados oficiais:
+          ${tr('Cruzamento automático na categoria', 'Automatic match in category')} <strong>${escapeHtml(translateBookCategory(baseCat))}</strong> ${tr('com links afiliados oficiais:', 'with official affiliate links:')}
         </p>
       </div>
     </div>
@@ -2081,11 +2121,11 @@ function renderRelatedBooksShelf(baseEp, allBooks) {
           const l = ep.livro_apoio;
           return `
             <div class="glass-card-subtle" style="padding:14px;">
-              <span class="badge badge-emerald">${escapeHtml(getBookCategory(ep))}</span>
+              <span class="badge badge-emerald">${escapeHtml(translateBookCategory(getBookCategory(ep)))}</span>
               <h4 style="font-size:1rem;margin:8px 0 4px;">${escapeHtml(l.titulo)}</h4>
               <div style="font-size:0.82rem;color:var(--gold);margin-bottom:10px;">${escapeHtml(l.autor || '')}</div>
               <a href="${escapeHtml(l.url)}" target="_blank" rel="noopener" class="btn btn-gold btn-sm" data-track-book="${escapeHtml(l.titulo)}" data-track-author="${escapeHtml(l.autor || '')}" data-track-ep="${ep.numero}">
-                Ver na ${escapeHtml(l.plataforma || 'Amazon')} ↗
+                ${tr('Ver na', 'View on')} ${escapeHtml(l.plataforma || 'Amazon')} ↗
               </a>
             </div>
           `;

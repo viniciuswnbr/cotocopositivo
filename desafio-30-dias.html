@@ -437,7 +437,7 @@
       y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
     })(window, document, "clarity", "script", "zpmadpo0q0");
   </script>
-  <link rel="alternate" hreflang="pt-BR" href="https://cotocopositivo.vercel.app/desafio-30-dias">
+        <link rel="alternate" hreflang="pt-BR" href="https://cotocopositivo.vercel.app/desafio-30-dias">
   <link rel="alternate" hreflang="en" href="https://cotocopositivo.vercel.app/en/desafio-30-dias">
   <link rel="alternate" hreflang="x-default" href="https://cotocopositivo.vercel.app/desafio-30-dias">
 </head>
@@ -662,9 +662,15 @@
               grid.appendChild(btn);
             })(d);
           }
-          streakBadge.textContent = doneSet.length + ' / 30 dias • Sequência: ' + calcStreak(doneSet);
+          var isEn = window.CotocoI18n && window.CotocoI18n.getLanguage() === 'en';
+          streakBadge.textContent = isEn
+            ? (doneSet.length + ' / 30 days • Streak: ' + calcStreak(doneSet))
+            : (doneSet.length + ' / 30 dias • Sequência: ' + calcStreak(doneSet));
         }
         render30D();
+        if (window.CotocoI18n && typeof window.CotocoI18n.onLanguageChange === 'function') {
+          window.CotocoI18n.onLanguageChange(render30D);
+        }
       }
     });
   </script>

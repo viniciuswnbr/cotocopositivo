@@ -44,6 +44,14 @@ const PAGES = [
     enUrl: `${BASE_URL}/en/ofertas`,
     enTitle: 'Official Offers & Protocols — @cotocopositivo',
     enDesc: 'Explore official @cotocopositivo protocols in BRL: Desafio 30 Dias (R$ 19,90), free 60s thermometer, and Day 01 sample.'
+  },
+  {
+    src: 'biblioteca.html',
+    ptUrl: `${BASE_URL}/biblioteca`,
+    enFile: 'en/biblioteca.html',
+    enUrl: `${BASE_URL}/en/biblioteca`,
+    enTitle: 'Official Library & 4 Pillars — @cotocopositivo',
+    enDesc: 'Curated books from IA Explica episodes with 4 practical pillars, book club poll, and community story suggestions.'
   }
 ];
 
