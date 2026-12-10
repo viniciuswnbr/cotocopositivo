@@ -9,10 +9,35 @@
       "data": "2026-12-10",
       "duracao": "02:34",
       "estilo_visual": "01",
+      "estilo_visual_en": "01",
       "livro_titulo": "Astrophysics for People in a Hurry",
+      "livro_apoio": {
+        "titulo": "Astrophysics for People in a Hurry",
+        "autor": "Neil deGrasse Tyson",
+        "editora": "Gryphon",
+        "categoria": "Inovação",
+        "plataforma": "Amazon",
+        "url": "https://www.amazon.com.br/s?k=Astrophysics+for+People+in+a+Hurry+Neil+deGrasse+Tyson&utm_source=cotocopositivo&utm_medium=iaexplica",
+        "pilares": [
+          "1. A simplicidade na explicação dos grandes mistérios do cosmos.",
+          "2. A conexão direta entre a ciência de ponta e o cotidiano humano.",
+          "3. A valorização do tempo e do foco na busca por respostas reais.",
+          "4. A inspiração para novas gerações olharem além do horizonte visível."
+        ],
+        "pilares_en": [
+          "1. Simplicity in explaining the great mysteries of the cosmos.",
+          "2. The direct connection between cutting-edge science and everyday human life.",
+          "3. Valuing time and focus in the pursuit of real answers.",
+          "4. Inspiring new generations to look beyond the visible horizon."
+        ]
+      },
       "numero": 63,
       "tema": "Sara Seager (2018)",
+      "tema_en": "Sara Seager (2018)",
       "titulo": "Olhando Além das Estrelas",
+      "titulo_en": "Looking Beyond the Stars",
+      "resumo_en": "How Sara Seager created mathematical models for gaseous biosignatures to identify habitable exoplanet atmospheres.",
+      "video_publico": false,
       "voice_id": "pt-BR-ThalitaMultilingualNeural",
       "voice_profile": "thalita",
       "youtube_url": "https://www.youtube.com/watch?v=_sR1DqJjIxM",

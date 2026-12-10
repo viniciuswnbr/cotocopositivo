@@ -61,7 +61,7 @@
       <a href="biblioteca.html" class="nav-gold" data-i18n="nav.library">Biblioteca</a>
       <a href="desafio-30-dias.html" class="nav-emerald" data-i18n="nav.challenge">Desafio 30 Dias</a>
       <a href="jogos.html" data-i18n="nav.games">Ferramentas & Jogos</a>
-      <a href="/sobre-midia-kit" data-i18n="nav.about">Mídia Kit</a>
+      <a href="/sobre-midia-kit" data-i18n="nav.about">Sobre &amp; Mídia Kit</a>
       <a href="comunidade.html" data-i18n="nav.community">Comunidade</a>
       <a href="https://www.youtube.com/@cotocopositivo?sub_confirmation=1" target="_blank" rel="noopener" class="nav-yt">▶ YouTube</a>
     </div>
@@ -108,6 +108,7 @@
             <p style="font-size: 0.9rem; color: var(--text-muted);" data-i18n="idx.step3_desc">
               Desafio 30 Dias de Clareza Mental (PDF + 7 Áudios).
             </p>
+            <p style="font-size: 0.78rem; color: var(--emerald); font-weight: 700; margin-top: 6px;" data-i18n="idx.guarantee_badge">🛡️ 7 dias de garantia incondicional</p>
           </div>
           <a href="/desafio-30-dias" class="btn btn-gold btn-sm" style="width: 100%;" data-i18n="idx.step3_cta">✨ Conhecer Desafio 30 Dias</a>
         </article>
@@ -192,7 +193,7 @@
         <div>
           <span class="badge" style="color: #7FE3E0;" data-i18n="idx.quem_badge">👤 QUEM É O COTOCO POSITIVO</span>
           <h2 id="quem-e-title" class="section-title" style="margin-top: 10px; color: #FFFFFF;" data-i18n="idx.quem_title">Vinicius Wagner Nunes</h2>
-          <p style="margin-top: 10px; font-size: 0.98rem; line-height: 1.72; color: #C8E1E1;">
+          <p style="margin-top: 10px; font-size: 0.98rem; line-height: 1.72; color: #C8E1E1;" data-i18n="idx.quem_bio">
             Vinicius Wagner Nunes, é o criador do CotocoPositivo, portal de neurociência prática, clareza mental, foco e bem-estar. No YouTube, ele transforma livros e ciência em episódios curtos e ferramentas gratuitas para treinar a mente todos os dias. A prótese robótica no braço esquerdo carrega a essência de criatividade onde sua maior marca é da superação: clareza, foco e positividade, um dia de cada vez, todos os dias =).
           </p>
           <div style="margin-top: 14px;">
@@ -203,7 +204,7 @@
     </section>
 
     <!-- ESTADO POSITIVO ATUAL -->
-    <section class="glass-card status-strip" aria-label="Estado Positivo Atual">
+    <section class="glass-card status-strip" aria-label="Estado Positivo Atual" data-i18n-aria-label="idx.status_aria">
       <div>
         <div style="font-size: 0.78rem; font-weight: 800; color: var(--emerald); letter-spacing: 0.08em;" data-i18n="idx.status_label">SEU ESTADO POSITIVO ATUAL</div>
         <div style="font-size: 0.88rem; color: var(--text-muted);" data-i18n="idx.status_desc">Cada ferramenta concluída gera +20 Moedas Positivas no seu navegador.</div>
@@ -250,6 +251,11 @@
         <!-- Filtro Rápido por Tema -->
         <div class="filter-bar" id="ia-theme-filters" aria-label="Filtrar episódios por tema"></div>
 
+        <!-- Nota de Curadoria -->
+        <p style="font-size: 0.86rem; color: var(--text-muted); margin: 0 0 14px;" data-i18n="idx.curation_note">
+          Uma seleção curada de 8 episódios do canal — o acervo completo com 408 vídeos está no YouTube (ref. 10/12/2026).
+        </p>
+
         <!-- Grid de Episódios -->
         <div class="episodes-grid" id="ia-episodes-grid"></div>
       </div>
@@ -289,13 +295,13 @@
         <div class="reflexoes-cover">
           <div style="display:flex;align-items:center;gap:10px;">
             <img src="/public/brand/foto-perfil-1080x1080.jpg" alt="Shev — @cotocopositivo" class="ep-author-avatar" width="32" height="32">
-            <span style="font-size:0.78rem;font-weight:800;letter-spacing:0.1em;color:#7FE3E0;">@COTOCOPOSITIVO • ÁUDIO</span>
+            <span style="font-size:0.78rem;font-weight:800;letter-spacing:0.1em;color:#7FE3E0;" data-i18n="idx.refl_cover_tag">@COTOCOPOSITIVO • ÁUDIO</span>
           </div>
           <div>
-            <div style="font-size:0.82rem;font-weight:700;color:#E8A94C;letter-spacing:0.08em;">PARA OUVIR NO ESCURO</div>
+            <div style="font-size:0.82rem;font-weight:700;color:#E8A94C;letter-spacing:0.08em;" data-i18n="idx.refl_cover_sub">PARA OUVIR NO ESCURO</div>
             <div style="font-size:clamp(1.5rem,3vw,2.1rem);font-weight:900;color:#FFFFFF;line-height:1.15;margin-top:4px;">Reflexões</div>
           </div>
-          <div style="font-size:0.82rem;color:#C8E1E1;">MENTALIDADE • SUPERAÇÃO • POSITIVIDADE</div>
+          <div style="font-size:0.82rem;color:#C8E1E1;" data-i18n="idx.refl_cover_pillars">MENTALIDADE • SUPERAÇÃO • POSITIVIDADE</div>
         </div>
         <div>
           <span class="badge" style="color:#7FE3E0;" data-i18n="idx.refl_badge">🎧 SÉRIE EM ÁUDIO • SPOTIFY</span>
@@ -365,6 +371,7 @@
 
   <footer class="footer">
     <p data-i18n-html="idx.footer_tagline_html">🌿 <strong>@cotocopositivo</strong> • Cultivando hábitos, neuroplasticidade e bem-estar digital.</p>
+    <p style="font-size: 0.82rem; color: var(--emerald); font-weight: 700; margin-top: 6px;" data-i18n="idx.guarantee_badge">🛡️ 7 dias de garantia incondicional</p>
     <div class="visitor-counter" aria-label="Acervo do ecossistema" data-i18n-aria-label="idx.footer_counter_aria" data-i18n-html="idx.footer_counter_html">
       📚 <span id="ecosystem-episodes-count">8</span> episódios no portal • 🧩 <span data-tools-count>12</span> ferramentas gratuitas
     </div>
@@ -391,7 +398,7 @@
       <a href="/comunidade.html" data-i18n="nav.community">Comunidade</a>
       <a href="/privacidade" data-i18n="nav.privacy">Privacidade</a>
       <a href="/termos" data-i18n="nav.terms">Termos</a>
-      <a href="/contato" data-i18n="nav.contact">Contato</a>
+      <a href="/sobre-midia-kit#contato-comercial" data-i18n="nav.contact">Contato</a>
     </div>
   </footer>
 

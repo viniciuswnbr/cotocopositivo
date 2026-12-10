@@ -62,6 +62,32 @@
   </nav>
 
   <main class="container">
+    <section class="glass-card" style="margin-bottom: 30px;">
+      <div class="section-header" style="margin-bottom: 12px;">
+        <div>
+          <span class="badge badge-gold" data-i18n="bib.shelf_badge">📚 ESTANTE AUTOMÁTICA • IA EXPLICA</span>
+          <h1 class="section-title" data-i18n="bib.shelf_title">Biblioteca Oficial & Os 4 Pilares de Cada Obra</h1>
+          <p class="section-subtitle" data-i18n-html="bib.shelf_sub_html">
+            Todos os livros recomendados nos episódios do <em>IA Explica</em> são reunidos aqui com seus 4 pilares práticos e links diretos.
+            <!-- curadoria unificada -->
+          </p>
+        </div>
+        <a href="index.html#ia-explica" class="btn btn-ghost btn-sm" data-i18n="nav.back_showcase">← Voltar à Vitrine</a>
+      </div>
+
+      <div class="oracle-row" style="margin-bottom: 14px;">
+        <input type="search" id="library-search-input" class="input-neon" data-i18n-placeholder="bib.search_ph" data-i18n-aria-label="bib.search_aria" placeholder="🔍 Buscar livro, autor ou tema..." aria-label="Buscar na biblioteca">
+      </div>
+      <div class="filter-bar" id="library-category-filters" aria-label="Filtrar livros por categoria"></div>
+
+      <div class="books-grid" id="library-books-grid">
+        <p class="section-subtitle" data-i18n="bib.shelf_loading">Estante interativa com os livros curados dos episódios do IA Explica.</p>
+      </div>
+
+      <!-- PRATELEIRA INTELIGENTE: QUEM LEU ESTE TAMBÉM GOSTOU -->
+      <div class="related-books-shelf" id="related-books-shelf"></div>
+    </section>
+
     <!-- NEWSLETTER PRÓPRIA + PACK DOS 10 MAIORES APRENDIZADOS -->
     <section class="glass-card" style="margin-bottom: 30px; border-color: rgba(255, 215, 0, 0.35);">
       <div class="section-header" style="margin-bottom: 8px;">
@@ -91,32 +117,6 @@
         <span class="stat-pill stat-pill-cyan" id="poll-total-votes" data-i18n="bib.poll_total_0">0 votos</span>
       </div>
       <div class="poll-grid" id="book-club-poll"></div>
-    </section>
-
-    <section class="glass-card" style="margin-bottom: 30px;">
-      <div class="section-header" style="margin-bottom: 12px;">
-        <div>
-          <span class="badge badge-gold" data-i18n="bib.shelf_badge">📚 ESTANTE AUTOMÁTICA • IA EXPLICA</span>
-          <h1 class="section-title" data-i18n="bib.shelf_title">Biblioteca Oficial & Os 4 Pilares de Cada Obra</h1>
-          <p class="section-subtitle" data-i18n-html="bib.shelf_sub_html">
-            Todos os livros recomendados nos episódios do <em>IA Explica</em> são reunidos aqui com seus 4 pilares práticos e links diretos.
-            <!-- curadoria unificada -->
-          </p>
-        </div>
-        <a href="index.html#ia-explica" class="btn btn-ghost btn-sm" data-i18n="nav.back_showcase">← Voltar à Vitrine</a>
-      </div>
-
-      <div class="oracle-row" style="margin-bottom: 14px;">
-        <input type="search" id="library-search-input" class="input-neon" data-i18n-placeholder="bib.search_ph" data-i18n-aria-label="bib.search_aria" placeholder="🔍 Buscar livro, autor ou tema..." aria-label="Buscar na biblioteca">
-      </div>
-      <div class="filter-bar" id="library-category-filters" aria-label="Filtrar livros por categoria"></div>
-
-      <div class="books-grid" id="library-books-grid">
-        <p class="section-subtitle" data-i18n="bib.shelf_loading">Estante interativa com os livros curados dos episódios do IA Explica.</p>
-      </div>
-
-      <!-- PRATELEIRA INTELIGENTE: QUEM LEU ESTE TAMBÉM GOSTOU -->
-      <div class="related-books-shelf" id="related-books-shelf"></div>
     </section>
 
     <!-- SUGESTÃO DE HISTÓRIAS PELA COMUNIDADE -->
@@ -213,6 +213,7 @@
 
   <footer class="footer">
     <p data-i18n-html="idx.footer_tagline_html">🌿 <strong>@cotocopositivo</strong> • Cultivando hábitos, neuroplasticidade e bem-estar digital.</p>
+    <p style="font-size: 0.82rem; color: var(--emerald); font-weight: 700; margin-top: 6px;" data-i18n="idx.guarantee_badge">🛡️ 7 dias de garantia incondicional</p>
     <div class="visitor-counter" aria-label="Acervo do ecossistema" data-i18n-aria-label="idx.footer_counter_aria" data-i18n-html="idx.footer_counter_html">
       📚 <span id="ecosystem-episodes-count">8</span> episódios no portal • 🧩 <span data-tools-count>12</span> ferramentas gratuitas
     </div>
@@ -239,7 +240,7 @@
       <a href="/comunidade.html" data-i18n="nav.community">Comunidade</a>
       <a href="/privacidade" data-i18n="nav.privacy">Privacidade</a>
       <a href="/termos" data-i18n="nav.terms">Termos</a>
-      <a href="/contato" data-i18n="nav.contact">Contato</a>
+      <a href="/sobre-midia-kit#contato-comercial" data-i18n="nav.contact">Contato</a>
     </div>
   </footer>
 

@@ -81,7 +81,8 @@ document.addEventListener('DOMContentLoaded', () => {
       const libFilters = document.getElementById('library-category-filters');
       const libGrid = document.getElementById('library-books-grid');
       const deckGrid = document.getElementById('ia-deck-grid');
-      if (featured) renderFeaturedEpisode(featured, episodesCache[0]);
+      const featuredEp = getFeaturedEpisode(episodesCache);
+      if (featured && featuredEp) renderFeaturedEpisode(featured, featuredEp);
       if (filters) renderThemeFilters(filters, episodesCache);
       if (grid) renderEpisodesGrid(grid, episodesCache);
       if (libFilters) initLibraryCategoryFilters(episodesCache);
@@ -301,7 +302,7 @@ async function loadPortalData() {
       if (episodesCache.length === 0) {
         featuredContainer.innerHTML = '<p class="section-subtitle">Nenhum episódio publicado ainda.</p>';
       } else {
-        const latest = episodesCache[0];
+        const latest = getFeaturedEpisode(episodesCache);
         await renderFeaturedEpisode(featuredContainer, latest);
         renderThemeFilters(filterBar, episodesCache);
         renderEpisodesGrid(gridContainer, episodesCache);
@@ -354,6 +355,15 @@ async function fetchEpisodeDetail(ep) {
     return null;
   }
   return null;
+}
+
+function getFeaturedEpisode(episodes) {
+  if (!Array.isArray(episodes) || episodes.length === 0) return null;
+  const publicEp = episodes.find((ep) => {
+    const vid = String((ep && ep.youtube_video_id) || '').trim();
+    return Boolean(vid) && ep.video_publico !== false;
+  });
+  return publicEp || episodes[0];
 }
 
 async function renderFeaturedEpisode(container, ep) {
@@ -1299,14 +1309,11 @@ function renderLibraryShelf(container, episodes) {
               </div>
               <div class="book-cover-title">${escapeHtml(getEpTitle(ep))}</div>
               <div class="book-cover-author">
-                📚 ${tr('Livro recomendado:', 'Recommended book:')} ${escapeHtml(livro.titulo)} ${tr('por', 'by')} ${escapeHtml(livro.autor || tr('Autor recomendado', 'Recommended author'))}
-              </div>
-              <div class="book-cover-pillars">
-                ${pilares.map((p) => `<span class="book-pillar-chip">${escapeHtml(p)}</span>`).join('')}
+                📚 ${tr('Obra:', 'Book:')} ${escapeHtml(livro.titulo)} — ${tr('Autor:', 'Author:')} ${escapeHtml(livro.autor || tr('Autor recomendado', 'Recommended author'))}
               </div>
             </div>
             <div class="ep-meta-row">
-              <span class="badge">${escapeHtml(getEpTema(ep))}</span>
+              <span class="badge">👤 ${tr('Pessoa em destaque:', 'Featured person:')} ${escapeHtml(getEpTema(ep))}</span>
             </div>
 
             <div style="font-size: 0.74rem; font-weight: 800; color: var(--cyan); letter-spacing: 0.08em; margin-top: 10px;">

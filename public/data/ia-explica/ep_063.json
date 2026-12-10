@@ -10,7 +10,11 @@
   },
   "counterfactual": {
     "with_invention": "Com a revolução liderada por Sara Seager, a astrofísica ganhou métodos claros para identificar bioassinaturas, acelerando a busca por vida fora do sistema solar.",
-    "without_invention": "Sem os modelos matemáticos e a visão inovadora de Sara Seager, a humanidade continuaria limitada a buscar mundos habitáveis sem saber exatamente quais gases procurar nas atmosferas distantes."
+    "without_invention": "Sem os modelos matemáticos e a visão inovadora de Sara Seager, a humanidade continuaria limitada a buscar mundos habitáveis sem saber exatamente quais gases procurar nas atmosferas distantes.",
+    "titulo_sem_en": "The World Without This Discovery",
+    "without_invention_en": "Without Sara Seager's mathematical models and innovative vision, humanity would remain limited to searching for habitable worlds without knowing exactly which gases to look for in distant atmospheres.",
+    "titulo_com_en": "The Real Impact Achieved",
+    "with_invention_en": "With the revolution led by Sara Seager, astrophysics gained clear methods to identify biosignatures, accelerating the search for life beyond the solar system."
   },
   "data": "2026-12-10",
   "duracao": "02:34",
@@ -21,7 +25,19 @@
     "editora": "Gryphon",
     "plataforma": "Amazon",
     "titulo": "Astrophysics for People in a Hurry",
-    "url": "https://www.amazon.com.br/s?k=Astrophysics+for+People+in+a+Hurry+Neil+deGrasse+Tyson&utm_source=cotocopositivo&utm_medium=iaexplica"
+    "url": "https://www.amazon.com.br/s?k=Astrophysics+for+People+in+a+Hurry+Neil+deGrasse+Tyson&utm_source=cotocopositivo&utm_medium=iaexplica",
+    "pilares": [
+      "1. A simplicidade na explicação dos grandes mistérios do cosmos.",
+      "2. A conexão direta entre a ciência de ponta e o cotidiano humano.",
+      "3. A valorização do tempo e do foco na busca por respostas reais.",
+      "4. A inspiração para novas gerações olharem além do horizonte visível."
+    ],
+    "pilares_en": [
+      "1. Simplicity in explaining the great mysteries of the cosmos.",
+      "2. The direct connection between cutting-edge science and everyday human life.",
+      "3. Valuing time and focus in the pursuit of real answers.",
+      "4. Inspiring new generations to look beyond the visible horizon."
+    ]
   },
   "next_episode_teaser": "No próximo episódio, descubra como a inteligência artificial aprendeu a enxergar o mundo!",
   "niveis": {
@@ -38,7 +54,13 @@
         "O mapeamento completo da Via Láctea"
       ],
       "pergunta": "Qual foi a grande contribuição de Sara Seager na astrofísica moderna?",
-      "resposta_correta": 0
+      "resposta_correta": 0,
+      "pergunta_en": "What was Sara Seager's major contribution to modern astrophysics?",
+      "alternativas_en": [
+        "The discovery of exoplanets and alien atmospheres",
+        "The invention of the first space telescope",
+        "The complete mapping of the Milky Way"
+      ]
     },
     {
       "alternativas": [
@@ -47,7 +69,13 @@
         "2022"
       ],
       "pergunta": "Em que ano ocorreu a consagração do método revolucionário de busca por mundos habitáveis?",
-      "resposta_correta": 1
+      "resposta_correta": 1,
+      "pergunta_en": "In which year was the revolutionary method for finding habitable worlds established?",
+      "alternativas_en": [
+        "2008",
+        "2018",
+        "2022"
+      ]
     },
     {
       "alternativas": [
@@ -56,7 +84,13 @@
         "O Poder do Hábito"
       ],
       "pergunta": "Qual é o livro de apoio recomendado para este episódio?",
-      "resposta_correta": 1
+      "resposta_correta": 1,
+      "pergunta_en": "Which supporting book is recommended for this episode?",
+      "alternativas_en": [
+        "A Coragem para Liderar",
+        "Astrophysics for People in a Hurry",
+        "O Poder do Hábito"
+      ]
     }
   ],
   "roteiro_teleprompter": [
@@ -84,8 +118,12 @@
     "Qual é o limite que você vai desafiar para expandir a sua própria visão do mundo?"
   ],
   "tema": "Sara Seager (2018)",
+  "tema_en": "Sara Seager (2018)",
   "thumbnail_webp": "/assets/thumbs/ep_063.webp",
   "titulo": "Olhando Além das Estrelas",
+  "titulo_en": "Looking Beyond the Stars",
+  "resumo_en": "How Sara Seager created mathematical models for gaseous biosignatures to identify habitable exoplanet atmospheres.",
+  "video_publico": false,
   "voice_id": "pt-BR-ThalitaMultilingualNeural",
   "voice_profile": "thalita",
   "youtube_url": "https://www.youtube.com/watch?v=_sR1DqJjIxM",
