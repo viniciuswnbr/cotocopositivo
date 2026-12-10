@@ -366,11 +366,11 @@ async function renderFeaturedEpisode(container, ep) {
   container.innerHTML = `
     <div class="featured-episode" style="margin-bottom: 0;">
       <div>
-        ${ep.youtube_video_id ? `
+        ${String(ep.youtube_video_id || '').trim() ? `
         <div class="video-wrapper">
           <iframe
             id="yt-featured-player"
-            src="https://www.youtube.com/embed/${encodeURIComponent(ep.youtube_video_id)}?enablejsapi=1&rel=0"
+            src="https://www.youtube.com/embed/${encodeURIComponent(String(ep.youtube_video_id).trim())}?enablejsapi=1&rel=0"
             title="IA Explica #${numStr} - ${escapeHtml(ep.titulo)}"
             loading="lazy"
             allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
@@ -749,7 +749,7 @@ async function openEpisodeModal(ep) {
       <button class="btn btn-gold btn-sm" id="modal-pocket-btn">${tr('📱 Baixar Resumo de Bolso (1080x1920)', '📱 Download Pocket Summary (1080x1920)')}</button>
       <a href="${escapeHtml(trainUrl)}" class="btn btn-emerald btn-sm">${tr('🎮 Treinar essa habilidade agora', '🎮 Practice this skill now')}</a>
       <a href="teleprompter.html?ep=${ep.numero}" class="btn btn-sm">🎙️ Teleprompter</a>
-      ${ep.youtube_video_id ? `<a href="https://www.youtube.com/watch?v=${encodeURIComponent(ep.youtube_video_id)}" target="_blank" rel="noopener" class="btn btn-ghost btn-sm">▶ YouTube</a>` : ''}
+      ${String(ep.youtube_video_id || '').trim() ? `<a href="https://www.youtube.com/watch?v=${encodeURIComponent(String(ep.youtube_video_id).trim())}" target="_blank" rel="noopener" class="btn btn-ghost btn-sm">▶ YouTube</a>` : ''}
     </div>
 
     <div id="modal-quiz-container"></div>

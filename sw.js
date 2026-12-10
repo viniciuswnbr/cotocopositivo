@@ -1,4 +1,4 @@
-const CACHE_NAME = 'cotocopositivo-pwa-v6';
+const CACHE_NAME = 'cotocopositivo-pwa-v7';
 
 const CORE_ASSETS = [
   '/',
@@ -14,6 +14,8 @@ const CORE_ASSETS = [
   '/links.html',
   '/teleprompter.html',
   '/css/style.css',
+  '/config/brand.js',
+  '/js/i18n-switcher.js',
   '/js/app.js',
   '/cotoco-share.js',
   '/manifest.json',
@@ -68,8 +70,14 @@ self.addEventListener('fetch', (event) => {
   const url = new URL(req.url);
   if (url.origin !== self.location.origin) return;
 
-  // Estratégia Network-First para dados JSON dos episódios e páginas HTML
-  if (url.pathname.startsWith('/public/data/') || req.mode === 'navigate' || url.pathname.endsWith('.html')) {
+  // Estratégia Network-First para dados JSON dos episódios, páginas HTML, JS e CSS
+  if (
+    url.pathname.startsWith('/public/data/') ||
+    url.pathname.startsWith('/js/') ||
+    url.pathname.startsWith('/css/') ||
+    req.mode === 'navigate' ||
+    url.pathname.endsWith('.html')
+  ) {
     event.respondWith(
       fetch(req)
         .then((res) => {
