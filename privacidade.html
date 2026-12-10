@@ -16,56 +16,57 @@
   <nav class="nav-bar">
     <a href="/" class="logo">
       <span class="logo-accent">@cotocopositivo</span>
-      <span class="logo-tag">PRIVACIDADE</span>
+      <span class="logo-tag" data-i18n="prv.tag">PRIVACIDADE</span>
     </a>
     <button class="nav-toggle" id="nav-toggle" aria-label="Abrir menu">☰</button>
     <div class="nav-links" id="nav-links">
-      <a href="/">Início</a>
-      <a href="/ofertas">Ofertas</a>
-      <a href="/biblioteca">Biblioteca</a>
-      <a href="/jogos">Ferramentas & Jogos</a>
-      <a href="/contato">Contato</a>
+      <a href="/" data-i18n="nav.home">Início</a>
+      <a href="/ofertas" data-i18n="nav.offers">Ofertas</a>
+      <a href="/biblioteca" data-i18n="nav.library">Biblioteca</a>
+      <a href="/jogos" data-i18n="nav.games">Ferramentas & Jogos</a>
+      <a href="/contato" data-i18n="nav.contact">Contato</a>
     </div>
   </nav>
 
   <main class="container">
     <section class="glass-card" style="margin-bottom: 28px;">
-      <span class="badge">🔒 LGPD &amp; TRANSPARÊNCIA</span>
-      <h1 class="section-title" style="margin-top: 10px;">Política de Privacidade</h1>
-      <p class="section-subtitle" style="margin-bottom: 18px;">Última atualização: 2026</p>
+      <span class="badge" data-i18n="prv.badge">🔒 LGPD &amp; TRANSPARÊNCIA</span>
+      <h1 class="section-title" style="margin-top: 10px;" data-i18n="prv.h1">Política de Privacidade</h1>
+      <p class="section-subtitle" style="margin-bottom: 18px;" data-i18n="prv.updated">Última atualização: 2026</p>
 
-      <h2 style="font-size:1.1rem;margin:16px 0 6px;color:var(--cyan);">1. Dados Armazenados no Navegador</h2>
-      <p style="font-size:0.94rem;color:var(--text-muted);">
+      <h2 style="font-size:1.1rem;margin:16px 0 6px;color:var(--cyan);" data-i18n="prv.s1_t">1. Dados Armazenados no Navegador</h2>
+      <p style="font-size:0.94rem;color:var(--text-muted);" data-i18n-html="prv.s1_d_html">
         O portal <strong>@cotocopositivo</strong> utiliza <code>localStorage</code> para salvar seu progresso nos quizzes, moedas positivas, sequência diária e checklist do Desafio 30 Dias diretamente no seu dispositivo. Você pode apagar ou exportar esses dados a qualquer momento.
       </p>
 
-      <h2 style="font-size:1.1rem;margin:16px 0 6px;color:var(--cyan);">2. Cookies e Métricas</h2>
-      <p style="font-size:0.94rem;color:var(--text-muted);">
+      <h2 style="font-size:1.1rem;margin:16px 0 6px;color:var(--cyan);" data-i18n="prv.s2_t">2. Cookies e Métricas</h2>
+      <p style="font-size:0.94rem;color:var(--text-muted);" data-i18n="prv.s2_d">
         Utilizamos ferramentas de análise agregada (Google Analytics 4 e Microsoft Clarity) para entender quais ferramentas e conteúdos são mais úteis, sem vender ou compartilhar dados pessoais com terceiros.
       </p>
 
-      <h2 style="font-size:1.1rem;margin:16px 0 6px;color:var(--cyan);">3. Pagamentos e Produtos Digitais</h2>
-      <p style="font-size:0.94rem;color:var(--text-muted);">
+      <h2 style="font-size:1.1rem;margin:16px 0 6px;color:var(--cyan);" data-i18n="prv.s3_t">3. Pagamentos e Produtos Digitais</h2>
+      <p style="font-size:0.94rem;color:var(--text-muted);" data-i18n-html="prv.s3_d_html">
         As compras dos protocolos digitais são processadas em ambiente seguro pela plataforma <strong>Hotmart</strong>, que possui sua própria política de privacidade e tratamento de dados de pagamento.
       </p>
 
-      <h2 style="font-size:1.1rem;margin:16px 0 6px;color:var(--cyan);">4. Seus Direitos</h2>
-      <p style="font-size:0.94rem;color:var(--text-muted);">
+      <h2 style="font-size:1.1rem;margin:16px 0 6px;color:var(--cyan);" data-i18n="prv.s4_t">4. Seus Direitos</h2>
+      <p style="font-size:0.94rem;color:var(--text-muted);" data-i18n-html="prv.s4_d_html">
         Para solicitar esclarecimentos, remoção de informações ou suporte, acesse nossa página de <a href="/contato" style="color:var(--cyan);text-decoration:underline;">Contato &amp; Suporte</a>.
       </p>
     </section>
   </main>
 
   <footer class="footer">
-    <p>🌿 <strong>@cotocopositivo</strong> • Privacidade e Transparência</p>
+    <p data-i18n-html="prv.footer_html">🌿 <strong>@cotocopositivo</strong> • Privacidade e Transparência</p>
     <div class="footer-nav">
-      <a href="/">Início</a>
-      <a href="/ofertas">Ofertas</a>
-      <a href="/privacidade">Privacidade</a>
-      <a href="/termos">Termos</a>
-      <a href="/contato">Contato</a>
+      <a href="/" data-i18n="nav.home">Início</a>
+      <a href="/ofertas" data-i18n="nav.offers">Ofertas</a>
+      <a href="/privacidade" data-i18n="nav.privacy">Privacidade</a>
+      <a href="/termos" data-i18n="nav.terms">Termos</a>
+      <a href="/contato" data-i18n="nav.contact">Contato</a>
     </div>
   </footer>
+  <script src="/js/i18n-switcher.js"></script>
   <script src="js/app.js"></script>
 </body>
 </html>

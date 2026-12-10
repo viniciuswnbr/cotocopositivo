@@ -37,15 +37,15 @@
   <nav class="nav-bar">
     <a href="index.html" class="logo">
       <span class="logo-accent">@cotocopositivo</span>
-      <span class="logo-tag">MÍDIA KIT</span>
+      <span class="logo-tag" data-i18n="sob.tag">MÍDIA KIT</span>
     </a>
     <button class="nav-toggle" id="nav-toggle" aria-label="Abrir menu">☰</button>
     <div class="nav-links" id="nav-links">
-      <a href="index.html">Início</a>
-      <a href="biblioteca.html" class="nav-gold">Biblioteca</a>
-      <a href="desafio-30-dias.html" class="nav-emerald">Desafio 30 Dias</a>
-      <a href="jogos.html">Ferramentas & Jogos</a>
-      <a href="sobre.html" class="active">Mídia Kit</a>
+      <a href="index.html" data-i18n="nav.home">Início</a>
+      <a href="biblioteca.html" class="nav-gold" data-i18n="nav.library">Biblioteca</a>
+      <a href="desafio-30-dias.html" class="nav-emerald" data-i18n="nav.challenge">Desafio 30 Dias</a>
+      <a href="jogos.html" data-i18n="nav.games">Ferramentas & Jogos</a>
+      <a href="sobre.html" class="active" data-i18n="nav.about">Mídia Kit</a>
     </div>
   </nav>
 
@@ -54,9 +54,9 @@
       <div style="display:flex;align-items:center;gap:24px;flex-wrap:wrap;">
         <img src="assets/icons/icon-mascot.svg" alt="Mascote robótico @cotocopositivo" width="116" height="116" style="border-radius:24px;border:2px solid rgba(0,240,255,0.4);">
         <div style="flex:1;min-width:260px;">
-          <span class="badge badge-emerald">🤖 MÍDIA KIT VIVO • PROPÓSITO & IMPACTO</span>
-          <h1 class="section-title" style="margin-top:8px;">Ecossistema @cotocopositivo</h1>
-          <p class="section-subtitle">
+          <span class="badge badge-emerald" data-i18n="sob.badge">🤖 MÍDIA KIT VIVO • PROPÓSITO & IMPACTO</span>
+          <h1 class="section-title" style="margin-top:8px;" data-i18n="sob.h1">Ecossistema @cotocopositivo</h1>
+          <p class="section-subtitle" data-i18n="sob.sub">
             Unimos neurociência aplicada, inteligência artificial ética e ferramentas práticas de bem-estar digital para transformar conhecimento complexo em microações diárias acessíveis a qualquer pessoa.
           </p>
         </div>
@@ -64,39 +64,39 @@
 
       <div class="mediakit-grid">
         <div class="mediakit-kpi">
-          <div style="font-size:0.75rem;font-weight:800;color:var(--cyan);letter-spacing:0.08em;">EPISÓDIOS NO PORTAL</div>
+          <div style="font-size:0.75rem;font-weight:800;color:var(--cyan);letter-spacing:0.08em;" data-i18n="sob.kpi1_l">EPISÓDIOS NO PORTAL</div>
           <div class="mediakit-kpi-value" id="mk-episodes">7</div>
-          <div style="font-size:0.82rem;color:var(--text-muted);margin-top:4px;">Série IA Explica (#053–#059 • 3 Níveis + Quiz)</div>
+          <div style="font-size:0.82rem;color:var(--text-muted);margin-top:4px;" data-i18n="sob.kpi1_d">Série IA Explica (#053–#059 • 3 Níveis + Quiz)</div>
         </div>
         <div class="mediakit-kpi">
-          <div style="font-size:0.75rem;font-weight:800;color:var(--gold);letter-spacing:0.08em;">LIVROS CURADOS</div>
+          <div style="font-size:0.75rem;font-weight:800;color:var(--gold);letter-spacing:0.08em;" data-i18n="sob.kpi2_l">LIVROS CURADOS</div>
           <div class="mediakit-kpi-value" id="mk-books">0</div>
-          <div style="font-size:0.82rem;color:var(--text-muted);margin-top:4px;">Com 4 Pilares & Links Oficiais</div>
+          <div style="font-size:0.82rem;color:var(--text-muted);margin-top:4px;" data-i18n="sob.kpi2_d">Com 4 Pilares & Links Oficiais</div>
         </div>
         <div class="mediakit-kpi">
-          <div style="font-size:0.75rem;font-weight:800;color:var(--emerald);letter-spacing:0.08em;">FERRAMENTAS & JOGOS</div>
+          <div style="font-size:0.75rem;font-weight:800;color:var(--emerald);letter-spacing:0.08em;" data-i18n="sob.kpi3_l">FERRAMENTAS & JOGOS</div>
           <div class="mediakit-kpi-value" id="mk-games" data-tools-count>12</div>
-          <div style="font-size:0.82rem;color:var(--text-muted);margin-top:4px;"><span data-tools-count>12</span> Ferramentas Interativas Gratuitas</div>
+          <div style="font-size:0.82rem;color:var(--text-muted);margin-top:4px;" data-i18n-html="sob.kpi3_d_html"><span data-tools-count>12</span> Ferramentas Interativas Gratuitas</div>
         </div>
         <div class="mediakit-kpi">
-          <div style="font-size:0.75rem;font-weight:800;color:var(--cyan);letter-spacing:0.08em;">ALCANCE MULTIPLATAFORMA</div>
+          <div style="font-size:0.75rem;font-weight:800;color:var(--cyan);letter-spacing:0.08em;" data-i18n="sob.kpi4_l">ALCANCE MULTIPLATAFORMA</div>
           <div class="mediakit-kpi-value" id="mk-platforms">7+</div>
-          <div style="font-size:0.82rem;color:var(--text-muted);margin-top:4px;">YouTube, Spotify, Substack, IG, TikTok, FB, Portal PWA</div>
+          <div style="font-size:0.82rem;color:var(--text-muted);margin-top:4px;" data-i18n="sob.kpi4_d">YouTube, Spotify, Substack, IG, TikTok, FB, Portal PWA</div>
         </div>
       </div>
     </section>
 
     <section class="glass-card" style="border-color: rgba(255, 215, 0, 0.35);">
-      <span class="badge badge-gold">🤝 PARCERIAS, PUBLI & PALESTRAS</span>
-      <h2 class="section-title" style="margin-top:8px;">Contato Direto para Marcas & Eventos</h2>
-      <p class="section-subtitle" style="margin-bottom:16px;">
+      <span class="badge badge-gold" data-i18n="sob.form_badge">🤝 PARCERIAS, PUBLI & PALESTRAS</span>
+      <h2 class="section-title" style="margin-top:8px;" data-i18n="sob.form_t">Contato Direto para Marcas & Eventos</h2>
+      <p class="section-subtitle" style="margin-bottom:16px;" data-i18n-html="sob.form_sub_html">
         Quer levar o ecossistema <strong>@cotocopositivo</strong> para sua empresa, evento de tecnologia/bem-estar ou campanha educativa? Preencha abaixo para gerar sua proposta imediata:
       </p>
 
       <form id="mediakit-contact-form" style="display:flex;flex-direction:column;gap:12px;" novalidate>
         <div class="oracle-row">
-          <input type="text" id="mk-name" class="input-neon" placeholder="Seu nome / empresa..." required>
-          <input type="email" id="mk-email" class="input-neon" placeholder="E-mail corporativo ou pessoal..." required>
+          <input type="text" id="mk-name" class="input-neon" data-i18n-placeholder="sob.name_ph" placeholder="Seu nome / empresa..." required>
+          <input type="email" id="mk-email" class="input-neon" data-i18n-placeholder="sob.email_ph" placeholder="E-mail corporativo ou pessoal..." required>
         </div>
         <div class="oracle-row">
           <select id="mk-type" class="input-neon" aria-label="Tipo de parceria">
@@ -105,9 +105,9 @@
             <option value="Collab Editorial / Livro">Collab Editorial / Lançamento de Livro</option>
           </select>
         </div>
-        <textarea id="mk-msg" class="input-neon" rows="3" placeholder="Conte brevemente sobre sua ideia, prazo ou evento..." required></textarea>
+        <textarea id="mk-msg" class="input-neon" rows="3" data-i18n-placeholder="sob.msg_ph" placeholder="Conte brevemente sobre sua ideia, prazo ou evento..." required></textarea>
         <div class="card-actions-row">
-          <button type="submit" class="btn btn-gold">📩 Preparar Proposta de Parceria</button>
+          <button type="submit" class="btn btn-gold" data-i18n="sob.submit">📩 Preparar Proposta de Parceria</button>
           <a href="https://instagram.com/cotocopositivo" target="_blank" rel="noopener" class="btn btn-ghost">📸 Direct @cotocopositivo ↗</a>
         </div>
       </form>
@@ -116,20 +116,21 @@
   </main>
 
   <footer class="footer">
-    <p>🌿 <strong>@cotocopositivo</strong> • Mídia Kit Vivo & Parcerias</p>
+    <p data-i18n-html="sob.footer_html">🌿 <strong>@cotocopositivo</strong> • Mídia Kit Vivo & Parcerias</p>
     <div class="footer-nav">
-      <a href="index.html">Início</a>
-      <a href="biblioteca.html">Biblioteca</a>
-      <a href="desafio-30-dias.html">Desafio 30 Dias</a>
-      <a href="certificado.html">Certificado</a>
-      <a href="/ofertas">Ofertas</a>
-      <a href="comunidade.html">Comunidade</a>
-      <a href="/privacidade">Privacidade</a>
-      <a href="/termos">Termos</a>
-      <a href="/contato">Contato</a>
+      <a href="index.html" data-i18n="nav.home">Início</a>
+      <a href="biblioteca.html" data-i18n="nav.library">Biblioteca</a>
+      <a href="desafio-30-dias.html" data-i18n="nav.challenge">Desafio 30 Dias</a>
+      <a href="certificado.html" data-i18n="nav.cert_short">Certificado</a>
+      <a href="/ofertas" data-i18n="nav.offers">Ofertas</a>
+      <a href="comunidade.html" data-i18n="nav.community">Comunidade</a>
+      <a href="/privacidade" data-i18n="nav.privacy">Privacidade</a>
+      <a href="/termos" data-i18n="nav.terms">Termos</a>
+      <a href="/contato" data-i18n="nav.contact">Contato</a>
     </div>
   </footer>
 
+  <script src="/js/i18n-switcher.js"></script>
   <script src="js/app.js"></script>
   <script>
     document.addEventListener('DOMContentLoaded', async () => {

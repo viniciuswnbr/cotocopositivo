@@ -38,6 +38,9 @@
       y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
     })(window, document, "clarity", "script", "zpmadpo0q0");
   </script>
+              <link rel="alternate" hreflang="pt-BR" href="https://cotocopositivo.vercel.app/">
+  <link rel="alternate" hreflang="en" href="https://cotocopositivo.vercel.app/en">
+  <link rel="alternate" hreflang="x-default" href="https://cotocopositivo.vercel.app/">
 </head>
 <body>
 
@@ -108,7 +111,7 @@
 
     <!-- HERO COM MASCOTE ROBÓTICO ESTILIZADO -->
     <section class="hero">
-      <div class="badge">🤖 ECOSSISTEMA NEURO-ALGORÍTMICO • @COTOCOPOSITIVO</div>
+      <div class="badge" data-i18n="idx.hero_badge">🤖 ECOSSISTEMA NEURO-ALGORÍTMICO • @COTOCOPOSITIVO</div>
       <div class="hero-mascot-wrap">
         <svg class="hero-mascot-svg" viewBox="0 0 220 220" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Mascote robótico estilizado do Cotoco Positivo com visor ciano neon e braço robótico">
           <defs>
@@ -163,29 +166,29 @@
         </svg>
       </div>
 
-      <h1 class="hero-title">Refúgio de Positividade, Neurociência & IA</h1>
-      <p class="hero-desc">
+      <h1 class="hero-title" data-i18n="idx.hero_title">Refúgio de Positividade, Neurociência & IA</h1>
+      <p class="hero-desc" data-i18n-html="idx.hero_desc_html">
         Cultive hábitos saudáveis, clareza mental e leveza diária com o ecossistema <strong>@cotocopositivo</strong>:
         episódios do <em>IA Explica</em>, ferramentas interativas e guias práticos em 3 etapas.
       </p>
 
       <div class="hero-actions">
-        <button class="btn btn-dose-diaria" id="daily-dose-btn">✨ Gerar Dose Diária de Positividade</button>
-        <a href="#ia-explica" class="btn">▶ Assistir IA Explica</a>
-        <button class="btn btn-emerald" id="random-game-btn">🎲 Desafio Aleatório</button>
-        <a href="jogos.html" class="btn btn-ghost">🧩 Ferramentas & Jogos</a>
+        <button class="btn btn-dose-diaria" id="daily-dose-btn" data-i18n="idx.btn_daily_dose">✨ Gerar Dose Diária de Positividade</button>
+        <a href="#ia-explica" class="btn" data-i18n="idx.btn_watch_ia">▶ Assistir IA Explica</a>
+        <button class="btn btn-emerald" id="random-game-btn" data-i18n="idx.btn_random_game">🎲 Desafio Aleatório</button>
+        <a href="jogos.html" class="btn btn-ghost" data-i18n="idx.btn_tools">🧩 Ferramentas & Jogos</a>
       </div>
     </section>
 
     <!-- ESTADO POSITIVO ATUAL -->
     <section class="glass-card status-strip" aria-label="Estado Positivo Atual">
       <div>
-        <div style="font-size: 0.78rem; font-weight: 800; color: var(--emerald); letter-spacing: 0.08em;">SEU ESTADO POSITIVO ATUAL</div>
-        <div style="font-size: 0.88rem; color: var(--text-muted);">Cada ferramenta concluída gera +20 Moedas Positivas no seu navegador.</div>
+        <div style="font-size: 0.78rem; font-weight: 800; color: var(--emerald); letter-spacing: 0.08em;" data-i18n="idx.status_label">SEU ESTADO POSITIVO ATUAL</div>
+        <div style="font-size: 0.88rem; color: var(--text-muted);" data-i18n="idx.status_desc">Cada ferramenta concluída gera +20 Moedas Positivas no seu navegador.</div>
       </div>
       <div class="status-pills">
-        <span class="stat-pill stat-pill-gold">⚡ <span id="streak-counter-display">1</span> Dias de Luz</span>
-        <span class="stat-pill stat-pill-cyan">🪙 <span id="user-coins-display">100</span> Moedas Positivas</span>
+        <span class="stat-pill stat-pill-gold" data-i18n-html="idx.streak_html">⚡ <span id="streak-counter-display">1</span> Dias de Luz</span>
+        <span class="stat-pill stat-pill-cyan" data-i18n-html="idx.coins_html">🪙 <span id="user-coins-display">100</span> Moedas Positivas</span>
       </div>
     </section>
 
@@ -193,33 +196,33 @@
     <section id="ia-explica" class="ia-explica-section glass-card">
       <div class="section-header">
         <div>
-          <span class="badge badge-gold">🎙️ VITRINE • SÉRIE IA EXPLICA</span>
-          <h2 class="section-title">IA Explica | Episódios Recentes</h2>
-          <p class="section-subtitle">Neurociência, IA e produtividade traduzidas em 3 níveis práticos de profundidade.</p>
+          <span class="badge badge-gold" data-i18n="idx.ia_badge">🎙️ VITRINE • SÉRIE IA EXPLICA</span>
+          <h2 class="section-title" data-i18n="idx.ia_title">IA Explica | Episódios Recentes</h2>
+          <p class="section-subtitle" data-i18n="idx.ia_sub">Neurociência, IA e produtividade traduzidas em 3 níveis práticos de profundidade.</p>
         </div>
-        <a href="teleprompter.html" class="btn btn-ghost btn-sm">📝 Abrir Teleprompter</a>
+        <a href="teleprompter.html" class="btn btn-ghost btn-sm" data-i18n="idx.btn_teleprompter">📝 Abrir Teleprompter</a>
       </div>
 
       <!-- Abas: Episódios vs Meu Deck Super Trunfo -->
       <div class="ia-tabs-bar" role="tablist" aria-label="Alternar entre Episódios e Meu Deck">
-        <button class="ia-tab-btn active" data-ia-tab="episodios" role="tab" aria-selected="true">📺 Episódios & Resumos</button>
-        <button class="ia-tab-btn" data-ia-tab="deck" role="tab" aria-selected="false">🃏 Meu Deck (<span id="deck-count-badge">0/0</span>)</button>
+        <button class="ia-tab-btn active" data-ia-tab="episodios" role="tab" aria-selected="true" data-i18n="idx.tab_episodes">📺 Episódios & Resumos</button>
+        <button class="ia-tab-btn" data-ia-tab="deck" role="tab" aria-selected="false" data-i18n-html="idx.tab_deck_html">🃏 Meu Deck (<span id="deck-count-badge">0/0</span>)</button>
       </div>
 
       <div id="ia-tab-episodios">
         <!-- Busca Rápida no Portal -->
         <div class="oracle-row" style="margin-bottom: 16px;">
-          <input type="search" id="portal-search-input" class="input-neon" placeholder="🔍 Buscar episódios, temas ou livros (ex: dopamina, água, hábitos)..." aria-label="Buscar episódios e livros">
+          <input type="search" id="portal-search-input" class="input-neon" data-i18n-placeholder="idx.search_placeholder" placeholder="🔍 Buscar episódios, temas ou livros (ex: dopamina, água, hábitos)..." aria-label="Buscar episódios e livros">
         </div>
 
         <!-- Episódio Mais Recente com Player YouTube Lazy (pré-renderizado para carregamento imediato) -->
         <div id="ia-featured-episode" class="featured-episode-shell">
           <div class="ep-meta-row">
-            <span class="badge badge-gold">DESTAQUE • IA EXPLICA #059</span>
-            <span class="badge">Energia</span>
+            <span class="badge badge-gold" data-i18n="idx.featured_badge">DESTAQUE • IA EXPLICA #059</span>
+            <span class="badge" data-i18n="idx.featured_tag">Energia</span>
           </div>
           <h3 style="margin: 8px 0 6px;">Energia e Rádio Feitos de Sucata</h3>
-          <p class="section-subtitle">Kelvin Doe (2012) • Livro recomendado: O Poder do Hábito</p>
+          <p class="section-subtitle" data-i18n="idx.featured_sub">Kelvin Doe (2012) • Livro recomendado: O Poder do Hábito</p>
         </div>
 
         <!-- Filtro Rápido por Tema -->
@@ -230,7 +233,7 @@
       </div>
 
       <div id="ia-tab-deck" style="display: none;">
-        <p class="section-subtitle">
+        <p class="section-subtitle" data-i18n-html="idx.deck_desc_html">
           Conclua a leitura de um episódio ou acerte o Quiz Relâmpago para desbloquear as cartas colecionáveis Super Trunfo do ecossistema <strong>@cotocopositivo</strong>.
         </p>
         <div class="deck-grid" id="ia-deck-grid"></div>
@@ -241,19 +244,19 @@
     <section class="glass-card" style="margin-bottom: 36px;">
       <div class="section-header" style="margin-bottom: 14px;">
         <div>
-          <span class="badge">🔮 CONSULTA INSTANTÂNEA</span>
-          <h2 class="section-title">Oráculo da IA do Cotoco</h2>
-          <p class="section-subtitle">Como você está se sentindo agora? Digite uma palavra (ex: <em>ansioso</em>, <em>cansado</em>, <em>sem foco</em>):</p>
+          <span class="badge" data-i18n="idx.oracle_badge">🔮 CONSULTA INSTANTÂNEA</span>
+          <h2 class="section-title" data-i18n="idx.oracle_title">Oráculo da IA do Cotoco</h2>
+          <p class="section-subtitle" data-i18n-html="idx.oracle_sub_html">Como você está se sentindo agora? Digite uma palavra (ex: <em>ansioso</em>, <em>cansado</em>, <em>sem foco</em>):</p>
         </div>
       </div>
 
       <div class="oracle-row">
-        <input type="text" id="oracle-input" class="input-neon" placeholder="Ex: Estou com a mente cheia e sem foco...">
-        <button class="btn" id="oracle-btn">⚡ Consultar Algoritmo</button>
+        <input type="text" id="oracle-input" class="input-neon" data-i18n-placeholder="idx.oracle_placeholder" placeholder="Ex: Estou com a mente cheia e sem foco...">
+        <button class="btn" id="oracle-btn" data-i18n="idx.oracle_btn">⚡ Consultar Algoritmo</button>
       </div>
 
       <div id="oracle-result-box" class="oracle-result">
-        <div style="font-size: 0.76rem; font-weight: 800; color: var(--cyan); margin-bottom: 4px;">DIAGNÓSTICO & MICROAÇÃO RECOMENDADA:</div>
+        <div style="font-size: 0.76rem; font-weight: 800; color: var(--cyan); margin-bottom: 4px;" data-i18n="idx.oracle_result_label">DIAGNÓSTICO & MICROAÇÃO RECOMENDADA:</div>
         <p id="oracle-text" style="font-size: 0.95rem; color: var(--text-main);"></p>
       </div>
     </section>
@@ -261,9 +264,9 @@
     <!-- ECOSSISTEMA, CANAIS & PRODUTOS OFICIAIS -->
     <section class="grid-3">
       <div class="glass-card-subtle">
-        <span class="badge badge-emerald">🎧 ÁUDIO & NEWSLETTER</span>
-        <h3 style="margin: 12px 0 8px;">Spotify & Substack</h3>
-        <p style="font-size: 0.88rem; color: var(--text-muted); margin-bottom: 16px;">
+        <span class="badge badge-emerald" data-i18n="idx.card1_badge">🎧 ÁUDIO & NEWSLETTER</span>
+        <h3 style="margin: 12px 0 8px;" data-i18n="idx.card1_title">Spotify & Substack</h3>
+        <p style="font-size: 0.88rem; color: var(--text-muted); margin-bottom: 16px;" data-i18n-html="idx.card1_desc_html">
           Ouça os podcasts <em>IA Explica</em> e <em>Reflexões</em> no Spotify e leia artigos aprofundados no Substack.
         </p>
         <div style="display: flex; gap: 8px; flex-wrap: wrap;">
@@ -274,30 +277,30 @@
       </div>
 
       <div class="glass-card-subtle">
-        <span class="badge badge-gold">📚 GUIAS PRÁTICOS & LIVROS</span>
-        <h3 style="margin: 12px 0 8px;">Hotmart & Amazon</h3>
-        <p style="font-size: 0.88rem; color: var(--text-muted); margin-bottom: 16px;">
+        <span class="badge badge-gold" data-i18n="idx.card2_badge">📚 GUIAS PRÁTICOS & LIVROS</span>
+        <h3 style="margin: 12px 0 8px;" data-i18n="idx.card2_title">Hotmart & Amazon</h3>
+        <p style="font-size: 0.88rem; color: var(--text-muted); margin-bottom: 16px;" data-i18n-html="idx.card2_desc_html">
           Conheça o método <em>Técnicas Simples de Bem-Estar em 3 Etapas</em>, o <em>Desafio 30 Dias</em> e nossa curadoria oficial de livros.
         </p>
         <div style="display: flex; gap: 8px; flex-wrap: wrap;">
-          <a href="https://pay.hotmart.com/Y105534592Y" target="_blank" rel="noopener" class="btn btn-gold btn-sm">Guia Bem-Estar ↗</a>
-          <a href="desafio-30-dias.html" class="btn btn-ghost btn-sm">Desafio 30 Dias</a>
-          <a href="/diagnostico-mental" class="btn btn-ghost btn-sm">🧭 Termômetro 60s</a>
-          <a href="/dia-1-gratis" class="btn btn-ghost btn-sm">⚡ Dia 01 Grátis</a>
-          <a href="/gerador-de-habito" class="btn btn-ghost btn-sm">🗓️ Gerador de Hábito</a>
-          <a href="ebook.html" class="btn btn-ghost btn-sm">Ver Todos</a>
+          <a href="https://pay.hotmart.com/Y105534592Y" target="_blank" rel="noopener" class="btn btn-gold btn-sm" data-i18n="idx.card2_guide_btn">Guia Bem-Estar ↗</a>
+          <a href="desafio-30-dias.html" class="btn btn-ghost btn-sm" data-i18n="nav.challenge">Desafio 30 Dias</a>
+          <a href="/diagnostico-mental" class="btn btn-ghost btn-sm" data-i18n="nav.diag">🧭 Termômetro 60s</a>
+          <a href="/dia-1-gratis" class="btn btn-ghost btn-sm" data-i18n="nav.day1">⚡ Dia 01 Grátis</a>
+          <a href="/gerador-de-habito" class="btn btn-ghost btn-sm" data-i18n="nav.habit_gen">🗓️ Gerador de Hábito</a>
+          <a href="ebook.html" class="btn btn-ghost btn-sm" data-i18n="idx.card2_all_btn">Ver Todos</a>
         </div>
       </div>
 
       <div class="glass-card-subtle">
-        <span class="badge">🤝 COMUNIDADE INDEPENDENTE</span>
-        <h3 style="margin: 12px 0 8px;">Mural da Gratidão & Apoio</h3>
-        <p style="font-size: 0.88rem; color: var(--text-muted); margin-bottom: 16px;">
+        <span class="badge" data-i18n="idx.card3_badge">🤝 COMUNIDADE INDEPENDENTE</span>
+        <h3 style="margin: 12px 0 8px;" data-i18n="idx.card3_title">Mural da Gratidão & Apoio</h3>
+        <p style="font-size: 0.88rem; color: var(--text-muted); margin-bottom: 16px;" data-i18n="idx.card3_desc">
           Deixe um pensamento positivo no mural coletivo ou apoie o ecossistema sem anúncios via Pix.
         </p>
         <div style="display: flex; gap: 8px; flex-wrap: wrap;">
-          <a href="comunidade.html" class="btn btn-sm">Acessar Comunidade</a>
-          <a href="jogos.html" class="btn btn-ghost btn-sm">Ver <span data-tools-count>12</span> Ferramentas</a>
+          <a href="comunidade.html" class="btn btn-sm" data-i18n="idx.card3_btn">Acessar Comunidade</a>
+          <a href="jogos.html" class="btn btn-ghost btn-sm" data-i18n-html="idx.card3_tools_html">Ver <span data-tools-count>12</span> Ferramentas</a>
         </div>
       </div>
     </section>
@@ -312,8 +315,8 @@
   </div>
 
   <footer class="footer">
-    <p>🌿 <strong>@cotocopositivo</strong> • Cultivando hábitos, neuroplasticidade e bem-estar digital.</p>
-    <div class="visitor-counter" aria-label="Acervo do ecossistema">
+    <p data-i18n-html="idx.footer_tagline_html">🌿 <strong>@cotocopositivo</strong> • Cultivando hábitos, neuroplasticidade e bem-estar digital.</p>
+    <div class="visitor-counter" aria-label="Acervo do ecossistema" data-i18n-html="idx.footer_counter_html">
       📚 <span id="ecosystem-episodes-count">7</span> episódios no portal • 🧩 <span data-tools-count>12</span> ferramentas gratuitas
     </div>
     <div class="social-links">
@@ -326,20 +329,20 @@
       <a href="https://www.facebook.com/profile.php?id=61592308025021" target="_blank" rel="noopener" class="social-pill">📘 Facebook</a>
     </div>
     <div class="footer-nav">
-      <a href="index.html">Início</a>
-      <a href="biblioteca.html">Biblioteca & 4 Pilares</a>
-      <a href="/diagnostico-mental">Termômetro 60s</a>
-      <a href="/dia-1-gratis">Dia 01 Grátis</a>
-      <a href="/gerador-de-habito">Gerador de Hábito</a>
-      <a href="/ofertas">Ofertas</a>
-      <a href="desafio-30-dias.html">Desafio 30 Dias</a>
-      <a href="certificado.html">Certificado Mestre Positivo</a>
-      <a href="jogos.html">Ferramentas & Jogos</a>
-      <a href="sobre.html">Sobre & Mídia Kit</a>
-      <a href="comunidade.html">Comunidade</a>
-      <a href="/privacidade">Privacidade</a>
-      <a href="/termos">Termos</a>
-      <a href="/contato">Contato</a>
+      <a href="index.html" data-i18n="nav.home">Início</a>
+      <a href="biblioteca.html" data-i18n="nav.library">Biblioteca & 4 Pilares</a>
+      <a href="/diagnostico-mental" data-i18n="nav.diag">Termômetro 60s</a>
+      <a href="/dia-1-gratis" data-i18n="nav.day1">Dia 01 Grátis</a>
+      <a href="/gerador-de-habito" data-i18n="nav.habit_gen">Gerador de Hábito</a>
+      <a href="/ofertas" data-i18n="nav.offers">Ofertas</a>
+      <a href="desafio-30-dias.html" data-i18n="nav.challenge">Desafio 30 Dias</a>
+      <a href="certificado.html" data-i18n="nav.certificate">Certificado Mestre Positivo</a>
+      <a href="jogos.html" data-i18n="nav.games">Ferramentas & Jogos</a>
+      <a href="sobre.html" data-i18n="nav.about">Sobre & Mídia Kit</a>
+      <a href="comunidade.html" data-i18n="nav.community">Comunidade</a>
+      <a href="/privacidade" data-i18n="nav.privacy">Privacidade</a>
+      <a href="/termos" data-i18n="nav.terms">Termos</a>
+      <a href="/contato" data-i18n="nav.contact">Contato</a>
     </div>
   </footer>
 

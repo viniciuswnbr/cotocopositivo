@@ -43,34 +43,37 @@
       ]
     }
   </script>
+  <link rel="alternate" hreflang="pt-BR" href="https://cotocopositivo.vercel.app/ofertas">
+  <link rel="alternate" hreflang="en" href="https://cotocopositivo.vercel.app/en/ofertas">
+  <link rel="alternate" hreflang="x-default" href="https://cotocopositivo.vercel.app/ofertas">
 </head>
 <body>
   <nav class="nav-bar">
     <a href="/" class="logo">
       <span class="logo-accent">@cotocopositivo</span>
-      <span class="logo-tag">OFERTAS</span>
+      <span class="logo-tag" data-i18n="ofr.tag">OFERTAS</span>
     </a>
     <button class="nav-toggle" id="nav-toggle" aria-label="Abrir menu">☰</button>
     <div class="nav-links" id="nav-links">
-      <a href="/">Início</a>
-      <a href="/diagnostico-mental">Termômetro 60s</a>
-      <a href="/ofertas" class="active nav-gold">Ofertas</a>
-      <a href="/biblioteca">Biblioteca</a>
-      <a href="/jogos">Ferramentas & Jogos</a>
-      <a href="/sobre">Mídia Kit</a>
+      <a href="/" data-i18n="nav.home">Início</a>
+      <a href="/diagnostico-mental" data-i18n="nav.diag">Termômetro 60s</a>
+      <a href="/ofertas" class="active nav-gold" data-i18n="nav.offers">Ofertas</a>
+      <a href="/biblioteca" data-i18n="nav.library">Biblioteca</a>
+      <a href="/jogos" data-i18n="nav.games">Ferramentas & Jogos</a>
+      <a href="/sobre" data-i18n="nav.about">Mídia Kit</a>
     </div>
   </nav>
 
   <main class="container">
     <section class="glass-card" style="margin-bottom: 28px;">
-      <span class="badge badge-gold">💎 CATÁLOGO OFICIAL • TRANSPARÊNCIA TOTAL</span>
-      <h1 class="section-title" style="margin-top: 10px;">Escolha o Protocolo Ideal para o Seu Momento</h1>
-      <p class="section-subtitle">
+      <span class="badge badge-gold" data-i18n="ofr.badge">💎 CATÁLOGO OFICIAL • TRANSPARÊNCIA TOTAL</span>
+      <h1 class="section-title" style="margin-top: 10px;" data-i18n="ofr.h1">Escolha o Protocolo Ideal para o Seu Momento</h1>
+      <p class="section-subtitle" data-i18n-html="ofr.sub_html">
         Todos os valores abaixo são exibidos em <strong>Real (BRL)</strong>, com <strong>garantia incondicional de 7 dias</strong> e entrega digital imediata no e-mail cadastrado após a confirmação do pagamento na Hotmart.
       </p>
       <div class="glass-card-subtle" style="margin-top: 16px; border-color: rgba(0, 240, 255, 0.35);">
-        <strong style="color: var(--cyan);">ℹ️ Antes de ir para o pagamento:</strong>
-        <p style="font-size: 0.9rem; color: var(--text-muted); margin-top: 4px;">
+        <strong style="color: var(--cyan);" data-i18n="ofr.notice_title">ℹ️ Antes de ir para o pagamento:</strong>
+        <p style="font-size: 0.9rem; color: var(--text-muted); margin-top: 4px;" data-i18n-html="ofr.notice_desc_html">
           O checkout é processado com segurança pela plataforma Hotmart. Caso o checkout abra em outro idioma ou moeda por configuração regional do seu navegador, selecione <strong>Brasil (BRL)</strong> no topo da página da Hotmart para visualizar as opções locais disponíveis.
         </p>
       </div>
@@ -79,98 +82,99 @@
     <section class="grid-3" style="margin-bottom: 30px;">
       <article class="glass-card-subtle" style="display:flex;flex-direction:column;justify-content:space-between;gap:14px;border-color:rgba(16,185,129,0.4);">
         <div>
-          <span class="badge badge-emerald">🧭 PASSO 1 • GRATUITO</span>
-          <h2 style="margin: 12px 0 6px; font-size: 1.2rem;">Termômetro de Clareza (60s)</h2>
-          <p style="font-size: 0.9rem; color: var(--text-muted); margin-bottom: 12px;">
+          <span class="badge badge-emerald" data-i18n="ofr.c1_badge">🧭 PASSO 1 • GRATUITO</span>
+          <h2 style="margin: 12px 0 6px; font-size: 1.2rem;" data-i18n="ofr.c1_title">Termômetro de Clareza (60s)</h2>
+          <p style="font-size: 0.9rem; color: var(--text-muted); margin-bottom: 12px;" data-i18n="ofr.c1_desc">
             Mapeie seu nível de sobrecarga mental em 1 minuto e receba uma micro-ação imediata.
           </p>
-          <p style="font-size: 1.55rem; font-weight: 900; color: var(--emerald);">Grátis <span style="font-size:0.8rem;font-weight:600;color:var(--text-muted);">sem cadastro</span></p>
+          <p style="font-size: 1.55rem; font-weight: 900; color: var(--emerald);" data-i18n-html="ofr.c1_price_html">Grátis <span style="font-size:0.8rem;font-weight:600;color:var(--text-muted);">sem cadastro</span></p>
         </div>
-        <a href="/diagnostico-mental" class="btn btn-emerald" style="width:100%;">🧭 Fazer Diagnóstico (60s)</a>
+        <a href="/diagnostico-mental" class="btn btn-emerald" style="width:100%;" data-i18n="ofr.c1_cta">🧭 Fazer Diagnóstico (60s)</a>
       </article>
 
       <article class="glass-card-subtle" style="display:flex;flex-direction:column;justify-content:space-between;gap:14px;border-color:rgba(255,215,0,0.45);">
         <div>
-          <span class="badge badge-gold">⭐ PRODUTO OFICIAL • 30 DIAS</span>
-          <h2 style="margin: 12px 0 6px; font-size: 1.2rem;">Desafio 30 Dias de Clareza Mental</h2>
-          <p style="font-size: 0.9rem; color: var(--text-muted); margin-bottom: 12px;">
+          <span class="badge badge-gold" data-i18n="ofr.c2_badge">⭐ PRODUTO OFICIAL • 30 DIAS</span>
+          <h2 style="margin: 12px 0 6px; font-size: 1.2rem;" data-i18n="ofr.c2_title">Desafio 30 Dias de Clareza Mental</h2>
+          <p style="font-size: 0.9rem; color: var(--text-muted); margin-bottom: 12px;" data-i18n="ofr.c2_desc">
             Estrutura sequencial completa de 30 dias com Planner PDF imprimível (7 páginas A4) + 7 Áudios Matinais Guiados.
           </p>
-          <p style="font-size: 1.55rem; font-weight: 900; color: var(--gold);">R$ 19,90 <span style="font-size:0.8rem;font-weight:600;color:var(--text-muted);">pagamento único</span></p>
+          <p style="font-size: 1.55rem; font-weight: 900; color: var(--gold);" data-i18n-html="ofr.c2_price_html">R$ 19,90 <span style="font-size:0.8rem;font-weight:600;color:var(--text-muted);">pagamento único</span></p>
           <ul style="margin: 12px 0 0 18px; font-size: 0.86rem; color: var(--text-muted);">
-            <li>Planner PDF A4 pronto para imprimir</li>
-            <li>Cronograma completo de 4 semanas (Dias 01–30)</li>
-            <li>Entrega automática no e-mail + Garantia 7 dias</li>
+            <li data-i18n="ofr.c2_li1">Planner PDF A4 pronto para imprimir</li>
+            <li data-i18n="ofr.c2_li2">Cronograma completo de 4 semanas (Dias 01–30)</li>
+            <li data-i18n="ofr.c2_li3">Entrega automática no e-mail + Garantia 7 dias</li>
           </ul>
         </div>
         <div style="display:flex;flex-direction:column;gap:8px;">
-          <a href="/desafio-30-dias" class="btn btn-gold" style="width:100%;">✨ Ver Detalhes &amp; Trilha 30D</a>
-          <a href="https://pay.hotmart.com/L108783003K?off=tjxbvq00" data-checkout-desafio target="_blank" rel="noopener" class="btn btn-ghost btn-sm" style="width:100%;">Ir para Checkout (BRL) ↗</a>
-          <button type="button" id="btn-gift-friend-ofertas" class="btn btn-ghost btn-sm" style="width:100%;border-color:rgba(255,215,0,0.45);color:#FFD700;">🎁 Comprar de Presente para um Amigo</button>
+          <a href="/desafio-30-dias" class="btn btn-gold" style="width:100%;" data-i18n="ofr.c2_cta1">✨ Ver Detalhes &amp; Trilha 30D</a>
+          <a href="https://pay.hotmart.com/L108783003K?off=tjxbvq00" data-checkout-desafio target="_blank" rel="noopener" class="btn btn-ghost btn-sm" style="width:100%;" data-i18n="ofr.c2_cta2">Ir para Checkout (BRL) ↗</a>
+          <button type="button" id="btn-gift-friend-ofertas" class="btn btn-ghost btn-sm" style="width:100%;border-color:rgba(255,215,0,0.45);color:#FFD700;" data-i18n="ofr.c2_cta3">🎁 Comprar de Presente para um Amigo</button>
         </div>
       </article>
 
       <article class="glass-card-subtle" style="display:flex;flex-direction:column;justify-content:space-between;gap:14px;border-color:rgba(0,240,255,0.45);">
         <div>
-          <span class="badge">⚡ PASSO 2 • GRATUITO</span>
-          <h2 style="margin: 12px 0 6px; font-size: 1.2rem;">Experimente o Dia 01 Grátis</h2>
-          <p style="font-size: 0.9rem; color: var(--text-muted); margin-bottom: 12px;">
+          <span class="badge" data-i18n="ofr.c3_badge">⚡ PASSO 2 • GRATUITO</span>
+          <h2 style="margin: 12px 0 6px; font-size: 1.2rem;" data-i18n="ofr.c3_title">Experimente o Dia 01 Grátis</h2>
+          <p style="font-size: 0.9rem; color: var(--text-muted); margin-bottom: 12px;" data-i18n="ofr.c3_desc">
             Pratique no navegador a primeira missão do protocolo (Manhã, Tarde e Noite) antes de decidir.
           </p>
-          <p style="font-size: 1.55rem; font-weight: 900; color: var(--cyan);">Grátis <span style="font-size:0.8rem;font-weight:600;color:var(--text-muted);">direto no navegador</span></p>
+          <p style="font-size: 1.55rem; font-weight: 900; color: var(--cyan);" data-i18n-html="ofr.c3_price_html">Grátis <span style="font-size:0.8rem;font-weight:600;color:var(--text-muted);">direto no navegador</span></p>
         </div>
-        <a href="/dia-1-gratis" class="btn" style="width:100%;">⚡ Testar Dia 01 Grátis</a>
+        <a href="/dia-1-gratis" class="btn" style="width:100%;" data-i18n="ofr.c3_cta">⚡ Testar Dia 01 Grátis</a>
       </article>
       <article class="glass-card-subtle" style="display:flex;flex-direction:column;justify-content:space-between;gap:14px;border-color:rgba(245,158,11,0.5);">
         <div>
-          <span class="badge badge-gold">✨ NOVO • 26 DIAS (2 MIN/DIA)</span>
-          <h2 style="margin: 12px 0 6px; font-size: 1.2rem;">O Alfabeto da Gratidão (A–Z)</h2>
-          <p style="font-size: 0.9rem; color: var(--text-muted); margin-bottom: 12px;">
+          <span class="badge badge-gold" data-i18n="ofr.c4_badge">✨ NOVO • 26 DIAS (2 MIN/DIA)</span>
+          <h2 style="margin: 12px 0 6px; font-size: 1.2rem;" data-i18n="ofr.c4_title">O Alfabeto da Gratidão (A–Z)</h2>
+          <p style="font-size: 0.9rem; color: var(--text-muted); margin-bottom: 12px;" data-i18n="ofr.c4_desc">
             26 exercícios práticos de clareza mental sem hype (PT | EN) + Caderno PDF A4 limpo. Teste A, B e C grátis.
           </p>
-          <p style="font-size: 1.55rem; font-weight: 900; color: var(--gold);">R$ 14,90 <span style="font-size:0.8rem;font-weight:600;color:var(--text-muted);">avulso</span></p>
+          <p style="font-size: 1.55rem; font-weight: 900; color: var(--gold);" data-i18n-html="ofr.c4_price_html">R$ 14,90 <span style="font-size:0.8rem;font-weight:600;color:var(--text-muted);">avulso</span></p>
         </div>
         <div style="display:flex;flex-direction:column;gap:8px;">
-          <a href="/alfabeto-da-gratidao" class="btn btn-gold" style="width:100%;">✨ Testar A–C Grátis &amp; Ver</a>
-          <a href="https://pay.hotmart.com/V108876948L?checkoutMode=10" data-checkout-alfabeto target="_blank" rel="noopener" class="btn btn-ghost btn-sm" style="width:100%;">Comprar Avulso (BRL) ↗</a>
+          <a href="/alfabeto-da-gratidao" class="btn btn-gold" style="width:100%;" data-i18n="ofr.c4_cta1">✨ Testar A–C Grátis &amp; Ver</a>
+          <a href="https://pay.hotmart.com/V108876948L?checkoutMode=10" data-checkout-alfabeto target="_blank" rel="noopener" class="btn btn-ghost btn-sm" style="width:100%;" data-i18n="ofr.c4_cta2">Comprar Avulso (BRL) ↗</a>
         </div>
       </article>
     </section>
 
     <section class="glass-card" style="margin-bottom: 30px;">
-      <span class="badge badge-emerald">💬 RESULTADOS &amp; GARANTIA</span>
-      <h2 class="section-title" style="margin-top: 8px;">Como Você Recebe e Sua Garantia</h2>
+      <span class="badge badge-emerald" data-i18n="ofr.gar_badge">💬 RESULTADOS &amp; GARANTIA</span>
+      <h2 class="section-title" style="margin-top: 8px;" data-i18n="ofr.gar_title">Como Você Recebe e Sua Garantia</h2>
       <div class="grid-3" style="margin-top: 14px; margin-bottom: 0;">
         <div class="glass-card-subtle">
-          <h3 style="font-size: 1rem; margin-bottom: 6px; color: var(--cyan);">1. Acesso Imediato</h3>
-          <p style="font-size: 0.88rem; color: var(--text-muted);">Assim que o pagamento é aprovado, a Hotmart envia o link de acesso e download diretamente para o seu e-mail.</p>
+          <h3 style="font-size: 1rem; margin-bottom: 6px; color: var(--cyan);" data-i18n="ofr.gar1_t">1. Acesso Imediato</h3>
+          <p style="font-size: 0.88rem; color: var(--text-muted);" data-i18n="ofr.gar1_d">Assim que o pagamento é aprovado, a Hotmart envia o link de acesso e download diretamente para o seu e-mail.</p>
         </div>
         <div class="glass-card-subtle">
-          <h3 style="font-size: 1rem; margin-bottom: 6px; color: var(--emerald);">2. Garantia de 7 Dias</h3>
-          <p style="font-size: 0.88rem; color: var(--text-muted);">Você pode testar todo o material por 7 dias. Se não fizer sentido para a sua rotina, peça reembolso integral direto na Hotmart.</p>
+          <h3 style="font-size: 1rem; margin-bottom: 6px; color: var(--emerald);" data-i18n="ofr.gar2_t">2. Garantia de 7 Dias</h3>
+          <p style="font-size: 0.88rem; color: var(--text-muted);" data-i18n="ofr.gar2_d">Você pode testar todo o material por 7 dias. Se não fizer sentido para a sua rotina, peça reembolso integral direto na Hotmart.</p>
         </div>
         <div class="glass-card-subtle">
-          <h3 style="font-size: 1rem; margin-bottom: 6px; color: var(--gold);">3. Não sabe qual escolher?</h3>
-          <p style="font-size: 0.88rem; color: var(--text-muted);">Faça o <a href="/diagnostico-mental" style="color:var(--cyan);text-decoration:underline;">Termômetro 60s gratuito</a> e receba a recomendação exata para o seu momento.</p>
+          <h3 style="font-size: 1rem; margin-bottom: 6px; color: var(--gold);" data-i18n="ofr.gar3_t">3. Não sabe qual escolher?</h3>
+          <p style="font-size: 0.88rem; color: var(--text-muted);" data-i18n-html="ofr.gar3_d_html">Faça o <a href="/diagnostico-mental" style="color:var(--cyan);text-decoration:underline;">Termômetro 60s gratuito</a> e receba a recomendação exata para o seu momento.</p>
         </div>
       </div>
     </section>
   </main>
 
   <footer class="footer">
-    <p>🌿 <strong>@cotocopositivo</strong> • Clareza Mental, Neurociência &amp; Hábitos Práticos</p>
+    <p data-i18n-html="ofr.footer_html">🌿 <strong>@cotocopositivo</strong> • Clareza Mental, Neurociência &amp; Hábitos Práticos</p>
     <div class="footer-nav">
-      <a href="/">Início</a>
-      <a href="/ofertas">Ofertas</a>
-      <a href="/diagnostico-mental">Termômetro 60s</a>
-      <a href="/biblioteca">Biblioteca</a>
-      <a href="/privacidade">Privacidade</a>
-      <a href="/termos">Termos</a>
-      <a href="/contato">Contato</a>
+      <a href="/" data-i18n="nav.home">Início</a>
+      <a href="/ofertas" data-i18n="nav.offers">Ofertas</a>
+      <a href="/diagnostico-mental" data-i18n="nav.diag">Termômetro 60s</a>
+      <a href="/biblioteca" data-i18n="nav.library">Biblioteca</a>
+      <a href="/privacidade" data-i18n="nav.privacy">Privacidade</a>
+      <a href="/termos" data-i18n="nav.terms">Termos</a>
+      <a href="/contato" data-i18n="nav.contact">Contato</a>
     </div>
   </footer>
 
   <script src="/config/funnel-config.js"></script>
+  <script src="/js/i18n-switcher.js"></script>
   <script src="/js/canvas-exporter.js"></script>
   <script src="js/app.js"></script>
   <script>

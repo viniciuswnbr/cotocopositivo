@@ -453,6 +453,9 @@
       y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
     })(window, document, "clarity", "script", "zpmadpo0q0");
   </script>
+  <link rel="alternate" hreflang="pt-BR" href="https://cotocopositivo.vercel.app/diagnostico-mental">
+  <link rel="alternate" hreflang="en" href="https://cotocopositivo.vercel.app/en/diagnostico-mental">
+  <link rel="alternate" hreflang="x-default" href="https://cotocopositivo.vercel.app/diagnostico-mental">
 </head>
 <body>
   <header class="topbar">
@@ -499,17 +502,17 @@
     </section>
 
     <section id="diag-result" class="result-section" hidden aria-live="polite">
-      <span class="eyebrow" id="result-badge">RESULTADO</span>
+      <span class="eyebrow" id="result-badge" data-i18n="diag.result_badge">RESULTADO</span>
       <div class="result-grid">
         <div>
-          <h2 class="result-title" id="result-title">Seu Diagnóstico</h2>
+          <h2 class="result-title" id="result-title" data-i18n="diag.result_title_default">Seu Diagnóstico</h2>
           <p class="result-summary" id="result-summary"></p>
           <div class="micro-box" id="result-micro"></div>
 
           <div class="cta-box">
-            <h3 id="result-cta-title">Seu próximo passo personalizado</h3>
-            <p id="result-cta-desc">Com base no seu resultado, preparamos o protocolo ideal para você aplicar em 5 minutos por dia.</p>
-            <a href="/desafio-30-dias" id="result-checkout-cta" class="btn-cta-light">
+            <h3 id="result-cta-title" data-i18n="diag.cta_title">Seu próximo passo personalizado</h3>
+            <p id="result-cta-desc" data-i18n="diag.cta_desc">Com base no seu resultado, preparamos o protocolo ideal para você aplicar em 5 minutos por dia.</p>
+            <a href="/desafio-30-dias" id="result-checkout-cta" class="btn-cta-light" data-i18n="diag.cta_btn">
               Iniciar Meu Desafio 30 Dias Agora (R$ 19,90)
             </a>
             <!-- próximo passo único -->
@@ -519,10 +522,10 @@
         <div class="canvas-preview-wrap">
           <canvas id="diag-canvas" width="1080" height="1350" aria-label="Card de diagnóstico compartilhável"></canvas>
           <div class="action-row">
-            <button type="button" id="diag-download-btn" class="btn-primary">
+            <button type="button" id="diag-download-btn" class="btn-primary" data-i18n="diag.download_btn">
               📥 Baixar Meu Card de Diagnóstico
             </button>
-            <button type="button" id="diag-reset-btn" class="btn-secondary">
+            <button type="button" id="diag-reset-btn" class="btn-secondary" data-i18n="diag.reset_btn">
               Refazer teste
             </button>
           </div>
@@ -531,9 +534,9 @@
     </section>
 
     <footer class="footer-note">
-      <span>@cotocopositivo • Termômetro de Clareza Mental</span>
+      <span data-i18n="diag.footer_brand">@cotocopositivo • Termômetro de Clareza Mental</span>
       <div>
-        <a href="/">Portal</a> · <a href="/ofertas">Ofertas</a> · <a href="/dia-1-gratis">Dia 01 Grátis</a> · <a href="/privacidade">Privacidade</a> · <a href="/termos">Termos</a> · <a href="/contato">Contato</a>
+        <a href="/" data-i18n="nav.portal">Portal</a> · <a href="/ofertas" data-i18n="nav.offers">Ofertas</a> · <a href="/dia-1-gratis" data-i18n="nav.day1">Dia 01 Grátis</a> · <a href="/privacidade" data-i18n="nav.privacy">Privacidade</a> · <a href="/termos" data-i18n="nav.terms">Termos</a> · <a href="/contato" data-i18n="nav.contact">Contato</a>
       </div>
     </footer>
   </main>

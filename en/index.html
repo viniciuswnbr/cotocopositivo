@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>@cotocopositivo — Official Portal • Neuroscience, AI Explains & Well-Being</title>
+  <meta name="description" content="Official @cotocopositivo ecosystem portal: IA Explica, positivity tools, applied neuroscience, and practical guides.">
+  <meta name="theme-color" content="#0A0E17">
+  <link rel="canonical" href="https://cotocopositivo.vercel.app/en">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="CotocoPositivo">
+  <meta property="og:title" content="@cotocopositivo — Portal Oficial • Neurociência, IA Explica & Bem-Estar">
+  <meta property="og:description" content="Portal oficial do ecossistema @cotocopositivo: IA Explica, ferramentas de positividade, neurociência aplicada e guias práticos.">
+  <meta property="og:url" content="https://cotocopositivo.vercel.app/">
+  <meta property="og:image" content="https://cotocopositivo.vercel.app/assets/thumbs/ep_056.webp">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="/css/style.css">
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="icon" href="/assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="/assets/icons/favicon-32x32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="/assets/icons/icon-192.png">
+
+  <!-- Google Analytics 4 (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-64HMT6K3PV"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-64HMT6K3PV');
+  </script>
+
+  <!-- Microsoft Clarity -->
+  <script type="text/javascript">
+    (function(c,l,a,r,i,t,y){
+      c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+      t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+      y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "zpmadpo0q0");
+  </script>
+              <link rel="alternate" hreflang="pt-BR" href="https://cotocopositivo.vercel.app/">
+  <link rel="alternate" hreflang="en" href="https://cotocopositivo.vercel.app/en">
+  <link rel="alternate" hreflang="x-default" href="https://cotocopositivo.vercel.app/">
+  <script>try{localStorage.setItem('cotoco_lang','en');}catch(_e){}</script>
+</head>
+<body>
+
+  <nav class="nav-bar">
+    <a href="index.html" class="logo">
+      <span class="logo-accent">@cotocopositivo</span>
+      <span class="logo-tag">IA CORE</span>
+    </a>
+    <button class="nav-toggle" id="nav-toggle" aria-label="Abrir menu">☰</button>
+    <div class="nav-links" id="nav-links">
+      <a href="index.html" class="active" data-i18n="nav.home">Início</a>
+      <a href="#ia-explica" data-i18n="nav.ia">IA Explica</a>
+      <a href="biblioteca.html" class="nav-gold" data-i18n="nav.library">Biblioteca</a>
+      <a href="desafio-30-dias.html" class="nav-emerald" data-i18n="nav.challenge">Desafio 30 Dias</a>
+      <a href="jogos.html" data-i18n="nav.games">Ferramentas & Jogos</a>
+      <a href="sobre.html" data-i18n="nav.about">Mídia Kit</a>
+      <a href="comunidade.html" data-i18n="nav.community">Comunidade</a>
+      <a href="https://www.youtube.com/@cotocopositivo?sub_confirmation=1" target="_blank" rel="noopener" class="nav-yt">▶ YouTube</a>
+    </div>
+  </nav>
+
+  <main class="container">
+    <!-- ESCADA DE CONVERSÃO EM 3 PASSOS -->
+    <section class="glass-card" style="margin-bottom: 30px;" aria-labelledby="conversion-ladder-title">
+      <div class="section-header" style="margin-bottom: 18px;">
+        <div>
+          <span class="badge" data-i18n="idx.ladder_badge">🧭 TRILHA GUIADA DE CLAREZA MENTAL</span>
+          <h2 id="conversion-ladder-title" class="section-title" data-i18n="idx.ladder_title">Comece por Aqui em 3 Passos Simples</h2>
+          <p class="section-subtitle" data-i18n="idx.ladder_sub">Um caminho direto para sair da sobrecarga mental hoje mesmo, sem distrações.</p>
+        </div>
+      </div>
+
+      <div class="grid-3" style="margin-bottom: 0;">
+        <article class="glass-card-subtle" style="display: flex; flex-direction: column; justify-content: space-between; gap: 16px;">
+          <div>
+            <span class="badge" data-i18n="idx.step1_badge">Passo 1 • Gratuito (60s)</span>
+            <h3 style="margin: 12px 0 8px; font-size: 1.08rem;" data-i18n="idx.step1_title">Diagnóstico Gratuito (60s)</h3>
+            <p style="font-size: 0.9rem; color: var(--text-muted);" data-i18n="idx.step1_desc">
+              Descubra seu nível de sobrecarga mental agora.
+            </p>
+          </div>
+          <a href="/diagnostico-mental" class="btn btn-sm" style="width: 100%;" data-i18n="idx.step1_cta">🧭 Fazer Diagnóstico</a>
+        </article>
+
+        <article class="glass-card-subtle" style="display: flex; flex-direction: column; justify-content: space-between; gap: 16px;">
+          <div>
+            <span class="badge badge-emerald" data-i18n="idx.step2_badge">Passo 2 • Grátis</span>
+            <h3 style="margin: 12px 0 8px; font-size: 1.08rem;" data-i18n="idx.step2_title">Experimente Hoje (Grátis)</h3>
+            <p style="font-size: 0.9rem; color: var(--text-muted);" data-i18n="idx.step2_desc">
+              Teste na prática o Dia 01 do método no seu navegador.
+            </p>
+          </div>
+          <a href="/dia-1-gratis" class="btn btn-emerald btn-sm" style="width: 100%;" data-i18n="idx.step2_cta">⚡ Testar Dia 01 Grátis</a>
+        </article>
+
+        <article class="glass-card-subtle" style="display: flex; flex-direction: column; justify-content: space-between; gap: 16px; border-color: rgba(255, 215, 0, 0.32);">
+          <div>
+            <span class="badge badge-gold" data-i18n="idx.step3_badge">Passo 3 • R$ 19,90</span>
+            <h3 style="margin: 12px 0 8px; font-size: 1.08rem;" data-i18n="idx.step3_title">Protocolo Completo (R$ 19,90)</h3>
+            <p style="font-size: 0.9rem; color: var(--text-muted);" data-i18n="idx.step3_desc">
+              Desafio 30 Dias de Clareza Mental (PDF + 7 Áudios).
+            </p>
+          </div>
+          <a href="/desafio-30-dias" class="btn btn-gold btn-sm" style="width: 100%;" data-i18n="idx.step3_cta">✨ Conhecer Desafio 30 Dias</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- HERO COM MASCOTE ROBÓTICO ESTILIZADO -->
+    <section class="hero">
+      <div class="badge" data-i18n="idx.hero_badge">🤖 ECOSSISTEMA NEURO-ALGORÍTMICO • @COTOCOPOSITIVO</div>
+      <div class="hero-mascot-wrap">
+        <svg class="hero-mascot-svg" viewBox="0 0 220 220" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Mascote robótico estilizado do Cotoco Positivo com visor ciano neon e braço robótico">
+          <defs>
+            <linearGradient id="visorGrad" x1="65" y1="65" x2="155" y2="120" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#0A0E17"/>
+              <stop offset="100%" stop-color="#111C33"/>
+            </linearGradient>
+            <linearGradient id="armorGrad" x1="55" y1="55" x2="165" y2="195" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#1A253D"/>
+              <stop offset="100%" stop-color="#0F172A"/>
+            </linearGradient>
+          </defs>
+          <!-- Antena & Broto Esmeralda/Ouro -->
+          <path d="M110 30C100 16 88 21 92 7C106 9 110 21 110 30Z" fill="#10B981"/>
+          <path d="M110 30C120 16 132 21 128 7C114 9 110 21 110 30Z" fill="#34D399"/>
+          <circle cx="110" cy="32" r="6" fill="#FFD700"/>
+          <line x1="110" y1="36" x2="110" y2="54" stroke="#00F0FF" stroke-width="4" stroke-linecap="round"/>
+
+          <!-- Cabeça Robótica -->
+          <rect x="60" y="54" width="100" height="72" rx="26" fill="url(#armorGrad)" stroke="#00F0FF" stroke-width="3.5"/>
+          <!-- Visor Neon -->
+          <rect x="70" y="64" width="80" height="50" rx="16" fill="url(#visorGrad)" stroke="#00F0FF" stroke-width="2"/>
+          <!-- Olhos Digitais Neon -->
+          <ellipse cx="90" cy="86" rx="8" ry="10" fill="#00F0FF"/>
+          <ellipse cx="130" cy="86" rx="8" ry="10" fill="#00F0FF"/>
+          <circle cx="93" cy="82" r="2.8" fill="#FFFFFF"/>
+          <circle cx="133" cy="82" r="2.8" fill="#FFFFFF"/>
+          <!-- Sorriso Esmeralda -->
+          <path d="M98 99Q110 108 122 99" stroke="#10B981" stroke-width="3.5" stroke-linecap="round" fill="none"/>
+
+          <!-- Pescoço -->
+          <rect x="98" y="126" width="24" height="10" rx="4" fill="#334155"/>
+
+          <!-- Corpo Robótico -->
+          <rect x="68" y="136" width="84" height="64" rx="22" fill="url(#armorGrad)" stroke="#00F0FF" stroke-width="3.5"/>
+          <!-- Núcleo de Energia Ouro/Esmeralda -->
+          <rect x="88" y="150" width="44" height="28" rx="9" fill="#0A0E17" stroke="#10B981" stroke-width="2"/>
+          <polygon points="112,154 103,165 110,165 107,174 118,162 111,162" fill="#FFD700"/>
+
+          <!-- Braço Esquerdo (Cotoco Iluminado) -->
+          <path d="M68 148Q50 150 52 160Q54 168 68 165" fill="#111C33" stroke="#00F0FF" stroke-width="3.5" stroke-linecap="round"/>
+          <circle cx="52" cy="160" r="5.5" fill="#10B981"/>
+
+          <!-- Braço Robótico Direito Articulado Acenando -->
+          <path d="M152 150L174 134L184 114" stroke="#00F0FF" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="174" cy="134" r="5" fill="#FFD700"/>
+          <circle cx="185" cy="110" r="9" fill="#10B981" stroke="#00F0FF" stroke-width="2"/>
+
+          <!-- Base / Pés -->
+          <rect x="80" y="200" width="22" height="10" rx="5" fill="#334155"/>
+          <rect x="118" y="200" width="22" height="10" rx="5" fill="#334155"/>
+        </svg>
+      </div>
+
+      <h1 class="hero-title" data-i18n="idx.hero_title">Refúgio de Positividade, Neurociência & IA</h1>
+      <p class="hero-desc" data-i18n-html="idx.hero_desc_html">
+        Cultive hábitos saudáveis, clareza mental e leveza diária com o ecossistema <strong>@cotocopositivo</strong>:
+        episódios do <em>IA Explica</em>, ferramentas interativas e guias práticos em 3 etapas.
+      </p>
+
+      <div class="hero-actions">
+        <button class="btn btn-dose-diaria" id="daily-dose-btn" data-i18n="idx.btn_daily_dose">✨ Gerar Dose Diária de Positividade</button>
+        <a href="#ia-explica" class="btn" data-i18n="idx.btn_watch_ia">▶ Assistir IA Explica</a>
+        <button class="btn btn-emerald" id="random-game-btn" data-i18n="idx.btn_random_game">🎲 Desafio Aleatório</button>
+        <a href="jogos.html" class="btn btn-ghost" data-i18n="idx.btn_tools">🧩 Ferramentas & Jogos</a>
+      </div>
+    </section>
+
+    <!-- ESTADO POSITIVO ATUAL -->
+    <section class="glass-card status-strip" aria-label="Estado Positivo Atual">
+      <div>
+        <div style="font-size: 0.78rem; font-weight: 800; color: var(--emerald); letter-spacing: 0.08em;" data-i18n="idx.status_label">SEU ESTADO POSITIVO ATUAL</div>
+        <div style="font-size: 0.88rem; color: var(--text-muted);" data-i18n="idx.status_desc">Cada ferramenta concluída gera +20 Moedas Positivas no seu navegador.</div>
+      </div>
+      <div class="status-pills">
+        <span class="stat-pill stat-pill-gold" data-i18n-html="idx.streak_html">⚡ <span id="streak-counter-display">1</span> Dias de Luz</span>
+        <span class="stat-pill stat-pill-cyan" data-i18n-html="idx.coins_html">🪙 <span id="user-coins-display">100</span> Moedas Positivas</span>
+      </div>
+    </section>
+
+    <!-- VITRINE AUTOMÁTICA: IA EXPLICA | EPISÓDIOS RECENTES -->
+    <section id="ia-explica" class="ia-explica-section glass-card">
+      <div class="section-header">
+        <div>
+          <span class="badge badge-gold" data-i18n="idx.ia_badge">🎙️ VITRINE • SÉRIE IA EXPLICA</span>
+          <h2 class="section-title" data-i18n="idx.ia_title">IA Explica | Episódios Recentes</h2>
+          <p class="section-subtitle" data-i18n="idx.ia_sub">Neurociência, IA e produtividade traduzidas em 3 níveis práticos de profundidade.</p>
+        </div>
+        <a href="teleprompter.html" class="btn btn-ghost btn-sm" data-i18n="idx.btn_teleprompter">📝 Abrir Teleprompter</a>
+      </div>
+
+      <!-- Abas: Episódios vs Meu Deck Super Trunfo -->
+      <div class="ia-tabs-bar" role="tablist" aria-label="Alternar entre Episódios e Meu Deck">
+        <button class="ia-tab-btn active" data-ia-tab="episodios" role="tab" aria-selected="true" data-i18n="idx.tab_episodes">📺 Episódios & Resumos</button>
+        <button class="ia-tab-btn" data-ia-tab="deck" role="tab" aria-selected="false" data-i18n-html="idx.tab_deck_html">🃏 Meu Deck (<span id="deck-count-badge">0/0</span>)</button>
+      </div>
+
+      <div id="ia-tab-episodios">
+        <!-- Busca Rápida no Portal -->
+        <div class="oracle-row" style="margin-bottom: 16px;">
+          <input type="search" id="portal-search-input" class="input-neon" data-i18n-placeholder="idx.search_placeholder" placeholder="🔍 Buscar episódios, temas ou livros (ex: dopamina, água, hábitos)..." aria-label="Buscar episódios e livros">
+        </div>
+
+        <!-- Episódio Mais Recente com Player YouTube Lazy (pré-renderizado para carregamento imediato) -->
+        <div id="ia-featured-episode" class="featured-episode-shell">
+          <div class="ep-meta-row">
+            <span class="badge badge-gold" data-i18n="idx.featured_badge">DESTAQUE • IA EXPLICA #059</span>
+            <span class="badge" data-i18n="idx.featured_tag">Energia</span>
+          </div>
+          <h3 style="margin: 8px 0 6px;">Energia e Rádio Feitos de Sucata</h3>
+          <p class="section-subtitle" data-i18n="idx.featured_sub">Kelvin Doe (2012) • Livro recomendado: O Poder do Hábito</p>
+        </div>
+
+        <!-- Filtro Rápido por Tema -->
+        <div class="filter-bar" id="ia-theme-filters" aria-label="Filtrar episódios por tema"></div>
+
+        <!-- Grid de Episódios -->
+        <div class="episodes-grid" id="ia-episodes-grid"></div>
+      </div>
+
+      <div id="ia-tab-deck" style="display: none;">
+        <p class="section-subtitle" data-i18n-html="idx.deck_desc_html">
+          Conclua a leitura de um episódio ou acerte o Quiz Relâmpago para desbloquear as cartas colecionáveis Super Trunfo do ecossistema <strong>@cotocopositivo</strong>.
+        </p>
+        <div class="deck-grid" id="ia-deck-grid"></div>
+      </div>
+    </section>
+
+    <!-- ORÁCULO DA IA DO COTOCO -->
+    <section class="glass-card" style="margin-bottom: 36px;">
+      <div class="section-header" style="margin-bottom: 14px;">
+        <div>
+          <span class="badge" data-i18n="idx.oracle_badge">🔮 CONSULTA INSTANTÂNEA</span>
+          <h2 class="section-title" data-i18n="idx.oracle_title">Oráculo da IA do Cotoco</h2>
+          <p class="section-subtitle" data-i18n-html="idx.oracle_sub_html">Como você está se sentindo agora? Digite uma palavra (ex: <em>ansioso</em>, <em>cansado</em>, <em>sem foco</em>):</p>
+        </div>
+      </div>
+
+      <div class="oracle-row">
+        <input type="text" id="oracle-input" class="input-neon" data-i18n-placeholder="idx.oracle_placeholder" placeholder="Ex: Estou com a mente cheia e sem foco...">
+        <button class="btn" id="oracle-btn" data-i18n="idx.oracle_btn">⚡ Consultar Algoritmo</button>
+      </div>
+
+      <div id="oracle-result-box" class="oracle-result">
+        <div style="font-size: 0.76rem; font-weight: 800; color: var(--cyan); margin-bottom: 4px;" data-i18n="idx.oracle_result_label">DIAGNÓSTICO & MICROAÇÃO RECOMENDADA:</div>
+        <p id="oracle-text" style="font-size: 0.95rem; color: var(--text-main);"></p>
+      </div>
+    </section>
+
+    <!-- ECOSSISTEMA, CANAIS & PRODUTOS OFICIAIS -->
+    <section class="grid-3">
+      <div class="glass-card-subtle">
+        <span class="badge badge-emerald" data-i18n="idx.card1_badge">🎧 ÁUDIO & NEWSLETTER</span>
+        <h3 style="margin: 12px 0 8px;" data-i18n="idx.card1_title">Spotify & Substack</h3>
+        <p style="font-size: 0.88rem; color: var(--text-muted); margin-bottom: 16px;" data-i18n-html="idx.card1_desc_html">
+          Ouça os podcasts <em>IA Explica</em> e <em>Reflexões</em> no Spotify e leia artigos aprofundados no Substack.
+        </p>
+        <div style="display: flex; gap: 8px; flex-wrap: wrap;">
+          <a href="https://spotifycreators-web.app.link/e/zC6fRLC8Q6b" target="_blank" rel="noopener" class="btn btn-emerald btn-sm">Spotify IA Explica</a>
+          <a href="https://spotifycreators-web.app.link/e/WLUzKuH7Q6b" target="_blank" rel="noopener" class="btn btn-ghost btn-sm">Reflexões</a>
+          <a href="https://substack.com/@cotocopositivo" target="_blank" rel="noopener" class="btn btn-ghost btn-sm">Substack ↗</a>
+        </div>
+      </div>
+
+      <div class="glass-card-subtle">
+        <span class="badge badge-gold" data-i18n="idx.card2_badge">📚 GUIAS PRÁTICOS & LIVROS</span>
+        <h3 style="margin: 12px 0 8px;" data-i18n="idx.card2_title">Hotmart & Amazon</h3>
+        <p style="font-size: 0.88rem; color: var(--text-muted); margin-bottom: 16px;" data-i18n-html="idx.card2_desc_html">
+          Conheça o método <em>Técnicas Simples de Bem-Estar em 3 Etapas</em>, o <em>Desafio 30 Dias</em> e nossa curadoria oficial de livros.
+        </p>
+        <div style="display: flex; gap: 8px; flex-wrap: wrap;">
+          <a href="https://pay.hotmart.com/Y105534592Y" target="_blank" rel="noopener" class="btn btn-gold btn-sm" data-i18n="idx.card2_guide_btn">Guia Bem-Estar ↗</a>
+          <a href="desafio-30-dias.html" class="btn btn-ghost btn-sm" data-i18n="nav.challenge">Desafio 30 Dias</a>
+          <a href="/diagnostico-mental" class="btn btn-ghost btn-sm" data-i18n="nav.diag">🧭 Termômetro 60s</a>
+          <a href="/dia-1-gratis" class="btn btn-ghost btn-sm" data-i18n="nav.day1">⚡ Dia 01 Grátis</a>
+          <a href="/gerador-de-habito" class="btn btn-ghost btn-sm" data-i18n="nav.habit_gen">🗓️ Gerador de Hábito</a>
+          <a href="ebook.html" class="btn btn-ghost btn-sm" data-i18n="idx.card2_all_btn">Ver Todos</a>
+        </div>
+      </div>
+
+      <div class="glass-card-subtle">
+        <span class="badge" data-i18n="idx.card3_badge">🤝 COMUNIDADE INDEPENDENTE</span>
+        <h3 style="margin: 12px 0 8px;" data-i18n="idx.card3_title">Mural da Gratidão & Apoio</h3>
+        <p style="font-size: 0.88rem; color: var(--text-muted); margin-bottom: 16px;" data-i18n="idx.card3_desc">
+          Deixe um pensamento positivo no mural coletivo ou apoie o ecossistema sem anúncios via Pix.
+        </p>
+        <div style="display: flex; gap: 8px; flex-wrap: wrap;">
+          <a href="comunidade.html" class="btn btn-sm" data-i18n="idx.card3_btn">Acessar Comunidade</a>
+          <a href="jogos.html" class="btn btn-ghost btn-sm" data-i18n-html="idx.card3_tools_html">Ver <span data-tools-count>12</span> Ferramentas</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- MODAL / GAVETA DOS 3 NÍVEIS + LIVRO RECOMENDADO -->
+  <div class="modal-backdrop" id="episode-modal" role="dialog" aria-modal="true" aria-label="Resumo dos 3 Níveis do Episódio">
+    <div class="modal-panel">
+      <button class="modal-close" id="episode-modal-close" aria-label="Fechar modal">✕</button>
+      <div id="episode-modal-body"></div>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <p data-i18n-html="idx.footer_tagline_html">🌿 <strong>@cotocopositivo</strong> • Cultivando hábitos, neuroplasticidade e bem-estar digital.</p>
+    <div class="visitor-counter" aria-label="Acervo do ecossistema" data-i18n-html="idx.footer_counter_html">
+      📚 <span id="ecosystem-episodes-count">7</span> episódios no portal • 🧩 <span data-tools-count>12</span> ferramentas gratuitas
+    </div>
+    <div class="social-links">
+      <a href="https://www.youtube.com/@cotocopositivo?sub_confirmation=1" target="_blank" rel="noopener" class="social-pill">▶ YouTube</a>
+      <a href="https://spotifycreators-web.app.link/e/zC6fRLC8Q6b" target="_blank" rel="noopener" class="social-pill">🎧 Spotify</a>
+      <a href="https://substack.com/@cotocopositivo" target="_blank" rel="noopener" class="social-pill">📖 Substack</a>
+      <a href="https://instagram.com/cotocopositivo" target="_blank" rel="noopener" class="social-pill">📸 Instagram</a>
+      <a href="https://www.tiktok.com/@cotocopositivo" target="_blank" rel="noopener" class="social-pill">🎵 TikTok</a>
+      <a href="https://www.threads.net/@cotocopositivo" target="_blank" rel="noopener" class="social-pill">🧵 Threads</a>
+      <a href="https://www.facebook.com/profile.php?id=61592308025021" target="_blank" rel="noopener" class="social-pill">📘 Facebook</a>
+    </div>
+    <div class="footer-nav">
+      <a href="index.html" data-i18n="nav.home">Início</a>
+      <a href="biblioteca.html" data-i18n="nav.library">Biblioteca & 4 Pilares</a>
+      <a href="/diagnostico-mental" data-i18n="nav.diag">Termômetro 60s</a>
+      <a href="/dia-1-gratis" data-i18n="nav.day1">Dia 01 Grátis</a>
+      <a href="/gerador-de-habito" data-i18n="nav.habit_gen">Gerador de Hábito</a>
+      <a href="/ofertas" data-i18n="nav.offers">Ofertas</a>
+      <a href="desafio-30-dias.html" data-i18n="nav.challenge">Desafio 30 Dias</a>
+      <a href="certificado.html" data-i18n="nav.certificate">Certificado Mestre Positivo</a>
+      <a href="jogos.html" data-i18n="nav.games">Ferramentas & Jogos</a>
+      <a href="sobre.html" data-i18n="nav.about">Sobre & Mídia Kit</a>
+      <a href="comunidade.html" data-i18n="nav.community">Comunidade</a>
+      <a href="/privacidade" data-i18n="nav.privacy">Privacidade</a>
+      <a href="/termos" data-i18n="nav.terms">Termos</a>
+      <a href="/contato" data-i18n="nav.contact">Contato</a>
+    </div>
+  </footer>
+
+  <script src="/js/i18n-switcher.js"></script>
+  <script src="/js/app.js"></script>
+</body>
+</html>

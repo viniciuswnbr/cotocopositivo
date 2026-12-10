@@ -1,0 +1,549 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Free Day 01 — Noise Cleanup & Single Priority • @cotocopositivo</title>
+  <meta name="description" content="Try Day 01 of the mental clarity protocol directly in your browser for free, no sign-up required.">
+  <meta name="theme-color" content="#0A0E17">
+  <link rel="canonical" href="https://cotocopositivo.vercel.app/en/dia-1-gratis">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="CotocoPositivo">
+  <meta property="og:title" content="Dia 01 Grátis — Limpeza de Ruído & Prioridade Única | @cotocopositivo">
+  <meta property="og:description" content="Protocolo vivo no navegador: Manhã (5 min), Tarde (2 min) e Noite (3 min) salvos localmente.">
+  <meta property="og:url" content="https://cotocopositivo.vercel.app/dia-1-gratis">
+  <meta property="og:image" content="https://cotocopositivo.vercel.app/assets/thumbs/ep_056.webp">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #FFFFFF;
+      --deep: #082F49;
+      --accent: #0284C7;
+      --border: rgba(8, 47, 73, 0.14);
+      --tint: rgba(2, 132, 199, 0.06);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      background: var(--bg);
+      color: var(--deep);
+      font-family: 'Plus Jakarta Sans', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .topbar {
+      border-bottom: 1px solid var(--border);
+      background: var(--bg);
+      position: sticky;
+      top: 0;
+      z-index: 20;
+    }
+
+    .topbar-inner {
+      max-width: 920px;
+      margin: 0 auto;
+      padding: 14px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      color: var(--deep);
+      font-weight: 800;
+      font-size: 1rem;
+      letter-spacing: -0.02em;
+    }
+
+    .brand-pill {
+      font-size: 0.7rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      padding: 3px 9px;
+      border-radius: 999px;
+      border: 1px solid var(--accent);
+      color: var(--accent);
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 16px;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      color: var(--accent);
+      font-weight: 600;
+      font-size: 0.9rem;
+    }
+
+    .nav-links a:hover { text-decoration: underline; }
+
+    .page {
+      max-width: 920px;
+      margin: 0 auto;
+      padding: 32px 20px 64px;
+    }
+
+    .eyebrow {
+      display: inline-block;
+      font-size: 0.75rem;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--accent);
+      background: var(--tint);
+      border: 1px solid rgba(2, 132, 199, 0.25);
+      padding: 5px 12px;
+      border-radius: 999px;
+      margin-bottom: 14px;
+    }
+
+    h1 {
+      font-size: clamp(1.85rem, 4vw, 2.65rem);
+      font-weight: 800;
+      letter-spacing: -0.03em;
+      line-height: 1.15;
+      margin-bottom: 12px;
+    }
+
+    .lead {
+      font-size: 1.05rem;
+      opacity: 0.85;
+      max-width: 680px;
+      margin-bottom: 24px;
+    }
+
+    .status-bar {
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 14px 18px;
+      margin-bottom: 22px;
+      background: var(--bg);
+    }
+
+    .status-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      font-size: 0.86rem;
+      font-weight: 700;
+      margin-bottom: 8px;
+    }
+
+    .save-badge {
+      font-size: 0.78rem;
+      color: var(--accent);
+      font-weight: 700;
+    }
+
+    .progress-track {
+      height: 8px;
+      border-radius: 999px;
+      background: rgba(8, 47, 73, 0.09);
+      overflow: hidden;
+    }
+
+    .progress-fill {
+      height: 100%;
+      width: 0%;
+      background: var(--accent);
+      transition: width 0.25s ease;
+    }
+
+    .blocks-stack {
+      display: grid;
+      gap: 18px;
+    }
+
+    .protocol-card {
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 22px;
+      background: var(--bg);
+    }
+
+    .protocol-tag {
+      font-size: 0.78rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--accent);
+      margin-bottom: 6px;
+      display: block;
+    }
+
+    .protocol-card h2 {
+      font-size: 1.2rem;
+      font-weight: 800;
+      margin-bottom: 14px;
+    }
+
+    .check-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      padding: 10px 12px;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      margin-bottom: 10px;
+      cursor: pointer;
+    }
+
+    .check-item:hover {
+      border-color: var(--accent);
+      background: var(--tint);
+    }
+
+    .check-item input[type="checkbox"] {
+      width: 20px;
+      height: 20px;
+      accent-color: var(--accent);
+      margin-top: 2px;
+      flex-shrink: 0;
+      cursor: pointer;
+    }
+
+    .check-item span {
+      font-size: 0.95rem;
+      font-weight: 600;
+    }
+
+    .field-label {
+      display: block;
+      font-size: 0.84rem;
+      font-weight: 700;
+      margin: 12px 0 6px;
+      color: var(--deep);
+    }
+
+    .text-input {
+      width: 100%;
+      padding: 12px 14px;
+      border-radius: 10px;
+      border: 1.5px solid var(--border);
+      font-family: inherit;
+      font-size: 0.95rem;
+      color: var(--deep);
+      background: var(--bg);
+    }
+
+    .text-input:focus {
+      outline: none;
+      border-color: var(--accent);
+      box-shadow: 0 0 0 3px rgba(2, 132, 199, 0.14);
+    }
+
+    .reset-row {
+      margin-top: 14px;
+      display: flex;
+      justify-content: flex-end;
+    }
+
+    .btn-ghost {
+      border: 1px solid var(--border);
+      background: var(--bg);
+      color: var(--deep);
+      font-family: inherit;
+      font-size: 0.85rem;
+      font-weight: 700;
+      padding: 9px 14px;
+      border-radius: 10px;
+      cursor: pointer;
+    }
+
+    .btn-ghost:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+
+    .trail-section {
+      margin-top: 40px;
+    }
+
+    .section-title {
+      font-size: 1.45rem;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      margin-bottom: 8px;
+    }
+
+    .section-sub {
+      font-size: 0.96rem;
+      opacity: 0.82;
+      margin-bottom: 20px;
+    }
+
+    .weeks-stack {
+      display: grid;
+      gap: 16px;
+    }
+
+    .week-card {
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 18px;
+      background: var(--bg);
+    }
+
+    .week-title {
+      font-size: 0.98rem;
+      font-weight: 800;
+      margin-bottom: 12px;
+      color: var(--deep);
+    }
+
+    .days-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 10px;
+    }
+
+    .day-pill {
+      display: flex;
+      align-items: center;
+      gap: 9px;
+      padding: 10px 12px;
+      border-radius: 10px;
+      font-size: 0.86rem;
+      font-weight: 600;
+      border: 1px solid var(--border);
+    }
+
+    .day-pill.unlocked {
+      border-color: var(--accent);
+      background: var(--tint);
+      color: var(--deep);
+      font-weight: 700;
+    }
+
+    .day-pill.locked {
+      background: #F8FAFC;
+      color: rgba(8, 47, 73, 0.58);
+    }
+
+    .unlock-box {
+      margin-top: 28px;
+      border: 2px solid var(--accent);
+      border-radius: 20px;
+      padding: 30px 24px;
+      text-align: center;
+      background: var(--deep);
+      color: #FFFFFF;
+    }
+
+    .unlock-box h2 {
+      font-size: clamp(1.35rem, 3vw, 1.85rem);
+      font-weight: 800;
+      margin-bottom: 10px;
+    }
+
+    .unlock-box p {
+      max-width: 620px;
+      margin: 0 auto 20px;
+      font-size: 0.96rem;
+      opacity: 0.86;
+    }
+
+    .btn-unlock {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 16px 28px;
+      border-radius: 12px;
+      background: var(--accent);
+      color: #FFFFFF;
+      font-size: 1rem;
+      font-weight: 800;
+      text-decoration: none;
+      transition: background 0.15s ease, transform 0.15s ease;
+    }
+
+    .btn-unlock:hover {
+      background: #0369A1;
+      transform: translateY(-1px);
+    }
+
+    .unlock-meta {
+      margin-top: 12px;
+      font-size: 0.82rem;
+      opacity: 0.78;
+    }
+
+    .footer-note {
+      margin-top: 44px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+      font-size: 0.84rem;
+      opacity: 0.78;
+    }
+
+    .footer-note a {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    .footer-note a:hover { text-decoration: underline; }
+  </style>
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="icon" href="/assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="/assets/icons/favicon-32x32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="/assets/icons/icon-192.png">
+
+  <!-- Google Analytics 4 (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-64HMT6K3PV"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-64HMT6K3PV');
+  </script>
+
+  <!-- Microsoft Clarity -->
+  <script type="text/javascript">
+    (function(c,l,a,r,i,t,y){
+      c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+      t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+      y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "zpmadpo0q0");
+  </script>
+  <link rel="stylesheet" href="/css/theme-unified.css">
+  <link rel="alternate" hreflang="pt-BR" href="https://cotocopositivo.vercel.app/dia-1-gratis">
+  <link rel="alternate" hreflang="en" href="https://cotocopositivo.vercel.app/en/dia-1-gratis">
+  <link rel="alternate" hreflang="x-default" href="https://cotocopositivo.vercel.app/dia-1-gratis">
+  <script>try{localStorage.setItem('cotoco_lang','en');}catch(_e){}</script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a href="/" class="brand">
+        <span>@cotocopositivo</span>
+        <span class="brand-pill" data-i18n="day1.pill">Amostra Viva • Dia 01</span>
+      </a>
+      <nav class="nav-links" aria-label="Navegação rápida">
+        <a href="/diagnostico-mental" data-i18n="nav.diag">Termômetro 60s</a>
+        <a href="/desafio-30-dias" data-i18n="nav.challenge">Desafio Completo</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="page">
+    <section>
+      <span class="eyebrow" data-i18n="day1.eyebrow">Amostra Grátis Interativa • Protocolo Aberto</span>
+      <h1 data-i18n="day1.h1">Dia 01 — Limpeza de Ruído &amp; Prioridade Única</h1>
+      <p class="lead" data-i18n="day1.lead">
+        Execute o primeiro dia completo aqui mesmo no navegador. Suas marcações e anotações ficam salvas automaticamente no seu aparelho, sem cadastro.
+      </p>
+    </section>
+
+    <section aria-label="Progresso do Dia 01">
+      <div class="status-bar">
+        <div class="status-head">
+          <span id="dia1-progress-label">0 de 5 etapas concluídas (0%)</span>
+          <span class="save-badge" id="dia1-save-status" data-i18n="day1.save_badge">Salvo automaticamente neste navegador</span>
+        </div>
+        <div class="progress-track">
+          <div class="progress-fill" id="dia1-progress-fill"></div>
+        </div>
+      </div>
+
+      <div class="blocks-stack">
+        <article class="protocol-card">
+          <span class="protocol-tag" data-i18n="day1.block1_tag">Bloco 1 • Manhã (5 min)</span>
+          <h2 data-i18n="day1.block1_title">Hidratação &amp; Única Tarefa Inevitável</h2>
+          <label class="check-item">
+            <input type="checkbox" data-check-key="manha_agua">
+            <span data-i18n="day1.block1_c1">Beber 1 copo grande de água antes de abrir redes sociais ou mensagens.</span>
+          </label>
+          <label class="check-item">
+            <input type="checkbox" data-check-key="manha_tarefa">
+            <span data-i18n="day1.block1_c2">Definir a Única Tarefa Inevitável que fará o dia de hoje valer a pena.</span>
+          </label>
+          <label class="field-label" for="unica-tarefa-input" data-i18n="day1.block1_label">Minha Única Tarefa Inevitável de Hoje:</label>
+          <input type="text" id="unica-tarefa-input" class="text-input" data-i18n-placeholder="day1.block1_ph" placeholder="Ex.: Finalizar a proposta do cliente X antes das 11h" maxlength="160">
+        </article>
+
+        <article class="protocol-card">
+          <span class="protocol-tag" data-i18n="day1.block2_tag">Bloco 2 • Tarde (2 min)</span>
+          <h2 data-i18n="day1.block2_title">Corte de 3 Fontes de Ruído</h2>
+          <label class="check-item">
+            <input type="checkbox" data-check-key="tarde_ruido">
+            <span data-i18n="day1.block2_c1">Silenciar 3 fontes de distração agora (grupos de WhatsApp, notificações de e-mail ou alertas de apps que não são urgentes).</span>
+          </label>
+        </article>
+
+        <article class="protocol-card">
+          <span class="protocol-tag" data-i18n="day1.block3_tag">Bloco 3 • Noite (3 min)</span>
+          <h2 data-i18n="day1.block3_title">Vitória Concreta &amp; Desconexão de Telas</h2>
+          <label class="check-item">
+            <input type="checkbox" data-check-key="noite_vitoria">
+            <span data-i18n="day1.block3_c1">Registrar 1 vitória concreta do dia (mesmo pequena) para fechar a mente com sensação de avanço.</span>
+          </label>
+          <label class="field-label" for="vitoria-noite-input" data-i18n="day1.block3_label">Minha Vitória Concreta de Hoje:</label>
+          <input type="text" id="vitoria-noite-input" class="text-input" data-i18n-placeholder="day1.block3_ph" placeholder="Ex.: Concluí minha tarefa única sem checar o celular" maxlength="160">
+          <label class="check-item" style="margin-top: 12px;">
+            <input type="checkbox" data-check-key="noite_telas">
+            <span data-i18n="day1.block3_c2">Deixar o celular carregando fora do alcance da cama 30 minutos antes de dormir.</span>
+          </label>
+        </article>
+      </div>
+
+      <div class="reset-row">
+        <button type="button" id="dia1-reset-btn" class="btn-ghost" data-i18n="day1.reset_btn">↺ Limpar marcações do Dia 01</button>
+      </div>
+    </section>
+
+    <section class="trail-section" aria-labelledby="trail-heading">
+      <h2 id="trail-heading" class="section-title" data-i18n="day1.trail_title">Trilha Completa dos 30 Dias</h2>
+      <p class="section-sub" data-i18n="day1.trail_sub">
+        O Dia 01 já está liberado acima. Veja a estrutura das 4 semanas completas que você desbloqueia no protocolo oficial:
+      </p>
+
+      <div class="weeks-stack" id="trail-weeks"></div>
+
+      <div class="unlock-box">
+        <h2 data-i18n="day1.unlock_title">Pronto para continuar do Dia 02 ao Dia 30?</h2>
+        <p data-i18n="day1.unlock_desc">
+          Leve o Planner PDF 30 Dias pronto para imprimir + versão mobile + 7 áudios matinais guiados de 5 minutos com acesso vitalício.
+        </p>
+        <a href="https://pay.hotmart.com/L108783003K?off=tjxbvq00&utm_source=dia_1_gratis" id="dia1-checkout-cta" class="btn-unlock" target="_blank" rel="noopener" data-i18n="day1.unlock_cta">
+          🔓 Desbloquear os 30 Dias Completos + 7 Áudios Guiados (R$ 19,90)
+        </a>
+        <p class="unlock-meta" data-i18n="day1.unlock_meta">Pagamento único via Pix • Liberação imediata no e-mail • Garantia de 7 dias</p>
+      </div>
+    </section>
+
+    <footer class="footer-note">
+      <span data-i18n="day1.footer_brand">@cotocopositivo • Amostra Viva Dia 01</span>
+      <div>
+        <a href="/" data-i18n="nav.portal">Portal</a> · <a href="/diagnostico-mental" data-i18n="nav.diag">Termômetro 60s</a> · <a href="/desafio-30-dias" data-i18n="nav.challenge">Desafio 30 Dias</a> · <a href="/perguntas" data-i18n="nav.questions">Perguntas</a>
+      </div>
+    </footer>
+  </main>
+
+  <script src="/config/funnel-config.js"></script>
+  <script src="/js/i18n-switcher.js"></script>
+  <script src="/js/dia-1-gratis.js"></script>
+</body>
+</html>

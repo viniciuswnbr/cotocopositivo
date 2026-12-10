@@ -16,51 +16,52 @@
   <nav class="nav-bar">
     <a href="/" class="logo">
       <span class="logo-accent">@cotocopositivo</span>
-      <span class="logo-tag">TERMOS</span>
+      <span class="logo-tag" data-i18n="trm.tag">TERMOS</span>
     </a>
     <button class="nav-toggle" id="nav-toggle" aria-label="Abrir menu">☰</button>
     <div class="nav-links" id="nav-links">
-      <a href="/">Início</a>
-      <a href="/ofertas">Ofertas</a>
-      <a href="/biblioteca">Biblioteca</a>
-      <a href="/jogos">Ferramentas & Jogos</a>
-      <a href="/contato">Contato</a>
+      <a href="/" data-i18n="nav.home">Início</a>
+      <a href="/ofertas" data-i18n="nav.offers">Ofertas</a>
+      <a href="/biblioteca" data-i18n="nav.library">Biblioteca</a>
+      <a href="/jogos" data-i18n="nav.games">Ferramentas & Jogos</a>
+      <a href="/contato" data-i18n="nav.contact">Contato</a>
     </div>
   </nav>
 
   <main class="container">
     <section class="glass-card" style="margin-bottom: 28px;">
-      <span class="badge badge-gold">📜 TERMOS DE USO</span>
-      <h1 class="section-title" style="margin-top: 10px;">Termos e Condições de Uso</h1>
-      <p class="section-subtitle" style="margin-bottom: 18px;">Última atualização: 2026</p>
+      <span class="badge badge-gold" data-i18n="trm.badge">📜 TERMOS DE USO</span>
+      <h1 class="section-title" style="margin-top: 10px;" data-i18n="trm.h1">Termos e Condições de Uso</h1>
+      <p class="section-subtitle" style="margin-bottom: 18px;" data-i18n="trm.updated">Última atualização: 2026</p>
 
-      <h2 style="font-size:1.1rem;margin:16px 0 6px;color:var(--cyan);">1. Finalidade Educacional</h2>
-      <p style="font-size:0.94rem;color:var(--text-muted);">
+      <h2 style="font-size:1.1rem;margin:16px 0 6px;color:var(--cyan);" data-i18n="trm.s1_t">1. Finalidade Educacional</h2>
+      <p style="font-size:0.94rem;color:var(--text-muted);" data-i18n-html="trm.s1_d_html">
         Todo o conteúdo do <strong>@cotocopositivo</strong> (episódios do IA Explica, ferramentas interativas, diagnósticos e guias práticos) tem caráter educativo e de organização pessoal. Não substitui acompanhamento médico, psicológico ou psiquiátrico profissional.
       </p>
 
-      <h2 style="font-size:1.1rem;margin:16px 0 6px;color:var(--cyan);">2. Produtos Digitais e Garantia</h2>
-      <p style="font-size:0.94rem;color:var(--text-muted);">
+      <h2 style="font-size:1.1rem;margin:16px 0 6px;color:var(--cyan);" data-i18n="trm.s2_t">2. Produtos Digitais e Garantia</h2>
+      <p style="font-size:0.94rem;color:var(--text-muted);" data-i18n="trm.s2_d">
         Os protocolos pagos são entregues digitalmente via Hotmart com garantia incondicional de 7 dias corridos após a compra, conforme o Código de Defesa do Consumidor.
       </p>
 
-      <h2 style="font-size:1.1rem;margin:16px 0 6px;color:var(--cyan);">3. Propriedade Intelectual</h2>
-      <p style="font-size:0.94rem;color:var(--text-muted);">
+      <h2 style="font-size:1.1rem;margin:16px 0 6px;color:var(--cyan);" data-i18n="trm.s3_t">3. Propriedade Intelectual</h2>
+      <p style="font-size:0.94rem;color:var(--text-muted);" data-i18n="trm.s3_d">
         Os materiais, roteiros, áudios e PDFs são licenciados exclusivamente para uso pessoal do comprador, sendo vedada a redistribuição comercial sem autorização.
       </p>
     </section>
   </main>
 
   <footer class="footer">
-    <p>🌿 <strong>@cotocopositivo</strong> • Termos de Uso</p>
+    <p data-i18n-html="trm.footer_html">🌿 <strong>@cotocopositivo</strong> • Termos de Uso</p>
     <div class="footer-nav">
-      <a href="/">Início</a>
-      <a href="/ofertas">Ofertas</a>
-      <a href="/privacidade">Privacidade</a>
-      <a href="/termos">Termos</a>
-      <a href="/contato">Contato</a>
+      <a href="/" data-i18n="nav.home">Início</a>
+      <a href="/ofertas" data-i18n="nav.offers">Ofertas</a>
+      <a href="/privacidade" data-i18n="nav.privacy">Privacidade</a>
+      <a href="/termos" data-i18n="nav.terms">Termos</a>
+      <a href="/contato" data-i18n="nav.contact">Contato</a>
     </div>
   </footer>
+  <script src="/js/i18n-switcher.js"></script>
   <script src="js/app.js"></script>
 </body>
 </html>

@@ -10,6 +10,13 @@ const NEWSLETTER_ENDPOINT = ''; // Opcional: cole aqui sua URL Formspree ou Web3
 
 let episodesCache = [];
 let activeTheme = 'Todos';
+
+function isEnLang() {
+  return window.CotocoI18n && window.CotocoI18n.getLanguage() === 'en';
+}
+function tr(pt, en) {
+  return isEnLang() ? en : pt;
+}
 let portalSearchQuery = '';
 let librarySearchQuery = '';
 let ytPlayerInstance = null;
@@ -33,6 +40,17 @@ document.addEventListener('DOMContentLoaded', () => {
   initIaTabs();
   loadPortalData();
   loadToolsCount();
+  if (window.CotocoI18n && typeof window.CotocoI18n.onLanguageChange === 'function') {
+    window.CotocoI18n.onLanguageChange(() => {
+      if (!episodesCache.length) return;
+      const featured = document.getElementById('ia-featured-episode');
+      const filters = document.getElementById('ia-theme-filters');
+      const grid = document.getElementById('ia-episodes-grid');
+      if (featured) renderFeaturedEpisode(featured, episodesCache[0]);
+      if (filters) renderThemeFilters(filters, episodesCache);
+      if (grid) renderEpisodesGrid(grid, episodesCache);
+    });
+  }
 });
 
 function initPwaRegistration() {
@@ -305,7 +323,7 @@ async function renderFeaturedEpisode(container, ep) {
       </div>
       <div>
         <div class="ep-meta-row">
-          <span class="badge badge-gold">🔥 Mais Recente • EP #${numStr}</span>
+          <span class="badge badge-gold">${tr('🔥 Mais Recente', '🔥 Latest')} • EP #${numStr}</span>
           <span class="badge">${escapeHtml(ep.tema)}</span>
           <span class="badge badge-emerald">${escapeHtml(ep.estilo_visual)}</span>
         </div>
@@ -316,13 +334,13 @@ async function renderFeaturedEpisode(container, ep) {
           ${escapeHtml(ep.resumo || '')}
         </p>
         <div class="card-actions-row">
-          <button class="btn btn-sm" id="toggle-reader-btn">📖 Modo Leitor Sincronizado</button>
-          <button class="btn btn-gold btn-sm" id="featured-pocket-btn">📱 Resumo de Bolso (1080x1920)</button>
-          <button class="btn btn-ghost btn-sm" id="featured-levels-btn">🧠 3 Níveis & Livro</button>
+          <button class="btn btn-sm" id="toggle-reader-btn">${tr('📖 Modo Leitor Sincronizado', '📖 Synced Reader Mode')}</button>
+          <button class="btn btn-gold btn-sm" id="featured-pocket-btn">${tr('📱 Resumo de Bolso (1080x1920)', '📱 Pocket Summary (1080x1920)')}</button>
+          <button class="btn btn-ghost btn-sm" id="featured-levels-btn">${tr('🧠 3 Níveis & Livro', '🧠 3 Levels & Book')}</button>
         </div>
         <div class="card-actions-row" style="margin-top: 10px;">
-          <a href="${escapeHtml(trainUrl)}" class="btn btn-emerald btn-sm">🎮 Treinar essa habilidade agora (${escapeHtml(trainName)})</a>
-          <a href="episodio.html?ep=${numStr}" class="btn btn-ghost btn-sm">🔗 Página do Episódio</a>
+          <a href="${escapeHtml(trainUrl)}" class="btn btn-emerald btn-sm">${tr('🎮 Treinar essa habilidade agora', '🎮 Practice this skill now')} (${escapeHtml(trainName)})</a>
+          <a href="episodio.html?ep=${numStr}" class="btn btn-ghost btn-sm">${tr('🔗 Página do Episódio', '🔗 Episode Page')}</a>
           <a href="teleprompter.html?ep=${ep.numero}" class="btn btn-ghost btn-sm" data-ep-track="${ep.numero}">🎙️ Teleprompter</a>
         </div>
       </div>
@@ -512,7 +530,7 @@ function renderThemeFilters(container, episodes) {
   container.innerHTML = themes
     .map(
       (t) =>
-        `<button class="filter-chip ${t === activeTheme ? 'active' : ''}" data-theme="${escapeHtml(t)}">${escapeHtml(t)}</button>`
+        `<button class="filter-chip ${t === activeTheme ? 'active' : ''}" data-theme="${escapeHtml(t)}">${escapeHtml(t === 'Todos' ? tr('Todos', 'All') : t)}</button>`
     )
     .join('');
 
@@ -539,7 +557,7 @@ function renderEpisodesGrid(container, episodes) {
   }
 
   if (filtered.length === 0) {
-    container.innerHTML = '<p class="section-subtitle">Nenhum episódio encontrado para este tema.</p>';
+    container.innerHTML = `<p class="section-subtitle">${tr('Nenhum episódio encontrado para este tema.', 'No episodes found for this topic.')}</p>`;
     return;
   }
 
@@ -562,9 +580,9 @@ function renderEpisodesGrid(container, episodes) {
               🎨 ${escapeHtml(ep.estilo_visual)} • ⏱️ ${escapeHtml(ep.duracao || '')}
             </div>
             <div class="card-actions-row" style="padding-top: 10px; border-top: 1px solid var(--border-subtle);">
-              <button class="btn btn-sm" data-ep="${ep.numero}">3 Níveis & Quiz</button>
+              <button class="btn btn-sm" data-ep="${ep.numero}">${tr('3 Níveis & Quiz', '3 Levels & Quiz')}</button>
               <button class="btn btn-gold btn-sm" data-pocket="${ep.numero}">📱 1080x1920</button>
-              <a href="${escapeHtml(trainUrl)}" class="btn btn-emerald btn-sm">🎮 Treinar essa habilidade agora</a>
+              <a href="${escapeHtml(trainUrl)}" class="btn btn-emerald btn-sm">${tr('🎮 Treinar essa habilidade agora', '🎮 Practice this skill now')}</a>
               <a href="teleprompter.html?ep=${ep.numero}" class="btn btn-ghost btn-sm">🎙️ Teleprompter</a>
             </div>
           </div>

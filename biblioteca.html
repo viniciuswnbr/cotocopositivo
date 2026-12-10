@@ -37,17 +37,17 @@
   <nav class="nav-bar">
     <a href="index.html" class="logo">
       <span class="logo-accent">@cotocopositivo</span>
-      <span class="logo-tag">BIBLIOTECA</span>
+      <span class="logo-tag" data-i18n="bib.tag">BIBLIOTECA</span>
     </a>
     <button class="nav-toggle" id="nav-toggle" aria-label="Abrir menu">☰</button>
     <div class="nav-links" id="nav-links">
-      <a href="index.html">Início</a>
-      <a href="index.html#ia-explica">IA Explica</a>
-      <a href="biblioteca.html" class="active nav-gold">Biblioteca</a>
-      <a href="jogos.html">Ferramentas & Jogos</a>
+      <a href="index.html" data-i18n="nav.home">Início</a>
+      <a href="index.html#ia-explica" data-i18n="nav.ia">IA Explica</a>
+      <a href="biblioteca.html" class="active nav-gold" data-i18n="nav.library">Biblioteca</a>
+      <a href="jogos.html" data-i18n="nav.games">Ferramentas & Jogos</a>
       <a href="teleprompter.html">Teleprompter</a>
-      <a href="ebook.html" class="nav-emerald">Guias & Produtos</a>
-      <a href="comunidade.html">Comunidade</a>
+      <a href="ebook.html" class="nav-emerald" data-i18n="nav.guides">Guias & Produtos</a>
+      <a href="comunidade.html" data-i18n="nav.community">Comunidade</a>
       <a href="https://www.youtube.com/@cotocopositivo?sub_confirmation=1" target="_blank" rel="noopener" class="nav-yt">▶ YouTube</a>
     </div>
   </nav>
@@ -57,16 +57,16 @@
     <section class="glass-card" style="margin-bottom: 30px; border-color: rgba(255, 215, 0, 0.35);">
       <div class="section-header" style="margin-bottom: 8px;">
         <div>
-          <span class="badge badge-gold">🎁 PRESENTE EXCLUSIVO • CLUBE DO LIVRO</span>
-          <h2 class="section-title">Pack: Os 10 Maiores Aprendizados dos Mestres Positivos</h2>
-          <p class="section-subtitle">
+          <span class="badge badge-gold" data-i18n="bib.nl_badge">🎁 PRESENTE EXCLUSIVO • CLUBE DO LIVRO</span>
+          <h2 class="section-title" data-i18n="bib.nl_title">Pack: Os 10 Maiores Aprendizados dos Mestres Positivos</h2>
+          <p class="section-subtitle" data-i18n-html="bib.nl_desc_html">
             Receba nossa curadoria semanal do <em>IA Explica</em> e libere o download imediato do PDF especial com os 10 princípios essenciais.
           </p>
         </div>
       </div>
       <form id="newsletter-form" class="newsletter-form-row" novalidate>
-        <input type="email" id="newsletter-email" class="input-neon" placeholder="Digite seu melhor e-mail..." required aria-label="Seu melhor e-mail">
-        <button type="submit" class="btn btn-gold" id="newsletter-submit-btn">⬇️ Liberar Pack em PDF Agora</button>
+        <input type="email" id="newsletter-email" class="input-neon" data-i18n-placeholder="bib.nl_ph" placeholder="Digite seu melhor e-mail..." required aria-label="Seu melhor e-mail">
+        <button type="submit" class="btn btn-gold" id="newsletter-submit-btn" data-i18n="bib.nl_btn">⬇️ Liberar Pack em PDF Agora</button>
       </form>
       <p id="newsletter-status" style="font-size: 0.86rem; margin-top: 10px; min-height: 20px; color: var(--emerald); font-weight: 700;"></p>
     </section>
@@ -75,9 +75,9 @@
     <section class="glass-card" style="margin-bottom: 30px; border-color: rgba(0, 240, 255, 0.3);">
       <div class="section-header" style="margin-bottom: 8px;">
         <div>
-          <span class="badge">🗳️ ENQUETE EM TEMPO REAL • 1 CLIQUE</span>
-          <h2 class="section-title">Próximo Livro do IA Explica</h2>
-          <p class="section-subtitle">Escolha qual obra você quer ver destrinchada nos 3 Níveis e 4 Pilares no próximo episódio:</p>
+          <span class="badge" data-i18n="bib.poll_badge">🗳️ ENQUETE EM TEMPO REAL • 1 CLIQUE</span>
+          <h2 class="section-title" data-i18n="bib.poll_title">Próximo Livro do IA Explica</h2>
+          <p class="section-subtitle" data-i18n="bib.poll_sub">Escolha qual obra você quer ver destrinchada nos 3 Níveis e 4 Pilares no próximo episódio:</p>
         </div>
         <span class="stat-pill stat-pill-cyan" id="poll-total-votes">0 votos</span>
       </div>
@@ -87,23 +87,23 @@
     <section class="glass-card" style="margin-bottom: 30px;">
       <div class="section-header" style="margin-bottom: 12px;">
         <div>
-          <span class="badge badge-gold">📚 ESTANTE AUTOMÁTICA • IA EXPLICA</span>
-          <h1 class="section-title">Biblioteca Oficial & Os 4 Pilares de Cada Obra</h1>
-          <p class="section-subtitle">
+          <span class="badge badge-gold" data-i18n="bib.shelf_badge">📚 ESTANTE AUTOMÁTICA • IA EXPLICA</span>
+          <h1 class="section-title" data-i18n="bib.shelf_title">Biblioteca Oficial & Os 4 Pilares de Cada Obra</h1>
+          <p class="section-subtitle" data-i18n-html="bib.shelf_sub_html">
             Todos os livros recomendados nos episódios do <em>IA Explica</em> são reunidos aqui com seus 4 pilares práticos e links diretos.
             <!-- curadoria unificada -->
           </p>
         </div>
-        <a href="index.html#ia-explica" class="btn btn-ghost btn-sm">← Voltar à Vitrine</a>
+        <a href="index.html#ia-explica" class="btn btn-ghost btn-sm" data-i18n="nav.back_showcase">← Voltar à Vitrine</a>
       </div>
 
       <div class="oracle-row" style="margin-bottom: 14px;">
-        <input type="search" id="library-search-input" class="input-neon" placeholder="🔍 Buscar livro, autor ou tema..." aria-label="Buscar na biblioteca">
+        <input type="search" id="library-search-input" class="input-neon" data-i18n-placeholder="bib.search_ph" placeholder="🔍 Buscar livro, autor ou tema..." aria-label="Buscar na biblioteca">
       </div>
       <div class="filter-bar" id="library-category-filters" aria-label="Filtrar livros por categoria"></div>
 
       <div class="books-grid" id="library-books-grid">
-        <p class="section-subtitle">Estante interativa com os livros curados dos episódios do IA Explica.</p>
+        <p class="section-subtitle" data-i18n="bib.shelf_loading">Estante interativa com os livros curados dos episódios do IA Explica.</p>
       </div>
 
       <!-- PRATELEIRA INTELIGENTE: QUEM LEU ESTE TAMBÉM GOSTOU -->
@@ -114,9 +114,9 @@
     <section class="glass-card" style="margin-bottom: 30px; border-color: rgba(0, 240, 255, 0.35);">
       <div class="section-header" style="margin-bottom: 12px;">
         <div>
-          <span class="badge">💡 COLABORAÇÃO DA COMUNIDADE</span>
-          <h2 class="section-title">Sugira uma História Real Positiva</h2>
-          <p class="section-subtitle">
+          <span class="badge" data-i18n="bib.story_badge">💡 COLABORAÇÃO DA COMUNIDADE</span>
+          <h2 class="section-title" data-i18n="bib.story_title">Sugira uma História Real Positiva</h2>
+          <p class="section-subtitle" data-i18n-html="bib.story_sub_html">
             Conhece um inventor, cientista, livro ou história de superação que merece virar episódio do <em>IA Explica</em>? Envie sua sugestão formatada para nossa fila editorial.
           </p>
         </div>
@@ -124,8 +124,8 @@
 
       <form id="community-story-form" style="display:flex;flex-direction:column;gap:12px;" novalidate>
         <div class="oracle-row">
-          <input type="text" id="story-title" class="input-neon" placeholder="Título ou tema da história (ex: Como Ada Lovelace imaginou a programação)..." required>
-          <input type="text" id="story-reference" class="input-neon" placeholder="Inventor, pessoa ou livro de referência..." required>
+          <input type="text" id="story-title" class="input-neon" data-i18n-placeholder="bib.story_title_ph" placeholder="Título ou tema da história (ex: Como Ada Lovelace imaginou a programação)..." required>
+          <input type="text" id="story-reference" class="input-neon" data-i18n-placeholder="bib.story_ref_ph" placeholder="Inventor, pessoa ou livro de referência..." required>
         </div>
         <div class="oracle-row">
           <select id="story-category" class="input-neon" aria-label="Categoria da história">
@@ -134,11 +134,11 @@
             <option value="Hábitos">Hábitos</option>
             <option value="Biografias">Biografias</option>
           </select>
-          <input type="text" id="story-author" class="input-neon" placeholder="Seu nome ou @ (opcional)">
+          <input type="text" id="story-author" class="input-neon" data-i18n-placeholder="bib.story_author_ph" placeholder="Seu nome ou @ (opcional)">
         </div>
-        <textarea id="story-reason" class="input-neon" rows="3" placeholder="Por que essa história positiva pode transformar o dia de alguém?" required></textarea>
+        <textarea id="story-reason" class="input-neon" rows="3" data-i18n-placeholder="bib.story_reason_ph" placeholder="Por que essa história positiva pode transformar o dia de alguém?" required></textarea>
         <div class="card-actions-row">
-          <button type="submit" class="btn btn-emerald">🚀 Enviar Sugestão para Curadoria (+15 pts)</button>
+          <button type="submit" class="btn btn-emerald" data-i18n="bib.story_btn">🚀 Enviar Sugestão para Curadoria (+15 pts)</button>
         </div>
       </form>
       <p id="community-story-status" style="font-size: 0.86rem; margin-top: 10px; min-height: 20px; font-weight: 700;"></p>
@@ -148,54 +148,54 @@
     <section class="glass-card" style="margin-bottom: 30px; border-color: rgba(16, 185, 129, 0.35);">
       <div class="section-header" style="margin-bottom: 16px;">
         <div>
-          <span class="badge badge-emerald">⚡ GUIAS DIGITAIS OFICIAIS • @COTOCOPOSITIVO</span>
-          <h2 class="section-title">Protocolos Exclusivos do Ecossistema</h2>
-          <p class="section-subtitle">Materiais práticos desenvolvidos para acelerar sua clareza mental, rotina e produtividade.</p>
+          <span class="badge badge-emerald" data-i18n="bib.guides_badge">⚡ GUIAS DIGITAIS OFICIAIS • @COTOCOPOSITIVO</span>
+          <h2 class="section-title" data-i18n="bib.guides_title">Protocolos Exclusivos do Ecossistema</h2>
+          <p class="section-subtitle" data-i18n="bib.guides_sub">Materiais práticos desenvolvidos para acelerar sua clareza mental, rotina e produtividade.</p>
         </div>
       </div>
 
       <div class="grid-3" style="margin-bottom: 0;">
         <article class="glass-card-subtle book-card" style="border-color: rgba(255, 215, 0, 0.35);">
           <div>
-            <span class="badge badge-gold">🌟 GUIA PRINCIPAL • HOTMART</span>
-            <h3 style="margin: 12px 0 8px; font-size: 1.2rem;">O guia prático para mudar de vida</h3>
-            <p style="font-size: 0.9rem; color: var(--text-muted);">
+            <span class="badge badge-gold" data-i18n="bib.g1_badge">🌟 GUIA PRINCIPAL • HOTMART</span>
+            <h3 style="margin: 12px 0 8px; font-size: 1.2rem;" data-i18n="bib.g1_title">O guia prático para mudar de vida</h3>
+            <p style="font-size: 0.9rem; color: var(--text-muted);" data-i18n="bib.g1_desc">
               Método completo em 3 etapas (Manhã, Dia e Noite) para reprogramar sua rotina com neuroplasticidade, foco limpo e bem-estar sustentável.
             </p>
             <ul class="pillars-list">
-              <li>1. Ativação Matinal sem telas e dopamina limpa</li>
-              <li>2. Blocos de Resiliência e foco profundo no dia</li>
-              <li>3. Desaceleração Neural e sono restaurador</li>
-              <li>4. Checklists práticos de aplicação imediata</li>
+              <li data-i18n="bib.g1_li1">1. Ativação Matinal sem telas e dopamina limpa</li>
+              <li data-i18n="bib.g1_li2">2. Blocos de Resiliência e foco profundo no dia</li>
+              <li data-i18n="bib.g1_li3">3. Desaceleração Neural e sono restaurador</li>
+              <li data-i18n="bib.g1_li4">4. Checklists práticos de aplicação imediata</li>
             </ul>
           </div>
           <div class="card-actions-row" style="margin-top: 10px;">
-            <a href="https://pay.hotmart.com/Y105534592Y" target="_blank" rel="noopener" class="btn btn-gold btn-sm">
+            <a href="https://pay.hotmart.com/Y105534592Y" target="_blank" rel="noopener" class="btn btn-gold btn-sm" data-i18n="bib.g1_cta1">
               Garantir Guia na Hotmart ↗
             </a>
-            <a href="ebook.html" class="btn btn-ghost btn-sm">Ver Detalhes</a>
+            <a href="ebook.html" class="btn btn-ghost btn-sm" data-i18n="bib.g1_cta2">Ver Detalhes</a>
           </div>
         </article>
 
         <article class="glass-card-subtle book-card" style="border-color: rgba(0, 240, 255, 0.35);">
           <div>
-            <span class="badge">⚡ PLANNER &amp; ÁUDIOS • HOTMART</span>
-            <h3 style="margin: 12px 0 8px; font-size: 1.2rem;">Desafio 30 Dias de Clareza Mental</h3>
-            <p style="font-size: 0.9rem; color: var(--text-muted);">
+            <span class="badge" data-i18n="bib.g2_badge">⚡ PLANNER &amp; ÁUDIOS • HOTMART</span>
+            <h3 style="margin: 12px 0 8px; font-size: 1.2rem;" data-i18n="bib.g2_title">Desafio 30 Dias de Clareza Mental</h3>
+            <p style="font-size: 0.9rem; color: var(--text-muted);" data-i18n="bib.g2_desc">
               5 minutos por dia para silenciar o ruído, organizar suas prioridades e agir com consistência através de missões diárias e 7 áudios guiados.
             </p>
             <ul class="pillars-list">
-              <li>1. Planner PDF A4 imprimível + versão mobile</li>
-              <li>2. 30 missões práticas divididas em 4 semanas</li>
-              <li>3. Tracker visual de 30 dias + folha diária modelo</li>
-              <li>4. 7 áudios matinais guiados de 5 minutos</li>
+              <li data-i18n="bib.g2_li1">1. Planner PDF A4 imprimível + versão mobile</li>
+              <li data-i18n="bib.g2_li2">2. 30 missões práticas divididas em 4 semanas</li>
+              <li data-i18n="bib.g2_li3">3. Tracker visual de 30 dias + folha diária modelo</li>
+              <li data-i18n="bib.g2_li4">4. 7 áudios matinais guiados de 5 minutos</li>
             </ul>
           </div>
           <div class="card-actions-row" style="margin-top: 10px;">
-            <a href="https://pay.hotmart.com/L108783003K?off=tjxbvq00" target="_blank" rel="noopener" class="btn btn-sm">
+            <a href="https://pay.hotmart.com/L108783003K?off=tjxbvq00" target="_blank" rel="noopener" class="btn btn-sm" data-i18n="bib.g2_cta1">
               Garantir por R$ 19,90 ↗
             </a>
-            <a href="desafio-30-dias.html" class="btn btn-ghost btn-sm">Ver Detalhes</a>
+            <a href="desafio-30-dias.html" class="btn btn-ghost btn-sm" data-i18n="bib.g2_cta2">Ver Detalhes</a>
           </div>
         </article>
       </div>
@@ -203,26 +203,27 @@
   </main>
 
   <footer class="footer">
-    <p>🌿 <strong>@cotocopositivo</strong> • Estante Automática & Guias Oficiais</p>
-    <div class="visitor-counter" aria-label="Acervo do ecossistema">
+    <p data-i18n-html="bib.footer_html">🌿 <strong>@cotocopositivo</strong> • Estante Automática & Guias Oficiais</p>
+    <div class="visitor-counter" aria-label="Acervo do ecossistema" data-i18n-html="idx.footer_counter_html">
       📚 <span id="ecosystem-episodes-count">7</span> episódios no portal • 🧩 <span data-tools-count>12</span> ferramentas gratuitas
     </div>
       <!-- contador unificado -->
     </div>
     <div class="footer-nav">
-      <a href="index.html">Início</a>
-      <a href="biblioteca.html">Biblioteca & 4 Pilares</a>
-      <a href="jogos.html">Ferramentas & Jogos</a>
+      <a href="index.html" data-i18n="nav.home">Início</a>
+      <a href="biblioteca.html" data-i18n="nav.library">Biblioteca & 4 Pilares</a>
+      <a href="jogos.html" data-i18n="nav.games">Ferramentas & Jogos</a>
       <a href="teleprompter.html">Teleprompter IA Explica</a>
-      <a href="ebook.html">Guias & Produtos</a>
-      <a href="/ofertas">Ofertas</a>
-      <a href="comunidade.html">Comunidade</a>
-      <a href="/privacidade">Privacidade</a>
-      <a href="/termos">Termos</a>
-      <a href="/contato">Contato</a>
+      <a href="ebook.html" data-i18n="nav.guides">Guias & Produtos</a>
+      <a href="/ofertas" data-i18n="nav.offers">Ofertas</a>
+      <a href="comunidade.html" data-i18n="nav.community">Comunidade</a>
+      <a href="/privacidade" data-i18n="nav.privacy">Privacidade</a>
+      <a href="/termos" data-i18n="nav.terms">Termos</a>
+      <a href="/contato" data-i18n="nav.contact">Contato</a>
     </div>
   </footer>
 
+  <script src="/js/i18n-switcher.js"></script>
   <script src="js/app.js"></script>
 </body>
 </html>
