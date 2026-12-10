@@ -21,7 +21,14 @@
         "28 anos",
         "35 anos"
       ],
-      "resposta_correta": 0
+      "resposta_correta": 0,
+      "pergunta_en": "At what age did Kelvin Doe draw worldwide attention by building his own radio transmitter?",
+      "alternativas_en": [
+        "15 years old",
+        "22 years old",
+        "28 years old",
+        "35 years old"
+      ]
     },
     {
       "pergunta": "Onde Kelvin Doe encontrava os componentes para suas baterias e geradores?",
@@ -31,7 +38,14 @@
         "Importando kits prontos pela internet",
         "Em lojas especializadas de robótica"
       ],
-      "resposta_correta": 1
+      "resposta_correta": 1,
+      "pergunta_en": "Where did Kelvin Doe find components for his batteries and generators?",
+      "alternativas_en": [
+        "In European university labs",
+        "By repurposing discarded electronic scrap",
+        "Importing ready-made kits online",
+        "In specialized robotics stores"
+      ]
     },
     {
       "pergunta": "O que o livro O Poder do Hábito ensina sobre rotinas produtivas?",
@@ -41,7 +55,14 @@
         "Todo hábito segue o ciclo de deixa, rotina e recompensa",
         "Não é possível alterar hábitos antigos"
       ],
-      "resposta_correta": 2
+      "resposta_correta": 2,
+      "pergunta_en": "What does the book O Poder do Hábito (The Power of Habit) teach about productive routines?",
+      "alternativas_en": [
+        "Habits depend only on extreme willpower",
+        "Changes only work if they are radical",
+        "Every habit follows the cue, routine, and reward loop",
+        "It is not possible to change old habits"
+      ]
     }
   ],
   "niveis": {
@@ -51,7 +72,11 @@
   },
   "counterfactual": {
     "without_invention": "Seu bairro continuaria sem iluminação estável à noite e sem um canal comunitário de informação local.",
-    "with_invention": "Moradores passaram a ter energia para carregar aparelhos e ouvir notícias locais produzidas pela própria juventude."
+    "with_invention": "Moradores passaram a ter energia para carregar aparelhos e ouvir notícias locais produzidas pela própria juventude.",
+    "titulo_sem_en": "The World Without This Invention",
+    "without_invention_en": "His neighborhood would remain without stable lighting at night and without a local community information channel.",
+    "titulo_com_en": "The Real Impact Achieved",
+    "with_invention_en": "Neighbors gained power to charge devices and listen to local news produced by local youth."
   },
   "collector_card": {
     "inventor_name": "Kelvin Doe",
@@ -66,7 +91,13 @@
     "autor": "Charles Duhigg",
     "editora": "Objetiva",
     "plataforma": "Amazon",
-    "url": "https://www.amazon.com.br/s?k=O+Poder+do+Habito+Charles+Duhigg&utm_source=cotocopositivo&utm_medium=iaexplica"
+    "url": "https://www.amazon.com.br/s?k=O+Poder+do+Habito+Charles+Duhigg&utm_source=cotocopositivo&utm_medium=iaexplica",
+    "pilares_en": [
+      "1. Cue: identify the trigger that starts the automatic behavior.",
+      "2. Routine: replace the action while keeping the same context.",
+      "3. Reward: preserve the relief or pleasure that closes the loop.",
+      "4. Keystone Habits: small wins that pull other positive changes."
+    ]
   },
   "next_episode_teaser": "No próximo episódio, descubra como a física quântica pode impulsionar satélites sem combustível.",
   "roteiro_teleprompter": [
@@ -91,5 +122,13 @@
     "Quarto pilar: A repetição consistente transforma esforço consciente em execução automática e confiável.",
     "O que hoje parece descarte ao seu redor pode ser exatamente a peça que faltava no seu próximo projeto.",
     "Qual hábito prático de dez minutos por dia você pode iniciar hoje usando apenas o que já tem?"
-  ]
+  ],
+  "titulo_en": "Energy & Radio Made from Scrap",
+  "resumo_en": "How Kelvin Doe built batteries and an FM radio transmitter from electronic scrap at age 15.",
+  "tema_en": "Kelvin Doe (2012)",
+  "niveis_en": {
+    "iniciante": "The positive beginner says: Stop waiting for the perfect tool and start taking apart what you already have on hand.",
+    "sabio": "The positive sage says: Resource scarcity fuels technical creativity when you focus on the basic physical principle.",
+    "mestre_positivo": "The positive master concludes: True engineering is serving your community with autonomy, consistency, and clear purpose."
+  }
 }

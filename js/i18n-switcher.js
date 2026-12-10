@@ -180,7 +180,9 @@
     'idx.search_aria': 'Search episodes and books',
     'idx.featured_badge': 'FEATURED • IA EXPLICA #059',
     'idx.featured_tag': 'Energy',
-    'idx.featured_sub': 'Kelvin Doe (2012) • Recommended book: The Power of Habit',
+    'idx.featured_title': 'Energy & Radio Made from Scrap',
+    'idx.featured_sub': 'Kelvin Doe (2012) • Recommended book: O Poder do Hábito',
+    'idx.footer_counter_aria': 'Ecosystem archive',
     'idx.deck_desc_html': 'Finish reading an episode or ace the Lightning Quiz to unlock collectible Super Trunfo cards from the <strong>@cotocopositivo</strong> ecosystem.',
 
     // Index — Oracle
@@ -574,7 +576,7 @@
     return ptFallback !== undefined ? ptFallback : key;
   }
 
-  var currentLang = 'pt';
+  var currentLang = getInitialLang();
 
   function getCurrentLang() {
     return currentLang;
@@ -730,10 +732,16 @@
     if (typeof fn === 'function') listeners.push(fn);
   }
 
-  document.addEventListener('DOMContentLoaded', function () {
+  function initI18n() {
     mountSwitcher();
     applyLanguage(getInitialLang());
-  });
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', initI18n);
+  } else {
+    initI18n();
+  }
 
   root.CotocoI18n = {
     applyLanguage: applyLanguage,

@@ -21,7 +21,14 @@
         "Poluição sonora em grandes cidades",
         "Desperdício de alimentos em mercados"
       ],
-      "resposta_correta": 1
+      "resposta_correta": 1,
+      "pergunta_en": "What problem motivated Gitanjali Rao to create the Tethys device in 2017?",
+      "alternativas_en": [
+        "Lack of electricity in schools",
+        "Lead contamination in drinking water",
+        "Noise pollution in big cities",
+        "Food waste in markets"
+      ]
     },
     {
       "pergunta": "Qual tecnologia principal o sensor Tethys utiliza para detectar chumbo?",
@@ -31,7 +38,14 @@
         "Destilação térmica por energia solar",
         "Reagentes químicos de laboratório pesado"
       ],
-      "resposta_correta": 0
+      "resposta_correta": 0,
+      "pergunta_en": "What core technology does the Tethys sensor use to detect lead?",
+      "alternativas_en": [
+        "Carbon nanotubes connected to an app",
+        "Sand and activated charcoal filters",
+        "Solar thermal distillation",
+        "Heavy laboratory chemical reagents"
+      ]
     },
     {
       "pergunta": "Qual é a ideia central do livro Criatividade S.A. de Ed Catmull?",
@@ -41,7 +55,14 @@
         "Construir ambientes seguros para testar e aprender rápido",
         "Copiar fórmulas antigas sem questionar"
       ],
-      "resposta_correta": 2
+      "resposta_correta": 2,
+      "pergunta_en": "What is the central idea of Ed Catmull's book Criatividade S.A. (Creativity, Inc.)?",
+      "alternativas_en": [
+        "Avoid mistakes at all costs",
+        "Work only in isolation",
+        "Build safe environments to test and learn fast",
+        "Copy old formulas without questioning"
+      ]
     }
   ],
   "niveis": {
@@ -51,7 +72,11 @@
   },
   "counterfactual": {
     "without_invention": "Famílias continuariam esperando semanas por laudos laboratoriais caros para saber se a água da torneira é segura.",
-    "with_invention": "Qualquer pessoa pode testar a presença de chumbo na água em poucos segundos usando um sensor portátil e celular."
+    "with_invention": "Qualquer pessoa pode testar a presença de chumbo na água em poucos segundos usando um sensor portátil e celular.",
+    "titulo_sem_en": "The World Without This Invention",
+    "without_invention_en": "Families would keep waiting weeks for expensive lab reports to know if tap water is safe.",
+    "titulo_com_en": "The Real Impact Achieved",
+    "with_invention_en": "Anyone can test for lead in water within seconds using a portable sensor and a smartphone."
   },
   "collector_card": {
     "inventor_name": "Gitanjali Rao",
@@ -66,7 +91,13 @@
     "autor": "Ed Catmull",
     "editora": "Rocco",
     "plataforma": "Amazon",
-    "url": "https://www.amazon.com.br/s?k=Criatividade+S.A.+Ed+Catmull&utm_source=cotocopositivo&utm_medium=iaexplica"
+    "url": "https://www.amazon.com.br/s?k=Criatividade+S.A.+Ed+Catmull&utm_source=cotocopositivo&utm_medium=iaexplica",
+    "pilares_en": [
+      "1. Safety to Fail: protect new ideas before judging them.",
+      "2. Braintrust: honest feedback without ego hierarchy.",
+      "3. Rapid Iteration: turn imperfect prototypes into excellence.",
+      "4. People Over Ideas: strong teams fix mediocre ideas."
+    ]
   },
   "next_episode_teaser": "No próximo episódio, veja como peças de sucata viraram uma estação de rádio e energia limpa.",
   "roteiro_teleprompter": [
@@ -91,5 +122,13 @@
     "Quarto pilar: Boas equipes e bons processos superam genialidade isolada na entrega de impacto duradouro.",
     "Quem espera condições perfeitas nunca mede a própria capacidade de transformar a realidade ao redor.",
     "Qual problema invisível perto de você poderia ser medido de forma simples ainda esta semana?"
-  ]
+  ],
+  "titulo_en": "Safe Water in 10 Seconds",
+  "resumo_en": "How Gitanjali Rao created a portable sensor using carbon nanotubes to detect lead in drinking water.",
+  "tema_en": "Gitanjali Rao (2017)",
+  "niveis_en": {
+    "iniciante": "The positive beginner says: Notice an everyday problem everyone accepts as normal and ask how to measure it in seconds.",
+    "sabio": "The positive sage says: Prototype with accessible materials before seeking expensive equipment or complex setups.",
+    "mestre_positivo": "The positive master concludes: When science leaves the lab and fits in the palm of your hand, whole communities gain autonomy."
+  }
 }

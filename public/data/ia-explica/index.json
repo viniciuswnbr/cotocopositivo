@@ -25,11 +25,20 @@
           "2. Rotina: substitua a ação mantendo o mesmo contexto.",
           "3. Recompensa: preserve o alívio ou prazer que fecha o ciclo.",
           "4. Hábitos Angulares: pequenas vitórias que puxam outras mudanças."
+        ],
+        "pilares_en": [
+          "1. Cue: identify the trigger that starts the automatic behavior.",
+          "2. Routine: replace the action while keeping the same context.",
+          "3. Reward: preserve the relief or pleasure that closes the loop.",
+          "4. Keystone Habits: small wins that pull other positive changes."
         ]
       },
       "data": "2026-12-04",
       "duracao": "02:25",
-      "arquivo": "ep_059.json"
+      "arquivo": "ep_059.json",
+      "titulo_en": "Energy & Radio Made from Scrap",
+      "resumo_en": "How Kelvin Doe built batteries and an FM radio transmitter from electronic scrap at age 15.",
+      "tema_en": "Kelvin Doe (2012)"
     },
     {
       "numero": 58,
@@ -53,11 +62,20 @@
           "2. Braintrust: feedback honesto e sem hierarquia de ego.",
           "3. Iteração Rápida: transforme protótipos imperfeitos em excelência.",
           "4. Pessoas Acima de Ideias: times fortes consertam ideias medianas."
+        ],
+        "pilares_en": [
+          "1. Safety to Fail: protect new ideas before judging them.",
+          "2. Braintrust: honest feedback without ego hierarchy.",
+          "3. Rapid Iteration: turn imperfect prototypes into excellence.",
+          "4. People Over Ideas: strong teams fix mediocre ideas."
         ]
       },
       "data": "2026-12-04",
       "duracao": "02:23",
-      "arquivo": "ep_058.json"
+      "arquivo": "ep_058.json",
+      "titulo_en": "Safe Water in 10 Seconds",
+      "resumo_en": "How Gitanjali Rao created a portable sensor using carbon nanotubes to detect lead in drinking water.",
+      "tema_en": "Gitanjali Rao (2017)"
     },
     {
       "numero": 57,
@@ -81,11 +99,20 @@
           "2. Sistema 2: raciocínio lento, analítico e deliberado.",
           "3. Vieses Cognitivos: reconheça ilusões de julgamento antes de decidir.",
           "4. Pausa Estratégica: desacelere decisões complexas para reduzir erros."
+        ],
+        "pilares_en": [
+          "1. System 1: fast, intuitive thinking prone to shortcuts.",
+          "2. System 2: slow, analytical, and deliberate reasoning.",
+          "3. Cognitive Biases: recognize illusions of judgment before deciding.",
+          "4. Strategic Pause: slow down complex decisions to reduce errors."
         ]
       },
       "data": "2026-12-04",
       "duracao": "02:52",
-      "arquivo": "ep_057.json"
+      "arquivo": "ep_057.json",
+      "titulo_en": "The Ocean Cleanup Pioneer",
+      "resumo_en": "How Boyan Slat designed passive ocean barriers driven by currents to remove plastic.",
+      "tema_en": "Boyan Slat (2013)"
     },
     {
       "numero": 56,
@@ -117,13 +144,23 @@
           "2. Torne Atraente: associe o novo hábito a uma recompensa positiva.",
           "3. Torne Fácil: reduza o atrito com a regra dos 2 minutos.",
           "4. Torne Satisfatório: celebre pequenas vitórias para fixar o circuito."
+        ],
+        "pilares_en": [
+          "1. Make It Obvious: design clear visual triggers in your environment.",
+          "2. Make It Attractive: pair the new habit with a positive reward.",
+          "3. Make It Easy: lower friction with the 2-minute rule.",
+          "4. Make It Satisfying: celebrate small wins to lock in the circuit."
         ]
       },
       "counterfactual": {
         "titulo_sem": "O Mundo Sem Essa Descoberta",
         "sem": "Sem compreender a neuroplasticidade e a regra dos 2 minutos, dependeríamos apenas de força de vontade bruta — falhando sempre que o cansaço batesse.",
         "titulo_com": "O Impacto Real Alcançado",
-        "com": "A ciência dos micro-hábitos aliada a prompts de IA transforma esforço em trilhas neurais automáticas em apenas 21 dias."
+        "com": "A ciência dos micro-hábitos aliada a prompts de IA transforma esforço em trilhas neurais automáticas em apenas 21 dias.",
+        "titulo_sem_en": "The World Without This Discovery",
+        "sem_en": "Without understanding neuroplasticity and the 2-minute rule, we would rely solely on brute willpower — failing whenever fatigue hits.",
+        "titulo_com_en": "The Real Impact Achieved",
+        "com_en": "The science of micro-habits paired with AI prompts turns effort into automatic neural pathways in just 21 days."
       },
       "collector_card": {
         "nome": "Arquiteto da Mielina",
@@ -142,7 +179,14 @@
             "Bloqueio do córtex visual"
           ],
           "correta": 0,
-          "explicacao": "A mielina reveste os circuitos neurais repetidos, tornando a condução mais rápida e econômica."
+          "explicacao": "A mielina reveste os circuitos neurais repetidos, tornando a condução mais rápida e econômica.",
+          "pergunta_en": "Which biological process speeds up neural signals when we repeat a habit?",
+          "opcoes_en": [
+            "Axon myelination",
+            "Synaptic dehydration",
+            "Visual cortex blockade"
+          ],
+          "explicacao_en": "Myelin coats repeated neural circuits, making signal conduction faster and more energy-efficient."
         },
         {
           "pergunta": "Qual é a duração recomendada da microação no Loop Neuro-Algorítmico?",
@@ -152,7 +196,14 @@
             "3 horas sem pausa"
           ],
           "correta": 1,
-          "explicacao": "Microações de 2 minutos vencem a resistência inicial do cérebro e criam consistência."
+          "explicacao": "Microações de 2 minutos vencem a resistência inicial do cérebro e criam consistência.",
+          "pergunta_en": "What is the recommended duration of the micro-action in the Neuro-Algorithmic Loop?",
+          "opcoes_en": [
+            "60 intense minutes",
+            "Just 2 minutes",
+            "3 hours without a break"
+          ],
+          "explicacao_en": "2-minute micro-actions overcome initial brain resistance and build consistency."
         },
         {
           "pergunta": "Como a IA atua no protocolo de reprogramação de hábitos?",
@@ -162,9 +213,25 @@
             "Eliminando a necessidade de prática"
           ],
           "correta": 1,
-          "explicacao": "Prompts de IA ajudam a revisar vitórias diárias e calibrar o próximo micro-passo."
+          "explicacao": "Prompts de IA ajudam a revisar vitórias diárias e calibrar o próximo micro-passo.",
+          "pergunta_en": "How does AI act in the habit-rewiring protocol?",
+          "opcoes_en": [
+            "Replacing deep sleep",
+            "As a cognitive anchor and reflective copilot",
+            "Eliminating the need for practice"
+          ],
+          "explicacao_en": "AI prompts help review daily wins and calibrate the next micro-step."
         }
-      ]
+      ],
+      "titulo_en": "How Neuroplasticity & AI Rewire Habits in 21 Days",
+      "resumo_en": "Understand how the brain builds new neural pathways with daily micro-actions and how AI prompts can act as cognitive anchors.",
+      "tema_en": "Neuroscience",
+      "estilo_visual_en": "Neon Cyan & Gold",
+      "niveis_en": {
+        "iniciante": "Your brain works like a forest trail: the more you walk a positive habit, the easier the path becomes.",
+        "sabio": "Myelination of prefrontal circuits reduces the energy cost of willpower when we pair visual cues with micro-rewards.",
+        "mestre_positivo": "Integrate the Neuro-Algorithmic Loop: clear environmental cue + 2-minute micro-action + immediate clean dopamine log."
+      }
     },
     {
       "numero": 55,
@@ -196,13 +263,23 @@
           "2. Viés de Disponibilidade: não confunda memória recente com probabilidade real.",
           "3. Ancoragem Consciente: questione o primeiro número ou impressão recebida.",
           "4. Aversão à Perda: avalie ganhos e riscos com métricas objetivas."
+        ],
+        "pilares_en": [
+          "1. System 1 vs System 2: recognize when you are on autopilot.",
+          "2. Availability Bias: do not confuse recent memory with real probability.",
+          "3. Conscious Anchoring: question the first number or impression you receive.",
+          "4. Loss Aversion: evaluate gains and risks with objective metrics."
         ]
       },
       "counterfactual": {
         "titulo_sem": "O Mundo Sem Essa Descoberta",
         "sem": "Sem o mapeamento dos vieses cognitivos, decisões financeiras, médicas e pessoais seguiriam reféns do impulso emocional sem nenhum antídoto racional.",
         "titulo_com": "O Impacto Real Alcançado",
-        "com": "A teoria dos dois sistemas revolucionou a economia comportamental e hoje capacita prompts críticos de IA que evitam armadilhas mentais."
+        "com": "A teoria dos dois sistemas revolucionou a economia comportamental e hoje capacita prompts críticos de IA que evitam armadilhas mentais.",
+        "titulo_sem_en": "The World Without This Discovery",
+        "sem_en": "Without mapping cognitive biases, financial, medical, and personal decisions would remain hostage to emotional impulse with no rational antidote.",
+        "titulo_com_en": "The Real Impact Achieved",
+        "com_en": "Dual-system theory revolutionized behavioral economics and now powers critical AI prompts that prevent mental traps."
       },
       "collector_card": {
         "nome": "Guardião do Sistema 2",
@@ -221,7 +298,14 @@
             "Sistema Pré-Frontal Lento"
           ],
           "correta": 0,
-          "explicacao": "O Sistema 1 é rápido e automático; o Sistema 2 exige esforço analítico consciente."
+          "explicacao": "O Sistema 1 é rápido e automático; o Sistema 2 exige esforço analítico consciente.",
+          "pergunta_en": "Which mental system operates in a fast, intuitive, and automatic way?",
+          "opcoes_en": [
+            "System 1",
+            "System 2",
+            "Slow Prefrontal System"
+          ],
+          "explicacao_en": "System 1 is fast and automatic; System 2 requires conscious analytical effort."
         },
         {
           "pergunta": "Que tipo de prompt ajuda a ativar o Sistema 2 diante de uma decisão difícil?",
@@ -231,7 +315,14 @@
             "Prompt sem contexto"
           ],
           "correta": 0,
-          "explicacao": "Pedir contra-argumentos força a análise crítica e reduz pontos cegos."
+          "explicacao": "Pedir contra-argumentos força a análise crítica e reduz pontos cegos.",
+          "pergunta_en": "What type of prompt helps activate System 2 when facing a tough decision?",
+          "opcoes_en": [
+            "Devil's advocate prompt",
+            "1-word answer prompt",
+            "Context-free prompt"
+          ],
+          "explicacao_en": "Asking for counter-arguments forces critical analysis and reduces blind spots."
         },
         {
           "pergunta": "O que o viés de disponibilidade faz com nossa mente?",
@@ -241,9 +332,25 @@
             "Elimina o cansaço mental"
           ],
           "correta": 1,
-          "explicacao": "Eventos vívidos ou recentes parecem mais prováveis do que realmente são."
+          "explicacao": "Eventos vívidos ou recentes parecem mais prováveis do que realmente são.",
+          "pergunta_en": "What does availability bias do to our mind?",
+          "opcoes_en": [
+            "Improves long-term memory",
+            "Makes us judge risks by how easily we recall examples",
+            "Eliminates mental fatigue"
+          ],
+          "explicacao_en": "Vivid or recent events seem more probable than they actually are."
         }
-      ]
+      ],
+      "titulo_en": "Thinking, Fast and Slow: Avoiding Cognitive Biases with Critical Prompts",
+      "resumo_en": "Discover how to use Daniel Kahneman's System 1 and System 2 theory alongside AI assistants to make clearer decisions.",
+      "tema_en": "AI & Productivity",
+      "estilo_visual_en": "Quantum Gold",
+      "niveis_en": {
+        "iniciante": "We have two modes of thinking: autopilot (fast) and analytical mode (slow). AI helps activate analytical mode.",
+        "sabio": "Availability heuristics distort our perception of risk. Devil's advocate prompts force System 2 activation.",
+        "mestre_positivo": "Create a 3-question decision protocol before acting on emotional impulse, using AI as a Socratic mirror."
+      }
     },
     {
       "numero": 54,
@@ -275,13 +382,23 @@
           "2. Efeito Dominó: pequenas prioridades alinhadas derrubam metas gigantes.",
           "3. Bloqueio de Tempo: proteja seu bloco matinal de foco profundo.",
           "4. Dizer Não: proteja sua energia dizendo não ao urgente irrelevante."
+        ],
+        "pilares_en": [
+          "1. The Focusing Question: what one thing makes everything else easier?",
+          "2. Domino Effect: small aligned priorities knock down giant goals.",
+          "3. Time Blocking: protect your morning deep-focus block.",
+          "4. Saying No: protect your energy by saying no to irrelevant urgency."
         ]
       },
       "counterfactual": {
         "titulo_sem": "O Mundo Sem Essa Descoberta",
         "sem": "Presos na ilusão da multitarefa, gastaríamos horas apagando incêndios urgentes e terminaríamos o dia exaustos sem avançar no que realmente importa.",
         "titulo_com": "O Impacto Real Alcançado",
-        "com": "O princípio do Efeito Dominó ensina a proteger blocos de foco único, multiplicando resultados reais com menos estresse e mais serenidade."
+        "com": "O princípio do Efeito Dominó ensina a proteger blocos de foco único, multiplicando resultados reais com menos estresse e mais serenidade.",
+        "titulo_sem_en": "The World Without This Discovery",
+        "sem_en": "Trapped in the illusion of multitasking, we would spend hours putting out urgent fires and end the day exhausted without moving what truly matters.",
+        "titulo_com_en": "The Real Impact Achieved",
+        "com_en": "The Domino Effect principle teaches us to protect single-focus blocks, multiplying real results with less stress and more calm."
       },
       "collector_card": {
         "nome": "Mestre do Dominó",
@@ -300,7 +417,14 @@
             "Exatamente 5 segundos"
           ],
           "correta": 1,
-          "explicacao": "Alternar entre notificações e tarefas fragmenta a atenção por até 23 minutos."
+          "explicacao": "Alternar entre notificações e tarefas fragmenta a atenção por até 23 minutos.",
+          "pergunta_en": "How much residual attention time can be lost with each context switch?",
+          "opcoes_en": [
+            "About 2 minutes",
+            "Up to 23 minutes",
+            "Exactly 5 seconds"
+          ],
+          "explicacao_en": "Switching between notifications and tasks fragments attention for up to 23 minutes."
         },
         {
           "pergunta": "O que representa o Efeito Dominó Positivo?",
@@ -310,7 +434,14 @@
             "Checar e-mails a cada 15 minutos"
           ],
           "correta": 1,
-          "explicacao": "Uma única ação alavancada gera impacto em cadeia sobre todo o seu dia."
+          "explicacao": "Uma única ação alavancada gera impacto em cadeia sobre todo o seu dia.",
+          "pergunta_en": "What does the Positive Domino Effect represent?",
+          "opcoes_en": [
+            "Doing 10 average tasks at once",
+            "Completing the keystone task that simplifies all others",
+            "Checking email every 15 minutes"
+          ],
+          "explicacao_en": "A single high-leverage action creates a chain reaction across your entire day."
         },
         {
           "pergunta": "Qual é o melhor momento para proteger um bloco de foco único?",
@@ -320,9 +451,25 @@
             "Durante reuniões simultâneas"
           ],
           "correta": 0,
-          "explicacao": "Pela manhã a reserva cognitiva está mais alta e menos fragmentada."
+          "explicacao": "Pela manhã a reserva cognitiva está mais alta e menos fragmentada.",
+          "pergunta_en": "When is the best time to protect a single-focus block?",
+          "opcoes_en": [
+            "During the first productive minutes of the morning",
+            "Only after answering all social media",
+            "During simultaneous meetings"
+          ],
+          "explicacao_en": "In the morning, cognitive reserves are highest and least fragmented."
         }
-      ]
+      ],
+      "titulo_en": "The One Thing: Deep Focus Against Digital Overload",
+      "resumo_en": "How to eliminate notification noise and apply the One Thing rule to achieve serenity and real productivity.",
+      "tema_en": "Habits & Focus",
+      "estilo_visual_en": "Bio-Tech Emerald",
+      "niveis_en": {
+        "iniciante": "Doing everything at once tires the mind. Pick a single priority in the morning and protect your first 45 minutes.",
+        "sabio": "Context-switching costs up to 23 minutes of attention residue. Single-focus blocks preserve prefrontal glucose.",
+        "mestre_positivo": "Apply the Positive Domino Effect: identify the keystone task that, once completed, makes all others simpler or unnecessary."
+      }
     },
     {
       "numero": 53,
@@ -354,13 +501,23 @@
           "2. Jejum de Estímulos: pausas intencionais recalibram os receptores D2.",
           "3. Auto-vinculação: crie barreiras físicas entre você e o impulso digital.",
           "4. Honestidade Radical: observe seus gatilhos emocionais sem julgamento."
+        ],
+        "pilares_en": [
+          "1. Pleasure-Pain Balance: every artificial spike charges a price on homeostasis.",
+          "2. Stimulus Fasting: intentional pauses recalibrate D2 receptors.",
+          "3. Self-Binding: create physical barriers between you and digital impulse.",
+          "4. Radical Honesty: observe your emotional triggers without judgment."
         ]
       },
       "counterfactual": {
         "titulo_sem": "O Mundo Sem Essa Descoberta",
         "sem": "Sem entender a balança prazer-dor dos receptores D2, aceitaríamos a ansiedade e a apatia da rolagem infinita como algo inevitável da era digital.",
         "titulo_com": "O Impacto Real Alcançado",
-        "com": "A higiene da dopamina devolve às pessoas o controle da própria atenção, resgatando o prazer genuíno no silêncio, na leitura e nas relações reais."
+        "com": "A higiene da dopamina devolve às pessoas o controle da própria atenção, resgatando o prazer genuíno no silêncio, na leitura e nas relações reais.",
+        "titulo_sem_en": "The World Without This Discovery",
+        "sem_en": "Without understanding the pleasure-pain balance of D2 receptors, we would accept anxiety and apathy from infinite scrolling as inevitable.",
+        "titulo_com_en": "The Real Impact Achieved",
+        "com_en": "Dopamine hygiene gives people back control of their attention, restoring genuine joy in silence, reading, and real relationships."
       },
       "collector_card": {
         "nome": "Alquimista da Dopamina",
@@ -379,7 +536,14 @@
             "Duplicam a capacidade de leitura"
           ],
           "correta": 1,
-          "explicacao": "Excesso de picos artificiais reduz a resposta natural ao prazer cotidiano."
+          "explicacao": "Excesso de picos artificiais reduz a resposta natural ao prazer cotidiano.",
+          "pergunta_en": "What happens to D2 receptors under continuous supranormal digital stimuli?",
+          "opcoes_en": [
+            "They become more sensitive to silence",
+            "They desensitize, reducing intrinsic motivation",
+            "They double reading capacity"
+          ],
+          "explicacao_en": "Excess artificial spikes reduce natural response to everyday pleasure."
         },
         {
           "pergunta": "O que significa criar 'alto atrito' para distrações passivas?",
@@ -389,7 +553,14 @@
             "Instalar mais aplicativos de vídeo curto"
           ],
           "correta": 0,
-          "explicacao": "Pequenas barreiras físicas dão tempo para o córtex pré-frontal decidir."
+          "explicacao": "Pequenas barreiras físicas dão tempo para o córtex pré-frontal decidir.",
+          "pergunta_en": "What does creating \"high friction\" for passive distractions mean?",
+          "opcoes_en": [
+            "Keeping your phone far away or logged out to hinder automatic use",
+            "Turning screen brightness to maximum",
+            "Installing more short-video apps"
+          ],
+          "explicacao_en": "Small physical barriers give the prefrontal cortex time to decide."
         },
         {
           "pergunta": "Qual prática matinal simples ajuda a recalibrar sua energia?",
@@ -399,9 +570,25 @@
             "Abrir 12 abas de notícias ao acordar"
           ],
           "correta": 1,
-          "explicacao": "Luz natural regula o ciclo circadiano e evita picos precoces de dopamina artificial."
+          "explicacao": "Luz natural regula o ciclo circadiano e evita picos precoces de dopamina artificial.",
+          "pergunta_en": "Which simple morning practice helps recalibrate your energy?",
+          "opcoes_en": [
+            "Infinite scrolling for 30 minutes in bed",
+            "Swapping 15 minutes of screen time for natural sunlight",
+            "Opening 12 news tabs upon waking"
+          ],
+          "explicacao_en": "Natural light regulates the circadian cycle and avoids early artificial dopamine spikes."
         }
-      ]
+      ],
+      "titulo_en": "Dopamine Hygiene: Recharging the Mind Without Screens",
+      "resumo_en": "Practical strategies to balance your dopamine receptors and recover pleasure in everyday small wins.",
+      "tema_en": "Digital Well-Being",
+      "estilo_visual_en": "Neon Cyan",
+      "niveis_en": {
+        "iniciante": "Infinite scrolling gives quick pleasure spikes followed by fatigue. Swapping 15 minutes of screen time for sunlight renews your energy.",
+        "sabio": "Supranormal stimuli desensitize D2 receptors. Micro-fasts from stimulation restore intrinsic motivation.",
+        "mestre_positivo": "Build a low-friction environment for restorative habits and high-friction barriers for passive distractions."
+      }
     }
   ],
   "total_episodios": 59,

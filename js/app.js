@@ -17,6 +17,36 @@ function isEnLang() {
 function tr(pt, en) {
   return isEnLang() ? en : pt;
 }
+const THEME_EN_MAP = {
+  'Todos': 'All',
+  'Neurociência': 'Neuroscience',
+  'IA & Produtividade': 'AI & Productivity',
+  'Hábitos & Foco': 'Habits & Focus',
+  'Bem-Estar Digital': 'Digital Well-Being',
+  'Energia': 'Energy',
+  'Água': 'Water',
+  'Sustentabilidade': 'Sustainability'
+};
+function translateTheme(theme) {
+  if (!isEnLang()) return theme;
+  return THEME_EN_MAP[theme] || theme;
+}
+function getEpTitle(ep) {
+  if (isEnLang() && ep && ep.titulo_en) return ep.titulo_en;
+  return (ep && ep.titulo) || '';
+}
+function getEpResumo(ep) {
+  if (isEnLang() && ep && ep.resumo_en) return ep.resumo_en;
+  return (ep && ep.resumo) || '';
+}
+function getEpTema(ep) {
+  if (isEnLang() && ep && ep.tema_en) return ep.tema_en;
+  return translateTheme((ep && ep.tema) || '');
+}
+function getEpVisual(ep) {
+  if (isEnLang() && ep && ep.estilo_visual_en) return ep.estilo_visual_en;
+  return (ep && ep.estilo_visual) || '';
+}
 let portalSearchQuery = '';
 let librarySearchQuery = '';
 let ytPlayerInstance = null;
@@ -332,14 +362,15 @@ async function renderFeaturedEpisode(container, ep) {
       <div>
         <div class="ep-meta-row">
           <span class="badge badge-gold">${tr('🔥 Mais Recente', '🔥 Latest')} • EP #${numStr}</span>
-          <span class="badge">${escapeHtml(ep.tema)}</span>
-          <span class="badge badge-emerald">${escapeHtml(ep.estilo_visual)}</span>
+          <span class="badge">${escapeHtml(getEpTema(ep))}</span>
+          <span class="badge badge-emerald">${escapeHtml(getEpVisual(ep))}</span>
         </div>
         <h3 style="font-size: 1.45rem; line-height: 1.25; margin-bottom: 10px;">
-          ${escapeHtml(ep.titulo)}
+          ${escapeHtml(getEpTitle(ep))}
         </h3>
+        ${isEnLang() && ep.titulo_en ? `<div style="font-size: 0.78rem; color: var(--text-muted); margin-bottom: 8px;">Original (PT-BR): ${escapeHtml(ep.titulo)} • Video in Portuguese</div>` : ''}
         <p style="color: var(--text-muted); font-size: 0.95rem; margin-bottom: 16px;">
-          ${escapeHtml(ep.resumo || '')}
+          ${escapeHtml(getEpResumo(ep))}
         </p>
         <div class="card-actions-row">
           <button class="btn btn-sm" id="toggle-reader-btn">${tr('📖 Modo Leitor Sincronizado', '📖 Synced Reader Mode')}</button>
@@ -538,7 +569,7 @@ function renderThemeFilters(container, episodes) {
   container.innerHTML = themes
     .map(
       (t) =>
-        `<button class="filter-chip ${t === activeTheme ? 'active' : ''}" data-theme="${escapeHtml(t)}">${escapeHtml(t === 'Todos' ? tr('Todos', 'All') : t)}</button>`
+        `<button class="filter-chip ${t === activeTheme ? 'active' : ''}" data-theme="${escapeHtml(t)}">${escapeHtml(translateTheme(t))}</button>`
     )
     .join('');
 
@@ -578,14 +609,15 @@ function renderEpisodesGrid(container, episodes) {
           <div>
             <div class="ep-meta-row">
               <span class="badge badge-gold">EP #${numStr}</span>
-              <span class="badge">${escapeHtml(ep.tema)}</span>
+              <span class="badge">${escapeHtml(getEpTema(ep))}</span>
             </div>
-            <h3>${escapeHtml(ep.titulo)}</h3>
-            <p style="margin-top: 8px;">${escapeHtml(ep.resumo || '')}</p>
+            <h3>${escapeHtml(getEpTitle(ep))}</h3>
+            ${isEnLang() && ep.titulo_en ? `<div style="font-size: 0.74rem; color: var(--text-muted); margin-top: 4px;">PT: ${escapeHtml(ep.titulo)}</div>` : ''}
+            <p style="margin-top: 8px;">${escapeHtml(getEpResumo(ep))}</p>
           </div>
           <div>
             <div style="font-size: 0.78rem; color: var(--emerald); font-weight: 700; margin-bottom: 10px;">
-              🎨 ${escapeHtml(ep.estilo_visual)} • ⏱️ ${escapeHtml(ep.duracao || '')}
+              🎨 ${escapeHtml(getEpVisual(ep))} • ⏱️ ${escapeHtml(ep.duracao || '')}
             </div>
             <div class="card-actions-row" style="padding-top: 10px; border-top: 1px solid var(--border-subtle);">
               <button class="btn btn-sm" data-ep="${ep.numero}">${tr('3 Níveis & Quiz', '3 Levels & Quiz')}</button>
@@ -631,10 +663,10 @@ async function openEpisodeModal(ep) {
   unlockCardForEpisode(ep.numero, true);
 
   modal.classList.add('open');
-  body.innerHTML = '<p style="color: var(--cyan);">Carregando os 3 Níveis e Quiz do episódio...</p>';
+  body.innerHTML = `<p style="color: var(--cyan);">${tr('Carregando os 3 Níveis e Quiz do episódio...', 'Loading the 3 Levels and Episode Quiz...')}</p>`;
 
   const detailed = await fetchEpisodeDetail(ep);
-  const niveis = (detailed && detailed.niveis) || ep.niveis || {};
+  const niveis = (isEnLang() && detailed && detailed.niveis_en) || (isEnLang() && ep.niveis_en) || (detailed && detailed.niveis) || ep.niveis || {};
   const livro = (detailed && detailed.livro_apoio) || ep.livro_apoio || null;
   const numStr = String(ep.numero).padStart(3, '0');
   const trainUrl = (ep.ferramenta_treino && ep.ferramenta_treino.url) || 'jogos.html';
@@ -646,24 +678,24 @@ async function openEpisodeModal(ep) {
   body.innerHTML = `
     <div class="ep-meta-row">
       <span class="badge badge-gold">IA Explica #${numStr}</span>
-      <span class="badge">${escapeHtml(ep.tema)}</span>
-      <span class="badge badge-emerald">${escapeHtml(ep.estilo_visual)}</span>
+      <span class="badge">${escapeHtml(getEpTema(ep))}</span>
+      <span class="badge badge-emerald">${escapeHtml(getEpVisual(ep))}</span>
     </div>
-    <h2 style="font-size: 1.35rem; margin-bottom: 16px;">${escapeHtml(ep.titulo)}</h2>
+    <h2 style="font-size: 1.35rem; margin-bottom: 16px;">${escapeHtml(getEpTitle(ep))}</h2>
 
     <div class="level-box">
-      <h4 style="color: var(--cyan);">🌱 Nível 1 • Iniciante</h4>
-      <p>${escapeHtml(iniText || 'Resumo em preparação.')}</p>
+      <h4 style="color: var(--cyan);">${tr('🌱 Nível 1 • Iniciante', '🌱 Level 1 • Beginner')}</h4>
+      <p>${escapeHtml(iniText || tr('Resumo em preparação.', 'Summary in preparation.'))}</p>
     </div>
 
     <div class="level-box sabio">
-      <h4 style="color: var(--emerald);">🦉 Nível 2 • Sábio</h4>
-      <p>${escapeHtml(sabText || 'Resumo em preparação.')}</p>
+      <h4 style="color: var(--emerald);">${tr('🦉 Nível 2 • Sábio', '🦉 Level 2 • Sage')}</h4>
+      <p>${escapeHtml(sabText || tr('Resumo em preparação.', 'Summary in preparation.'))}</p>
     </div>
 
     <div class="level-box mestre">
-      <h4 style="color: var(--gold);">⚡ Nível 3 • Mestre Positivo</h4>
-      <p>${escapeHtml(mesText || 'Resumo em preparação.')}</p>
+      <h4 style="color: var(--gold);">${tr('⚡ Nível 3 • Mestre Positivo', '⚡ Level 3 • Positive Master')}</h4>
+      <p>${escapeHtml(mesText || tr('Resumo em preparação.', 'Summary in preparation.'))}</p>
     </div>
 
     ${buildCounterfactualHtml(ep, detailed, 'modal-cf')}
@@ -673,12 +705,12 @@ async function openEpisodeModal(ep) {
         ? `
       <div class="book-banner">
         <div>
-          <div style="font-size: 0.74rem; font-weight: 800; color: var(--gold); letter-spacing: 0.08em;">📚 LIVRO RECOMENDADO</div>
+          <div style="font-size: 0.74rem; font-weight: 800; color: var(--gold); letter-spacing: 0.08em;">${tr('📚 LIVRO RECOMENDADO', '📚 RECOMMENDED BOOK')}</div>
           <div style="font-weight: 800; font-size: 1.02rem; margin-top: 2px;">${escapeHtml(livro.titulo)}</div>
           <div style="font-size: 0.85rem; color: var(--text-muted);">${escapeHtml(livro.autor || '')}</div>
         </div>
         <a href="${escapeHtml(livro.url)}" target="_blank" rel="noopener" class="btn btn-gold btn-sm" data-track-book="${escapeHtml(livro.titulo)}" data-track-author="${escapeHtml(livro.autor || '')}" data-track-ep="${ep.numero}">
-          Ver na ${escapeHtml(livro.plataforma || 'Amazon')} ↗
+          ${tr('Ver na', 'View on')} ${escapeHtml(livro.plataforma || 'Amazon')} ↗
         </a>
       </div>
     `
@@ -686,8 +718,8 @@ async function openEpisodeModal(ep) {
     }
 
     <div class="card-actions-row" style="margin-top: 18px;">
-      <button class="btn btn-gold btn-sm" id="modal-pocket-btn">📱 Baixar Resumo de Bolso (1080x1920)</button>
-      <a href="${escapeHtml(trainUrl)}" class="btn btn-emerald btn-sm">🎮 Treinar essa habilidade agora</a>
+      <button class="btn btn-gold btn-sm" id="modal-pocket-btn">${tr('📱 Baixar Resumo de Bolso (1080x1920)', '📱 Download Pocket Summary (1080x1920)')}</button>
+      <a href="${escapeHtml(trainUrl)}" class="btn btn-emerald btn-sm">${tr('🎮 Treinar essa habilidade agora', '🎮 Practice this skill now')}</a>
       <a href="teleprompter.html?ep=${ep.numero}" class="btn btn-sm">🎙️ Teleprompter</a>
       <a href="https://www.youtube.com/watch?v=${encodeURIComponent(ep.youtube_video_id)}" target="_blank" rel="noopener" class="btn btn-ghost btn-sm">▶ YouTube</a>
     </div>
@@ -756,11 +788,18 @@ function renderQuizSection(container, ep, detailed) {
       <div class="quiz-questions-list">
         ${questions
           .map(
-            (q, qIdx) => `
+            (q, qIdx) => {
+              const qText = (isEnLang() && q.pergunta_en) ? q.pergunta_en : q.pergunta;
+              const qOpts = (isEnLang() && Array.isArray(q.opcoes_en))
+                ? q.opcoes_en
+                : (isEnLang() && Array.isArray(q.alternativas_en))
+                  ? q.alternativas_en
+                  : (Array.isArray(q.opcoes) ? q.opcoes : Array.isArray(q.alternativas) ? q.alternativas : []);
+              return `
           <div class="quiz-question-card" data-q="${qIdx}">
-            <div style="font-weight: 700; font-size: 0.94rem;">${qIdx + 1}. ${escapeHtml(q.pergunta)}</div>
+            <div style="font-weight: 700; font-size: 0.94rem;">${qIdx + 1}. ${escapeHtml(qText)}</div>
             <div class="quiz-options">
-              ${(Array.isArray(q.opcoes) ? q.opcoes : Array.isArray(q.alternativas) ? q.alternativas : [])
+              ${qOpts
                 .map(
                   (opt, oIdx) =>
                     `<button class="quiz-option" data-q="${qIdx}" data-opt="${oIdx}">${escapeHtml(opt)}</button>`
@@ -769,7 +808,8 @@ function renderQuizSection(container, ep, detailed) {
             </div>
             <div class="quiz-feedback" data-feedback="${qIdx}"></div>
           </div>
-        `
+        `;
+            }
           )
           .join('')}
       </div>
@@ -805,7 +845,8 @@ function renderQuizSection(container, ep, detailed) {
 
     const fb = qCard.querySelector(`[data-feedback="${qIdx}"]`);
     if (fb) {
-      fb.textContent = `${isRight ? tr('✅ Correto!', '✅ Correct!') : tr('💡 Quase!', '💡 Almost!')} ${qData.explicacao || ''}`;
+      const expText = (isEnLang() && qData.explicacao_en) ? qData.explicacao_en : (qData.explicacao || '');
+      fb.textContent = `${isRight ? tr('✅ Correto!', '✅ Correct!') : tr('💡 Quase!', '💡 Almost!')} ${expText}`;
       fb.style.color = isRight ? 'var(--emerald)' : 'var(--gold)';
     }
   }
@@ -1212,7 +1253,9 @@ function renderLibraryShelf(container, episodes) {
       const livro = ep.livro_apoio;
       const cat = getBookCategory(ep);
       const numStr = String(ep.numero).padStart(3, '0');
-      const pilares = Array.isArray(livro.pilares) ? livro.pilares : [];
+      const pilares = (isEnLang() && Array.isArray(livro.pilares_en) && livro.pilares_en.length)
+        ? livro.pilares_en
+        : (Array.isArray(livro.pilares) ? livro.pilares : []);
       const trainUrl = (ep.ferramenta_treino && ep.ferramenta_treino.url) || 'jogos.html';
 
       return `
@@ -1221,7 +1264,7 @@ function renderLibraryShelf(container, episodes) {
             <div class="ep-meta-row">
               <span class="badge badge-gold">EP #${numStr}</span>
               <span class="badge badge-emerald">${escapeHtml(translateBookCategory(cat))}</span>
-              <span class="badge">${escapeHtml(ep.tema)}</span>
+              <span class="badge">${escapeHtml(getEpTema(ep))}</span>
             </div>
             <h3 style="font-size: 1.2rem;">${escapeHtml(livro.titulo)}</h3>
             <div style="font-size: 0.88rem; color: var(--gold); font-weight: 700; margin-top: 2px;">
@@ -1883,22 +1926,32 @@ function initBookClubPoll() {
 function getCounterfactualData(ep, detailed) {
   const cf = (detailed && detailed.counterfactual) || ep.counterfactual;
   if (cf) {
-    const sem = cf.sem || cf.without_invention;
-    const com = cf.com || cf.with_invention;
+    const sem = isEnLang()
+      ? (cf.sem_en || cf.without_invention_en || cf.sem || cf.without_invention)
+      : (cf.sem || cf.without_invention);
+    const com = isEnLang()
+      ? (cf.com_en || cf.with_invention_en || cf.com || cf.with_invention)
+      : (cf.com || cf.with_invention);
     if (sem && com) {
       return {
-        titulo_sem: cf.titulo_sem || 'O Mundo Sem Essa Invenção',
+        titulo_sem: isEnLang() ? (cf.titulo_sem_en || 'The World Without This Invention') : (cf.titulo_sem || 'O Mundo Sem Essa Invenção'),
         sem,
-        titulo_com: cf.titulo_com || 'O Impacto Real Alcançado',
+        titulo_com: isEnLang() ? (cf.titulo_com_en || 'The Real Impact Achieved') : (cf.titulo_com || 'O Impacto Real Alcançado'),
         com
       };
     }
   }
   return {
-    titulo_sem: 'O Mundo Sem Essa Invenção',
-    sem: `Sem os princípios de ${ep.tema || 'neurociência aplicada'} deste episódio, dependeríamos apenas de tentativa e erro, com maior desgaste emocional e sobrecarga mental.`,
-    titulo_com: 'O Impacto Real Alcançado',
-    com: `Aplicando o protocolo prático do EP #${String(ep.numero).padStart(3, '0')}, transformamos conhecimento científico em microações diárias de alto impacto positivo.`
+    titulo_sem: tr('O Mundo Sem Essa Invenção', 'The World Without This Invention'),
+    sem: tr(
+      `Sem os princípios de ${ep.tema || 'neurociência aplicada'} deste episódio, dependeríamos apenas de tentativa e erro, com maior desgaste emocional e sobrecarga mental.`,
+      `Without the principles of ${getEpTema(ep) || 'applied neuroscience'} from this episode, we would rely only on trial and error, with greater emotional wear and mental overload.`
+    ),
+    titulo_com: tr('O Impacto Real Alcançado', 'The Real Impact Achieved'),
+    com: tr(
+      `Aplicando o protocolo prático do EP #${String(ep.numero).padStart(3, '0')}, transformamos conhecimento científico em microações diárias de alto impacto positivo.`,
+      `Applying the practical protocol from EP #${String(ep.numero).padStart(3, '0')}, we turn scientific knowledge into high-impact positive daily micro-actions.`
+    )
   };
 }
 
@@ -1908,34 +1961,34 @@ function buildCounterfactualHtml(ep, detailed, uid = 'cf') {
     <div class="counterfactual-card" data-cf-root="${uid}">
       <div class="counterfactual-header">
         <div>
-          <span class="badge">⚖️ CENÁRIO CONTRAFACTUAL</span>
-          <h4 style="font-size: 1.02rem; margin-top: 6px;">E Se Não Tivesse Acontecido?</h4>
+          <span class="badge">${tr('⚖️ CENÁRIO CONTRAFACTUAL', '⚖️ COUNTERFACTUAL SCENARIO')}</span>
+          <h4 style="font-size: 1.02rem; margin-top: 6px;">${tr('E Se Não Tivesse Acontecido?', 'What If It Had Never Happened?')}</h4>
         </div>
         <div class="counterfactual-toggle-btns">
-          <button type="button" class="cf-mode-btn" data-cf-btn="sem">🌪️ Mundo Sem</button>
-          <button type="button" class="cf-mode-btn active-emerald" data-cf-btn="com">🚀 Impacto Real</button>
+          <button type="button" class="cf-mode-btn" data-cf-btn="sem">${tr('🌪️ Mundo Sem', '🌪️ World Without')}</button>
+          <button type="button" class="cf-mode-btn active-emerald" data-cf-btn="com">${tr('🚀 Impacto Real', '🚀 Real Impact')}</button>
         </div>
       </div>
 
       <div class="counterfactual-stage">
         <div class="cf-panel cf-panel-coral" data-cf-panel="sem" style="display: none;">
           <div style="font-size: 0.78rem; font-weight: 800; color: #FDA4AF; letter-spacing: 0.06em; margin-bottom: 6px;">
-            🌪️ ${escapeHtml(cf.titulo_sem || 'O MUNDO SEM ESSA INVENÇÃO').toUpperCase()}
+            🌪️ ${escapeHtml(cf.titulo_sem || tr('O MUNDO SEM ESSA INVENÇÃO', 'THE WORLD WITHOUT THIS INVENTION')).toUpperCase()}
           </div>
           <p style="font-size: 0.92rem; color: var(--text-main); line-height: 1.55;">${escapeHtml(cf.sem)}</p>
         </div>
         <div class="cf-panel cf-panel-emerald" data-cf-panel="com">
           <div style="font-size: 0.78rem; font-weight: 800; color: var(--gold); letter-spacing: 0.06em; margin-bottom: 6px;">
-            🚀 ${escapeHtml(cf.titulo_com || 'O IMPACTO REAL ALCANÇADO').toUpperCase()}
+            🚀 ${escapeHtml(cf.titulo_com || tr('O IMPACTO REAL ALCANÇADO', 'THE REAL IMPACT ACHIEVED')).toUpperCase()}
           </div>
           <p style="font-size: 0.92rem; color: var(--text-main); line-height: 1.55;">${escapeHtml(cf.com)}</p>
         </div>
       </div>
 
       <div class="cf-slider-wrap">
-        <span style="font-size: 0.76rem; color: #FDA4AF; font-weight: 700;">Sem</span>
-        <input type="range" min="0" max="100" value="100" class="cf-range-slider" data-cf-slider aria-label="Alternar entre Mundo Sem e Impacto Real">
-        <span style="font-size: 0.76rem; color: var(--emerald); font-weight: 700;">Impacto</span>
+        <span style="font-size: 0.76rem; color: #FDA4AF; font-weight: 700;">${tr('Sem', 'Without')}</span>
+        <input type="range" min="0" max="100" value="100" class="cf-range-slider" data-cf-slider aria-label="${tr('Alternar entre Mundo Sem e Impacto Real', 'Toggle between World Without and Real Impact')}">
+        <span style="font-size: 0.76rem; color: var(--emerald); font-weight: 700;">${tr('Impacto', 'Impact')}</span>
       </div>
     </div>
   `;

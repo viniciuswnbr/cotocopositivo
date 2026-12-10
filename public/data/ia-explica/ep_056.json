@@ -36,13 +36,23 @@
       "2. Torne Atraente: associe o novo hábito a uma recompensa positiva.",
       "3. Torne Fácil: reduza o atrito com a regra dos 2 minutos.",
       "4. Torne Satisfatório: celebre pequenas vitórias para fixar o circuito."
+    ],
+    "pilares_en": [
+      "1. Make It Obvious: design clear visual triggers in your environment.",
+      "2. Make It Attractive: pair the new habit with a positive reward.",
+      "3. Make It Easy: lower friction with the 2-minute rule.",
+      "4. Make It Satisfying: celebrate small wins to lock in the circuit."
     ]
   },
   "counterfactual": {
     "titulo_sem": "O Mundo Sem Essa Descoberta",
     "sem": "Sem compreender a neuroplasticidade e a regra dos 2 minutos, milhões de pessoas continuariam presas ao mito da força de vontade infinita, abandonando metas na primeira semana por exaustão cognitiva.",
     "titulo_com": "O Impacto Real Alcançado",
-    "com": "Hoje sabemos que o cérebro adulto se molda por micro-repetições e mielinização: combinando gatilhos ambientais com feedback de IA, qualquer pessoa constrói rotinas saudáveis com 1% de esforço diário."
+    "com": "Hoje sabemos que o cérebro adulto se molda por micro-repetições e mielinização: combinando gatilhos ambientais com feedback de IA, qualquer pessoa constrói rotinas saudáveis com 1% de esforço diário.",
+    "titulo_sem_en": "The World Without This Discovery",
+    "sem_en": "Without understanding neuroplasticity and the 2-minute rule, we would rely solely on brute willpower — failing whenever fatigue hits.",
+    "titulo_com_en": "The Real Impact Achieved",
+    "com_en": "The science of micro-habits paired with AI prompts turns effort into automatic neural pathways in just 21 days."
   },
   "collector_card": {
     "nome": "Arquiteto da Mielina",
@@ -61,7 +71,14 @@
         "Bloqueio do córtex visual"
       ],
       "correta": 0,
-      "explicacao": "A mielina reveste os circuitos neurais repetidos, tornando a condução mais rápida e econômica."
+      "explicacao": "A mielina reveste os circuitos neurais repetidos, tornando a condução mais rápida e econômica.",
+      "pergunta_en": "Which biological process speeds up neural signals when we repeat a habit?",
+      "opcoes_en": [
+        "Axon myelination",
+        "Synaptic dehydration",
+        "Visual cortex blockade"
+      ],
+      "explicacao_en": "Myelin coats repeated neural circuits, making signal conduction faster and more energy-efficient."
     },
     {
       "pergunta": "Qual é a duração recomendada da microação no Loop Neuro-Algorítmico?",
@@ -71,7 +88,14 @@
         "3 horas sem pausa"
       ],
       "correta": 1,
-      "explicacao": "Microações de 2 minutos vencem a resistência inicial do cérebro e criam consistência."
+      "explicacao": "Microações de 2 minutos vencem a resistência inicial do cérebro e criam consistência.",
+      "pergunta_en": "What is the recommended duration of the micro-action in the Neuro-Algorithmic Loop?",
+      "opcoes_en": [
+        "60 intense minutes",
+        "Just 2 minutes",
+        "3 hours without a break"
+      ],
+      "explicacao_en": "2-minute micro-actions overcome initial brain resistance and build consistency."
     },
     {
       "pergunta": "Como a IA atua no protocolo de reprogramação de hábitos?",
@@ -81,7 +105,14 @@
         "Eliminando a necessidade de prática"
       ],
       "correta": 1,
-      "explicacao": "Prompts de IA ajudam a revisar vitórias diárias e calibrar o próximo micro-passo."
+      "explicacao": "Prompts de IA ajudam a revisar vitórias diárias e calibrar o próximo micro-passo.",
+      "pergunta_en": "How does AI act in the habit-rewiring protocol?",
+      "opcoes_en": [
+        "Replacing deep sleep",
+        "As a cognitive anchor and reflective copilot",
+        "Eliminating the need for practice"
+      ],
+      "explicacao_en": "AI prompts help review daily wins and calibrate the next micro-step."
     }
   ],
   "roteiro_teleprompter": [
@@ -110,5 +141,14 @@
       "tempo_seg": 180,
       "fala": "Para aprofundar esse método, o livro recomendado de hoje é Hábitos Atômicos, de James Clear — o link oficial está logo aqui na vitrine do portal. Se este episódio trouxe clareza para o seu dia, inscreva-se no canal @cotocopositivo e até o próximo IA Explica!"
     }
-  ]
+  ],
+  "titulo_en": "How Neuroplasticity & AI Rewire Habits in 21 Days",
+  "resumo_en": "Understand how the brain builds new neural pathways with daily micro-actions and how AI prompts can act as cognitive anchors.",
+  "tema_en": "Neuroscience",
+  "estilo_visual_en": "Neon Cyan & Gold",
+  "niveis_en": {
+    "iniciante": "Your brain works like a forest trail: the more you walk a positive habit, the easier the path becomes.",
+    "sabio": "Myelination of prefrontal circuits reduces the energy cost of willpower when we pair visual cues with micro-rewards.",
+    "mestre_positivo": "Integrate the Neuro-Algorithmic Loop: clear environmental cue + 2-minute micro-action + immediate clean dopamine log."
+  }
 }
