@@ -90,11 +90,11 @@
     },
     {
       "source": "/episodio",
-      "destination": "/views/episodio.html"
+      "destination": "/views/episodio"
     },
     {
       "source": "/episodio.html",
-      "destination": "/views/episodio.html"
+      "destination": "/views/episodio"
     },
     {
       "source": "/reflexao/:id",
