@@ -11,9 +11,10 @@ function escapeHtml(str) {
 }
 
 module.exports = (req, res) => {
-  const epParam = (req.query && req.query.ep) || '56';
-  const epNum = parseInt(String(epParam), 10) || 56;
-  const numStr = String(epNum).padStart(3, '0');
+  const rawEpParam = req.query && req.query.ep;
+  const hasExplicitEp = rawEpParam !== undefined && String(rawEpParam).trim() !== '';
+  const epNum = hasExplicitEp ? parseInt(String(rawEpParam), 10) : 63;
+  const numStr = Number.isFinite(epNum) ? String(epNum).padStart(3, '0') : '063';
 
   let episode = null;
   try {
@@ -21,7 +22,9 @@ module.exports = (req, res) => {
     const raw = fs.readFileSync(indexPath, 'utf8');
     const data = JSON.parse(raw);
     const list = Array.isArray(data.episodios) ? data.episodios : [];
-    episode = list.find((e) => Number(e.numero) === epNum) || list[0] || null;
+    episode = hasExplicitEp
+      ? (Number.isFinite(epNum) ? list.find((e) => Number(e.numero) === epNum) || null : null)
+      : (list[0] || null);
   } catch (_) {
     episode = null;
   }
@@ -33,8 +36,8 @@ module.exports = (req, res) => {
   const description = episode && episode.resumo
     ? episode.resumo
     : 'Neurociência, IA e positividade prática em 3 níveis + quiz interativo no portal @cotocopositivo.';
-  const imageUrl = `${baseUrl}/assets/thumbs/ep_${numStr}.webp`;
-  const canonicalUrl = `${baseUrl}/episodio.html?ep=${numStr}`;
+  const imageUrl = `${baseUrl}/public/brand/series/thumb-ia-explica-v3.jpg`;
+  const canonicalUrl = `${baseUrl}/episodio?ep=${numStr}`;
 
   res.setHeader('Content-Type', 'text/html; charset=utf-8');
   res.setHeader('Cache-Control', 'public, max-age=300, s-maxage=600');
@@ -58,10 +61,10 @@ module.exports = (req, res) => {
   <meta name="twitter:image" content="${escapeHtml(imageUrl)}">
   <meta http-equiv="refresh" content="0;url=/episodio.html?ep=${escapeHtml(numStr)}">
 </head>
-<body style="background:#0A0E17;color:#F8FAFC;font-family:system-ui,sans-serif;padding:32px;text-align:center;">
+<body style="background:#06121A;color:#FFFFFF;font-family:system-ui,sans-serif;padding:32px;text-align:center;">
   <h1>${escapeHtml(title)}</h1>
   <p>${escapeHtml(description)}</p>
-  <p><a href="/episodio.html?ep=${escapeHtml(numStr)}" style="color:#00F0FF;">Abrir episódio no portal @cotocopositivo</a></p>
+  <p><a href="/episodio.html?ep=${escapeHtml(numStr)}" style="color:#7FE3E0;">Abrir episódio no portal @cotocopositivo</a></p>
 </body>
 </html>`);
 };

@@ -61,11 +61,14 @@ module.exports = (req, res) => {
     canonicalUrl = `${BASE_URL}/wrapped`;
     redirectUrl = '/wrapped';
   } else {
-    const rawId = String(query.id || query.ep || '56').replace(/\D/g, '');
-    const epNum = parseInt(rawId, 10) || 56;
-    const numStr = String(epNum).padStart(3, '0');
+    const rawId = String(query.id || query.ep || '').replace(/\D/g, '');
+    const hasExplicitId = rawId !== '';
+    const epNum = hasExplicitId ? parseInt(rawId, 10) : 63;
+    const numStr = Number.isFinite(epNum) ? String(epNum).padStart(3, '0') : '063';
     const list = loadEpisodes();
-    const episode = list.find((e) => Number(e.numero) === epNum) || list[0] || null;
+    const episode = hasExplicitId
+      ? (Number.isFinite(epNum) ? list.find((e) => Number(e.numero) === epNum) || null : null)
+      : (list[0] || null);
 
     if (episode) {
       title = `Reflexão #${numStr}: ${episode.titulo} — @cotocopositivo`;
@@ -77,7 +80,9 @@ module.exports = (req, res) => {
       title = `Reflexão #${numStr} — @cotocopositivo`;
     }
 
-    imageUrl = `${BASE_URL}/assets/thumbs/ep_${numStr}.webp`;
+    imageUrl = type === 'ia-explica'
+      ? `${BASE_URL}/public/brand/series/thumb-ia-explica-v3.jpg`
+      : `${BASE_URL}/public/brand/series/thumb-reflexoes-v3.jpg`;
     canonicalUrl = `${BASE_URL}/reflexao/${numStr}`;
     redirectUrl = `/episodio.html?ep=${numStr}`;
   }
@@ -105,10 +110,10 @@ module.exports = (req, res) => {
   <meta name="twitter:image" content="${escapeHtml(imageUrl)}">
   <meta http-equiv="refresh" content="0;url=${escapeHtml(redirectUrl)}">
 </head>
-<body style="background:#FFFFFF;color:#082F49;font-family:Inter,system-ui,sans-serif;padding:32px;text-align:center;">
+<body style="background:#06121A;color:#FFFFFF;font-family:Inter,system-ui,sans-serif;padding:32px;text-align:center;">
   <h1>${escapeHtml(title)}</h1>
   <p>${escapeHtml(description)}</p>
-  <p><a href="${escapeHtml(redirectUrl)}" style="color:#0284C7;font-weight:700;">Abrir no @cotocopositivo</a></p>
+  <p><a href="${escapeHtml(redirectUrl)}" style="color:#7FE3E0;font-weight:700;">Abrir no @cotocopositivo</a></p>
 </body>
 </html>`);
 };

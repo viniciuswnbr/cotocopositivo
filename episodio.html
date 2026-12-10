@@ -9,7 +9,7 @@
   <meta property="og:site_name" content="CotocoPositivo">
   <meta property="og:title" id="og-title" content="IA Explica — @cotocopositivo">
   <meta property="og:description" id="og-description" content="Neurociência, IA e positividade prática em 3 níveis.">
-  <meta property="og:image" id="og-image" content="https://cotocopositivo.vercel.app/public/brand/og-default.jpg">
+  <meta property="og:image" id="og-image" content="https://cotocopositivo.vercel.app/public/brand/series/thumb-ia-explica-v3.jpg">
   <meta property="og:url" id="og-url" content="https://cotocopositivo.vercel.app/episodio.html">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="theme-color" content="#06121A">
@@ -105,16 +105,41 @@
       if (!shell) return;
 
       const params = new URLSearchParams(window.location.search);
-      const epNum = parseInt(params.get('ep') || '56', 10) || 56;
+      const rawEpParam = params.get('ep');
+      const hasExplicitEp = rawEpParam !== null && rawEpParam.trim() !== '';
+      const epNum = hasExplicitEp ? parseInt(rawEpParam, 10) : null;
 
       try {
-        const res = await fetch('public/data/ia-explica/index.json');
+        const res = await fetch('/public/data/ia-explica/index.json');
         const data = await res.json();
         const list = Array.isArray(data.episodios) ? data.episodios : [];
         episodesCache = list;
-        const ep = list.find((e) => Number(e.numero) === epNum) || list[0];
+        const ep = hasExplicitEp
+          ? (Number.isFinite(epNum) ? list.find((e) => Number(e.numero) === epNum) : null)
+          : (getFeaturedEpisode(list) || list[0]);
         if (!ep) {
-          shell.innerHTML = '<p class="section-subtitle">Episódio não encontrado.</p>';
+          const reqLabel = hasExplicitEp ? ` #${escapeHtml(String(rawEpParam).replace(/^#/, ''))}` : '';
+          const availableLinks = list
+            .map((item) => {
+              const n = String(item.numero).padStart(3, '0');
+              return `<a href="/episodio?ep=${n}" class="btn btn-ghost btn-sm">#${n} — ${escapeHtml(item.titulo)}</a>`;
+            })
+            .join('');
+          document.title = `Episódio${reqLabel} não encontrado — @cotocopositivo`;
+          shell.innerHTML = `
+            <span class="badge badge-gold">IA EXPLICA • ACERVO CURADO</span>
+            <h1 class="section-title" style="margin-top:10px;">Episódio${reqLabel} não está no acervo do portal</h1>
+            <p class="section-subtitle" style="margin-bottom:16px;">
+              O portal reúne os 8 episódios curados da série IA Explica. Os demais episódios e séries (como Reflexões e Mantras) estão no YouTube e Spotify.
+            </p>
+            <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:18px;">
+              ${availableLinks}
+            </div>
+            <div style="display:flex;gap:10px;flex-wrap:wrap;">
+              <a href="/" class="btn btn-sm">← Voltar ao Início</a>
+              <a href="https://www.youtube.com/@cotocopositivo" target="_blank" rel="noopener" class="btn btn-ghost btn-sm">▶ Canal @cotocopositivo no YouTube ↗</a>
+            </div>
+          `;
           return;
         }
 
