@@ -396,8 +396,8 @@ async function renderFeaturedEpisode(container, ep) {
           <span class="badge badge-emerald">${escapeHtml(getEpVisual(ep))}</span>
         </div>
         <div class="ep-author-badge">
-          <img src="/public/brand/foto-perfil-1080x1080.jpg" alt="Shev — @cotocopositivo" class="ep-author-avatar" width="32" height="32">
-          <span>@cotocopositivo</span>
+          <img src="/public/brand/foto-perfil-v3-final.jpg" alt="Shev — @cotocopositivo" class="ep-author-avatar" width="32" height="32" onerror="this.onerror=null;this.src='/public/brand/foto-perfil-1080x1080.jpg';">
+          <span class="wordmark-v3">@cotocopositivo</span>
         </div>
         <h3 style="font-size: 1.45rem; line-height: 1.25; margin-bottom: 10px;">
           ${escapeHtml(getEpTitle(ep))}
@@ -646,8 +646,8 @@ function renderEpisodesGrid(container, episodes) {
               <span class="badge">${escapeHtml(getEpTema(ep))}</span>
             </div>
             <div class="ep-author-badge">
-              <img src="/public/brand/foto-perfil-1080x1080.jpg" alt="Shev — @cotocopositivo" class="ep-author-avatar" width="32" height="32">
-              <span>@cotocopositivo</span>
+              <img src="/public/brand/foto-perfil-v3-final.jpg" alt="Shev — @cotocopositivo" class="ep-author-avatar" width="32" height="32" onerror="this.onerror=null;this.src='/public/brand/foto-perfil-1080x1080.jpg';">
+              <span class="wordmark-v3">@cotocopositivo</span>
             </div>
             <h3>${escapeHtml(getEpTitle(ep))}</h3>
             ${isEnLang() && ep.titulo_en ? `<div style="font-size: 0.74rem; color: var(--text-muted); margin-top: 4px;">PT: ${escapeHtml(ep.titulo)}</div>` : ''}

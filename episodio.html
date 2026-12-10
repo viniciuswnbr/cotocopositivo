@@ -121,7 +121,7 @@
         const numStr = String(ep.numero).padStart(3, '0');
         const ogTitle = `IA Explica #${numStr}: ${ep.titulo} — @cotocopositivo`;
         const ogDesc = ep.resumo || 'Neurociência e IA em 3 níveis práticos.';
-        const ogImg = `${window.location.origin}/assets/thumbs/ep_${numStr}.webp`;
+        const ogImg = `${window.location.origin}/public/brand/series/thumb-ia-explica-v3.jpg`;
 
         document.title = ogTitle;
         document.getElementById('og-title')?.setAttribute('content', ogTitle);
@@ -157,7 +157,9 @@
               loading="lazy"
               allowfullscreen>
             </iframe>
-          </div>` : ''}
+          </div>` : `<div style="margin-bottom:22px;">
+            <img src="/public/brand/series/thumb-ia-explica-v3.jpg" alt="IA Explica #${numStr} — @cotocopositivo" class="ia-explica-cover-img" onerror="this.onerror=null;this.src='/public/brand/foto-perfil-1080x1080.jpg';">
+          </div>`}
 
           <div class="level-box">
             <h4 style="color: var(--cyan);">🌱 Nível 1 • Iniciante</h4>

@@ -19,7 +19,16 @@
       appleTouchIcon: '/public/brand/apple-touch-icon.png',
       icon192: '/public/brand/icon-192.png',
       icon512: '/public/brand/icon-512.png',
-      mascot: '/assets/icons/icon-mascot.svg'
+      mascot: '/assets/icons/icon-mascot.svg',
+      mascotV3: '/public/brand/mascote-oficial-v3.jpg',
+      avatarV3: '/public/brand/foto-perfil-v3-final.jpg',
+      verticalV3: '/public/brand/instagram-vertical-v3.jpg',
+      series: {
+        iaExplicaThumb: '/public/brand/series/thumb-ia-explica-v3.jpg',
+        reflexoesThumb: '/public/brand/series/thumb-reflexoes-v3.jpg',
+        mantrasThumb: '/public/brand/series/thumb-mantras-v3.jpg',
+        videoBg: '/public/brand/series/fundo-videos-v3.jpg'
+      }
     },
 
     palette: {
