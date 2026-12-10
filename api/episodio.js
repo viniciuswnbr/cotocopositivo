@@ -30,13 +30,20 @@ module.exports = (req, res) => {
   }
 
   const baseUrl = 'https://cotocopositivo.vercel.app';
-  const title = episode
+  const isIaExplica = Boolean(episode);
+  const title = isIaExplica
     ? `IA Explica #${numStr}: ${episode.titulo} — @cotocopositivo`
-    : `IA Explica #${numStr} — @cotocopositivo`;
-  const description = episode && episode.resumo
+    : `Reflexão #${numStr} — @cotocopositivo`;
+  const description = isIaExplica && episode.resumo
     ? episode.resumo
-    : 'Neurociência, IA e positividade prática em 3 níveis + quiz interativo no portal @cotocopositivo.';
-  const imageUrl = `${baseUrl}/public/brand/series/thumb-ia-explica-v3.jpg`;
+    : isIaExplica
+      ? 'Neurociência, IA e positividade prática em 3 níveis + quiz interativo no portal @cotocopositivo.'
+      : 'Reflexão diária de neurociência aplicada e positividade prática — @cotocopositivo.';
+  const imageUrl = isIaExplica
+    ? `${baseUrl}/public/brand/series/thumb-ia-explica-v3.jpg`
+    : `${baseUrl}/public/brand/series/thumb-reflexoes-v3.jpg`;
+  const imageWidth = 1280;
+  const imageHeight = 720;
   const canonicalUrl = `${baseUrl}/episodio?ep=${numStr}`;
 
   res.setHeader('Content-Type', 'text/html; charset=utf-8');
@@ -52,8 +59,8 @@ module.exports = (req, res) => {
   <meta property="og:title" content="${escapeHtml(title)}">
   <meta property="og:description" content="${escapeHtml(description)}">
   <meta property="og:image" content="${escapeHtml(imageUrl)}">
-  <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="630">
+  <meta property="og:image:width" content="${imageWidth}">
+  <meta property="og:image:height" content="${imageHeight}">
   <meta property="og:url" content="${escapeHtml(canonicalUrl)}">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="${escapeHtml(title)}">

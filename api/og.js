@@ -27,11 +27,14 @@ function loadEpisodes() {
 
 module.exports = (req, res) => {
   const query = req.query || {};
+  const hasExplicitType = query.type !== undefined && String(query.type).trim() !== '';
   const type = String(query.type || 'reflexao').toLowerCase();
 
   let title = '@cotocopositivo — Neurociência, IA & Positividade Prática';
   let description = 'Ferramentas práticas de clareza mental, hábitos e reflexões do ecossistema @cotocopositivo.';
   let imageUrl = `${BASE_URL}/public/brand/og-default.jpg`;
+  let imageWidth = 1200;
+  let imageHeight = 630;
   let canonicalUrl = `${BASE_URL}/`;
   let redirectUrl = '/';
 
@@ -70,20 +73,25 @@ module.exports = (req, res) => {
       ? (Number.isFinite(epNum) ? list.find((e) => Number(e.numero) === epNum) || null : null)
       : (list[0] || null);
 
+    const isIaExplica = type === 'ia-explica' || (!hasExplicitType && Boolean(episode));
+    const seriesLabel = isIaExplica ? 'IA Explica' : 'Reflexão';
+
     if (episode) {
-      title = `Reflexão #${numStr}: ${episode.titulo} — @cotocopositivo`;
+      title = `${seriesLabel} #${numStr}: ${episode.titulo} — @cotocopositivo`;
       description =
         episode.resumo ||
         (episode.niveis && episode.niveis.iniciante) ||
         description;
     } else {
-      title = `Reflexão #${numStr} — @cotocopositivo`;
+      title = `${seriesLabel} #${numStr} — @cotocopositivo`;
     }
 
-    imageUrl = type === 'ia-explica'
+    imageUrl = isIaExplica
       ? `${BASE_URL}/public/brand/series/thumb-ia-explica-v3.jpg`
       : `${BASE_URL}/public/brand/series/thumb-reflexoes-v3.jpg`;
-    canonicalUrl = `${BASE_URL}/reflexao/${numStr}`;
+    imageWidth = 1280;
+    imageHeight = 720;
+    canonicalUrl = isIaExplica ? `${BASE_URL}/episodio?ep=${numStr}` : `${BASE_URL}/reflexao/${numStr}`;
     redirectUrl = `/episodio.html?ep=${numStr}`;
   }
 
@@ -101,8 +109,8 @@ module.exports = (req, res) => {
   <meta property="og:title" content="${escapeHtml(title)}">
   <meta property="og:description" content="${escapeHtml(description)}">
   <meta property="og:image" content="${escapeHtml(imageUrl)}">
-  <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="630">
+  <meta property="og:image:width" content="${imageWidth}">
+  <meta property="og:image:height" content="${imageHeight}">
   <meta property="og:url" content="${escapeHtml(canonicalUrl)}">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="${escapeHtml(title)}">
