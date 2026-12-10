@@ -25,6 +25,48 @@
       checkoutUrl: HOTMART_ALFABETO_URL,
       landingUrl: '/alfabeto-da-gratidao',
       accessUrl: '/alfabeto-da-gratidao/acesso'
+    },
+    'kit-ebook-express': {
+      code: 'kit-ebook-express',
+      name: 'Kit E-book + Planner Express',
+      priceBrl: 47,
+      checkoutUrl: 'https://pay.hotmart.com/B108890329U',
+      landingUrl: '/ofertas#kits-digitais'
+    },
+    'planner-express': {
+      code: 'planner-express',
+      name: 'Planner Digital Imprimível Express',
+      priceBrl: 47,
+      checkoutUrl: 'https://pay.hotmart.com/V108890450X',
+      landingUrl: '/ofertas#kits-digitais'
+    },
+    'desafio-habitos-express': {
+      code: 'desafio-habitos-express',
+      name: 'Desafio de Hábitos 21/30 Dias Express',
+      priceBrl: 47,
+      checkoutUrl: 'https://pay.hotmart.com/J108890489L',
+      landingUrl: '/ofertas#kits-digitais'
+    },
+    'tracker-habitos-express': {
+      code: 'tracker-habitos-express',
+      name: 'Tracker de Hábitos e Humor Express',
+      priceBrl: 47,
+      checkoutUrl: 'https://pay.hotmart.com/D108890530T',
+      landingUrl: '/ofertas#kits-digitais'
+    },
+    'diario-sono-express': {
+      code: 'diario-sono-express',
+      name: 'Diário de Sono e Ansiedade Express',
+      priceBrl: 47,
+      checkoutUrl: 'https://pay.hotmart.com/D108890702G',
+      landingUrl: '/ofertas#kits-digitais'
+    },
+    'meditacao-express': {
+      code: 'meditacao-express',
+      name: 'Pack de Meditações Guiadas Express (Somente PDF)',
+      priceBrl: 67,
+      checkoutUrl: 'https://pay.hotmart.com/X108890886W',
+      landingUrl: '/ofertas#kits-digitais'
     }
   };
 

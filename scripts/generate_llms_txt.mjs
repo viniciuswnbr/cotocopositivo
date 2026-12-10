@@ -62,6 +62,60 @@ const PRODUCTS = [
       '26 cards completos de A a Z bilíngues (PT | EN) com insight de 15s, comando prático de 2min e salvamento automático',
       'Gerador de Caderno PDF A4 limpo em 1 clique (@media print) + opção de cartão de presente 1080x1080'
     ]
+  },
+  {
+    name: 'Kit E-book + Planner Express',
+    code: 'kit-ebook-express',
+    price: 'R$ 47,00 (Pagamento único)',
+    url: 'https://pay.hotmart.com/B108890329U',
+    audience: 'Pessoas que buscam um guia prático em PDF acompanhado de planner de aplicação diária.',
+    problem: 'Dificuldade em tirar ideias do papel por falta de plano diário simples.',
+    highlights: ['E-book direto ao ponto em PDF', 'Planner de aplicação em PDF pronto para imprimir', 'Entrega imediata via Hotmart']
+  },
+  {
+    name: 'Planner Digital Imprimível Express',
+    code: 'planner-express',
+    price: 'R$ 47,00 (Pagamento único)',
+    url: 'https://pay.hotmart.com/V108890450X',
+    audience: 'Quem prefere organizar a semana no papel A4 ou tablet sem distrações.',
+    problem: 'Agenda bagunçada e excesso de tarefas sem priorização.',
+    highlights: ['Visão diária, semanal e mensal em PDF A4 limpo', 'Blocos de prioridades e revisão', 'Entrega imediata via Hotmart']
+  },
+  {
+    name: 'Desafio de Hábitos 21/30 Dias Express',
+    code: 'desafio-habitos-express',
+    price: 'R$ 47,00 (Pagamento único)',
+    url: 'https://pay.hotmart.com/J108890489L',
+    audience: 'Pessoas que querem construir novos hábitos em ciclos de 21 e 30 dias.',
+    problem: 'Falta de constância ao tentar mudar hábitos sem acompanhamento visual.',
+    highlights: ['Quadros de 21 e 30 dias em PDF', 'Checklist diário imprimível', 'Entrega imediata via Hotmart']
+  },
+  {
+    name: 'Tracker de Hábitos e Humor Express',
+    code: 'tracker-habitos-express',
+    price: 'R$ 47,00 (Pagamento único)',
+    url: 'https://pay.hotmart.com/D108890530T',
+    audience: 'Quem deseja mapear energia, humor, sono e hábitos em um mapa mensal.',
+    problem: 'Dificuldade em perceber padrões entre rotina diária e bem-estar emocional.',
+    highlights: ['Mapa mensal de hábitos + escala de humor e energia em PDF A4', 'Guia de preenchimento rápido', 'Entrega imediata via Hotmart']
+  },
+  {
+    name: 'Diário de Sono e Ansiedade Express',
+    code: 'diario-sono-express',
+    price: 'R$ 47,00 (Pagamento único)',
+    url: 'https://pay.hotmart.com/D108890702G',
+    audience: 'Pessoas com mente acelerada à noite que querem melhorar a higiene do sono.',
+    problem: 'Noites agitadas e falta de registro dos gatilhos do dia.',
+    highlights: ['Diário noturno e matinal em PDF', 'Guia prático de higiene do sono e respiração', 'Entrega imediata via Hotmart']
+  },
+  {
+    name: 'Pack de Meditações Guiadas Express',
+    code: 'meditacao-express',
+    price: 'R$ 67,00 (Pagamento único)',
+    url: 'https://pay.hotmart.com/X108890886W',
+    audience: 'Quem busca roteiros curtos de foco, respiração e relaxamento para ler e praticar.',
+    problem: 'Agitação mental durante o dia e dificuldade de desacelerar.',
+    highlights: ['7 roteiros completos em PDF (somente PDF, sem áudio)', 'Práticas de 5 a 12 min para Manhã, Pausa e Noite', 'Entrega imediata via Hotmart']
   }
 ];
 

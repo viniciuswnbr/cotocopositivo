@@ -44,6 +44,66 @@
   - 26 cards completos de A a Z bilíngues (PT | EN) com insight de 15s, comando prático de 2min e salvamento automático
   - Gerador de Caderno PDF A4 limpo em 1 clique (@media print) + opção de cartão de presente 1080x1080
 
+### Kit E-book + Planner Express (`kit-ebook-express`)
+- **Preço:** R$ 47,00 (Pagamento único)
+- **URL:** https://pay.hotmart.com/B108890329U
+- **Público-alvo:** Pessoas que buscam um guia prático em PDF acompanhado de planner de aplicação diária.
+- **Problema que resolve:** Dificuldade em tirar ideias do papel por falta de plano diário simples.
+- **Diferenciais:**
+  - E-book direto ao ponto em PDF
+  - Planner de aplicação em PDF pronto para imprimir
+  - Entrega imediata via Hotmart
+
+### Planner Digital Imprimível Express (`planner-express`)
+- **Preço:** R$ 47,00 (Pagamento único)
+- **URL:** https://pay.hotmart.com/V108890450X
+- **Público-alvo:** Quem prefere organizar a semana no papel A4 ou tablet sem distrações.
+- **Problema que resolve:** Agenda bagunçada e excesso de tarefas sem priorização.
+- **Diferenciais:**
+  - Visão diária, semanal e mensal em PDF A4 limpo
+  - Blocos de prioridades e revisão
+  - Entrega imediata via Hotmart
+
+### Desafio de Hábitos 21/30 Dias Express (`desafio-habitos-express`)
+- **Preço:** R$ 47,00 (Pagamento único)
+- **URL:** https://pay.hotmart.com/J108890489L
+- **Público-alvo:** Pessoas que querem construir novos hábitos em ciclos de 21 e 30 dias.
+- **Problema que resolve:** Falta de constância ao tentar mudar hábitos sem acompanhamento visual.
+- **Diferenciais:**
+  - Quadros de 21 e 30 dias em PDF
+  - Checklist diário imprimível
+  - Entrega imediata via Hotmart
+
+### Tracker de Hábitos e Humor Express (`tracker-habitos-express`)
+- **Preço:** R$ 47,00 (Pagamento único)
+- **URL:** https://pay.hotmart.com/D108890530T
+- **Público-alvo:** Quem deseja mapear energia, humor, sono e hábitos em um mapa mensal.
+- **Problema que resolve:** Dificuldade em perceber padrões entre rotina diária e bem-estar emocional.
+- **Diferenciais:**
+  - Mapa mensal de hábitos + escala de humor e energia em PDF A4
+  - Guia de preenchimento rápido
+  - Entrega imediata via Hotmart
+
+### Diário de Sono e Ansiedade Express (`diario-sono-express`)
+- **Preço:** R$ 47,00 (Pagamento único)
+- **URL:** https://pay.hotmart.com/D108890702G
+- **Público-alvo:** Pessoas com mente acelerada à noite que querem melhorar a higiene do sono.
+- **Problema que resolve:** Noites agitadas e falta de registro dos gatilhos do dia.
+- **Diferenciais:**
+  - Diário noturno e matinal em PDF
+  - Guia prático de higiene do sono e respiração
+  - Entrega imediata via Hotmart
+
+### Pack de Meditações Guiadas Express (`meditacao-express`)
+- **Preço:** R$ 67,00 (Pagamento único)
+- **URL:** https://pay.hotmart.com/X108890886W
+- **Público-alvo:** Quem busca roteiros curtos de foco, respiração e relaxamento para ler e praticar.
+- **Problema que resolve:** Agitação mental durante o dia e dificuldade de desacelerar.
+- **Diferenciais:**
+  - 7 roteiros completos em PDF (somente PDF, sem áudio)
+  - Práticas de 5 a 12 min para Manhã, Pausa e Noite
+  - Entrega imediata via Hotmart
+
 ## Ferramentas Gratuitas Interativas
 
 ### Termômetro de Clareza Mental (60s)
