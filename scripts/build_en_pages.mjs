@@ -90,6 +90,8 @@ for (const page of PAGES) {
     .replace(/<link\s+rel="canonical"\s+href="[^"]*"\s*\/?>/i, `<link rel="canonical" href="${page.enUrl}">`)
     .replace(/href="(css|js|assets|public|config)\//g, 'href="/$1/')
     .replace(/src="(css|js|assets|public|config)\//g, 'src="/$1/')
+    .replace(/href="manifest\.json"/g, 'href="/manifest.json"')
+    .replace(/href="(jogos|teleprompter|comunidade|ebook)\.html"/g, 'href="/$1"')
     .replace(/<\/head>/i, `  <script>try{localStorage.setItem('cotoco_lang','en');}catch(_e){}</script>\n</head>`);
 
   const outPath = path.join(ROOT, page.enFile);

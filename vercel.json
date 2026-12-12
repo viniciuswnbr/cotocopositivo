@@ -213,6 +213,46 @@
       "source": "/desafio-mente-leve",
       "destination": "/desafio-30-dias",
       "permanent": true
+    },
+    {
+      "source": "/en/jogos",
+      "destination": "/jogos",
+      "permanent": true
+    },
+    {
+      "source": "/en/jogos.html",
+      "destination": "/jogos",
+      "permanent": true
+    },
+    {
+      "source": "/en/teleprompter",
+      "destination": "/teleprompter",
+      "permanent": true
+    },
+    {
+      "source": "/en/teleprompter.html",
+      "destination": "/teleprompter",
+      "permanent": true
+    },
+    {
+      "source": "/en/comunidade",
+      "destination": "/comunidade",
+      "permanent": true
+    },
+    {
+      "source": "/en/comunidade.html",
+      "destination": "/comunidade",
+      "permanent": true
+    },
+    {
+      "source": "/en/ebook",
+      "destination": "/ebook",
+      "permanent": true
+    },
+    {
+      "source": "/en/ebook.html",
+      "destination": "/ebook",
+      "permanent": true
     }
   ]
 }
