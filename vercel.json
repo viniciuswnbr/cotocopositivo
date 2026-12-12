@@ -109,7 +109,7 @@
     },
     {
       "source": "/reflexao/:id",
-      "destination": "/episodio?ep=:id"
+      "destination": "/views/episodio?ep=:id"
     },
     {
       "source": "/wrapped",
