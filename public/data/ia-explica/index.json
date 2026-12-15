@@ -1,8 +1,23 @@
 {
   "programa": "IA Explica",
   "ecossistema": "@cotocopositivo",
-  "atualizado_em": "2026-12-10",
+  "atualizado_em": "2026-12-15",
   "episodios": [
+    {
+      "arquivo": "ep_064.json",
+      "categoria": "Tecnologia",
+      "data": "2026-12-15",
+      "duracao": "02:58",
+      "estilo_visual": "03",
+      "livro_titulo": "Inteligência Artificial",
+      "numero": 64,
+      "tema": "Fei-Fei Li (2021)",
+      "titulo": "O Olhar da Máquina",
+      "voice_id": "en-US-BrianMultilingualNeural",
+      "voice_profile": "brian",
+      "youtube_url": "https://www.youtube.com/watch?v=b1tuL1sJKtA",
+      "youtube_video_id": "b1tuL1sJKtA"
+    },
     {
       "arquivo": "ep_063.json",
       "categoria": "Inovação Científica",

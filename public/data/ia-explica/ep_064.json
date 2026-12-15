@@ -1,0 +1,92 @@
+{
+  "categoria": "Tecnologia",
+  "challenge_24h": "Identifique um processo manual que você realiza e liste três critérios visuais claros para automatizá-lo com tecnologia.",
+  "collector_card": {
+    "creativity": 98,
+    "inventor_name": "Fei-Fei Li",
+    "persistence": 95,
+    "rarity": "Platina",
+    "social_impact": 92
+  },
+  "counterfactual": {
+    "with_invention": "Máquinas agora identificam objetos, diagnósticos médicos e padrões complexos com precisão superior à humana em segundos.",
+    "without_invention": "Computadores continuariam cegos, incapazes de entender o contexto visual de uma simples cena urbana cotidiana."
+  },
+  "data": "2026-12-15",
+  "duracao": "02:58",
+  "estilo_visual": "03",
+  "hook_metric": "14 MILHÕES DE IMAGENS",
+  "livro_apoio": {
+    "autor": "Kai-Fu Lee",
+    "editora": "Globo Livros",
+    "plataforma": "Amazon",
+    "titulo": "Inteligência Artificial",
+    "url": "https://www.amazon.com.br/s?k=Intelig%C3%AAncia+Artificial+Kai-Fu+Lee&utm_source=cotocopositivo&utm_medium=iaexplica"
+  },
+  "next_episode_teaser": "Uma amizade improvável que mudou o destino de um império e salvou vidas nas ruas.",
+  "niveis": {
+    "iniciante": "",
+    "mestre_positivo": "",
+    "sabio": ""
+  },
+  "numero": 64,
+  "quiz_questions": [
+    {
+      "alternativas": [
+        "Criação do ImageNet",
+        "Invenção do Wi-Fi",
+        "Desenvolvimento do primeiro robô"
+      ],
+      "pergunta": "Qual foi a grande contribuição de Fei-Fei Li para a visão computacional?",
+      "resposta_correta": 0
+    },
+    {
+      "alternativas": [
+        "Mapear estrelas",
+        "Treinar computadores para reconhecer objetos",
+        "Armazenar fotos pessoais"
+      ],
+      "pergunta": "Qual o objetivo principal do projeto ImageNet?",
+      "resposta_correta": 1
+    },
+    {
+      "alternativas": [
+        "Sentir cheiros",
+        "Interpretar o mundo visualmente",
+        "Escrever códigos complexos"
+      ],
+      "pergunta": "O que a visão computacional permite às máquinas?",
+      "resposta_correta": 1
+    }
+  ],
+  "roteiro_teleprompter": [
+    "Em 2021, o mundo tecnológico atingiu um marco histórico ao ensinar computadores a enxergar com precisão.",
+    "Fei-Fei Li liderou essa revolução transformando o modo como máquinas interpretam o ambiente ao nosso redor diariamente.",
+    "Antes, computadores sofriam com falhas constantes ao tentar identificar objetos simples em fotografias digitais comuns.",
+    "A falta de dados estruturados limitava a capacidade das máquinas, tornando a visão computacional algo quase impossível.",
+    "Fei-Fei Li decidiu enfrentar esse gargalo criando o ImageNet, um banco com 14 milhões de imagens.",
+    "O projeto exigiu uma dedicação absurda para organizar cada categoria, enfrentando críticas de quem duvidava do sucesso.",
+    "A virada ocorreu quando algoritmos finalmente aprenderam a reconhecer padrões visuais com uma precisão humana incrível.",
+    "Máquinas que antes eram cegas, agora identificam diagnósticos médicos e conduzem veículos de forma autônoma e segura.",
+    "O impacto da inovação reduziu erros críticos em setores vitais, provando que dados bem organizados geram inteligência.",
+    "Com a visão das máquinas, a produtividade global saltou para níveis nunca vistos na era digital moderna.",
+    "Como diz o iniciante: Aprenda a base de dados para treinar sua visão sobre os próprios problemas diários.",
+    "O sábio completa: Entenda que o contexto visual é o que define o sucesso de qualquer projeto.",
+    "O mestre finaliza: Transforme percepção em inteligência aplicada para mudar o seu mundo real hoje mesmo.",
+    "A inteligência artificial não é apenas código, é o reflexo da nossa capacidade de enxergar soluções.",
+    "Para aprofundar, estudamos o livro Inteligência Artificial, de Kai-Fu Lee, publicado pela editora Globo Livros.",
+    "Primeiro pilar: A era da descoberta da inteligência artificial aplicada ao cotidiano das pessoas comuns.",
+    "Segundo pilar: A importância estratégica dos dados massivos para o avanço tecnológico na nova economia global.",
+    "Terceiro pilar: Como a implementação de algoritmos de visão melhora a eficiência em diversos setores industriais.",
+    "Quarto pilar: O futuro da coexistência entre seres humanos e máquinas inteligentes na sociedade moderna atual.",
+    "A tecnologia só ganha propósito quando ela aprende a enxergar o valor que existe em cada detalhe.",
+    "E você, o que está deixando de enxergar hoje por falta de dados ou clareza em seu processo?"
+  ],
+  "tema": "Fei-Fei Li (2021)",
+  "thumbnail_webp": "/assets/thumbs/ep_064.webp",
+  "titulo": "O Olhar da Máquina",
+  "voice_id": "en-US-BrianMultilingualNeural",
+  "voice_profile": "brian",
+  "youtube_url": "https://www.youtube.com/watch?v=b1tuL1sJKtA",
+  "youtube_video_id": "b1tuL1sJKtA"
+}
