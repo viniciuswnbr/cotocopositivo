@@ -21,8 +21,20 @@ function assert(condition, message) {
   }
 }
 
-function resolveInternalPath(rawRef) {
-  const clean = rawRef.split('#')[0].split('?')[0].trim();
+function loadVercelRewrites() {
+  const vercelPath = path.join(ROOT, 'vercel.json');
+  if (!fs.existsSync(vercelPath)) return [];
+  try {
+    const cfg = JSON.parse(fs.readFileSync(vercelPath, 'utf8'));
+    return Array.isArray(cfg.rewrites) ? cfg.rewrites : [];
+  } catch {
+    return [];
+  }
+}
+
+const VERCEL_REWRITES = loadVercelRewrites();
+
+function resolveDirectPath(clean) {
   if (!clean || clean === '/') {
     return path.join(ROOT, 'index.html');
   }
@@ -36,6 +48,25 @@ function resolveInternalPath(rawRef) {
   }
   if (!path.extname(direct) && fs.existsSync(`${direct}.html`)) {
     return `${direct}.html`;
+  }
+  return null;
+}
+
+function resolveInternalPath(rawRef) {
+  const clean = rawRef.split('#')[0].split('?')[0].trim();
+  const directMatch = resolveDirectPath(clean);
+  if (directMatch) {
+    return directMatch;
+  }
+  const normalized = clean.startsWith('/') ? clean : `/${clean}`;
+  for (const rule of VERCEL_REWRITES) {
+    if (!rule || typeof rule.source !== 'string' || typeof rule.destination !== 'string') {
+      continue;
+    }
+    if (rule.source === normalized && !rule.destination.includes(':')) {
+      const destMatch = resolveDirectPath(rule.destination);
+      if (destMatch) return destMatch;
+    }
   }
   return null;
 }
