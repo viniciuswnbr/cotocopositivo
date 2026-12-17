@@ -1,8 +1,23 @@
 {
   "programa": "IA Explica",
   "ecossistema": "@cotocopositivo",
-  "atualizado_em": "2026-12-15",
+  "atualizado_em": "2026-12-17",
   "episodios": [
+    {
+      "arquivo": "ep_065.json",
+      "categoria": "Sustentabilidade",
+      "data": "2026-12-17",
+      "duracao": "02:56",
+      "estilo_visual": "04",
+      "livro_titulo": "A Estratégia da Felicidade",
+      "numero": 65,
+      "tema": "Shantanu Naidu (2022)",
+      "titulo": "A Empatia que Move Gigantes",
+      "voice_id": "pt-BR-ThalitaMultilingualNeural",
+      "voice_profile": "thalita",
+      "youtube_url": "https://www.youtube.com/watch?v=Nmb8hnxXpTw",
+      "youtube_video_id": "Nmb8hnxXpTw"
+    },
     {
       "arquivo": "ep_064.json",
       "categoria": "Tecnologia",

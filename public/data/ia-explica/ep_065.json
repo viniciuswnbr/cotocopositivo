@@ -1,0 +1,95 @@
+{
+  "categoria": "Sustentabilidade",
+  "challenge_24h": "Identifique um problema social simples na sua vizinhança e dedique 30 minutos para planejar uma solução prática e viável para ele.",
+  "collector_card": {
+    "creativity": 85,
+    "inventor_name": "Shantanu Naidu",
+    "persistence": 90,
+    "rarity": "Ouro",
+    "social_impact": 95
+  },
+  "counterfactual": {
+    "with_invention": "Com a solução das coleiras, o impacto social gerou consciência coletiva, transformando a segurança animal e aproximando visões de mundo distintas.",
+    "without_invention": "Sem a iniciativa de Shantanu, cães continuariam invisíveis e vulneráveis no trânsito noturno, perdendo vidas diariamente em acidentes evitáveis."
+  },
+  "data": "2026-12-17",
+  "duracao": "02:56",
+  "estilo_visual": "04",
+  "hook_metric": "MILHARES DE VIDAS",
+  "livro_apoio": {
+    "autor": "Arthur C. Brooks",
+    "editora": "HarperCollins",
+    "plataforma": "Amazon",
+    "titulo": "A Estratégia da Felicidade",
+    "url": "https://www.amazon.com.br/s?k=A+Estrat%C3%A9gia+da+Felicidade+Arthur+C.+Brooks&utm_source=cotocopositivo&utm_medium=iaexplica"
+  },
+  "next_episode_teaser": "Prepare-se: no próximo episódio, a engenharia espacial encontra a justiça das ruas.",
+  "niveis": {
+    "iniciante": "",
+    "mestre_positivo": "",
+    "sabio": ""
+  },
+  "numero": 65,
+  "quiz_questions": [
+    {
+      "alternativas": [
+        "Criação de um software de gestão",
+        "Coleiras refletivas para cães de rua",
+        "Construção de abrigos de metal",
+        "Projeto de reflorestamento urbano"
+      ],
+      "pergunta": "Qual foi a iniciativa original de Shantanu Naidu que chamou a atenção de Ratan Tata?",
+      "resposta_correta": 1
+    },
+    {
+      "alternativas": [
+        "A importância do networking agressivo",
+        "O valor da empatia genuína e propósito",
+        "A necessidade de currículos acadêmicos extensos",
+        "A busca por cargos de alto salário"
+      ],
+      "pergunta": "O que a história de Shantanu ensina sobre a construção de relacionamentos profissionais?",
+      "resposta_correta": 1
+    },
+    {
+      "alternativas": [
+        "Acúmulo de riqueza",
+        "Equilíbrio entre metas e satisfação",
+        "Técnicas de produtividade extrema",
+        "Marketing pessoal"
+      ],
+      "pergunta": "O livro A Estratégia da Felicidade foca em qual pilar principal?",
+      "resposta_correta": 1
+    }
+  ],
+  "roteiro_teleprompter": [
+    "Em 2022, um jovem indiano decidiu que não aceitaria mais ver animais morrendo nas ruas de sua cidade durante a noite.",
+    "Shantanu Naidu viu um problema invisível para muitos: cães de rua atropelados por falta de visibilidade, uma tragédia diária nas estradas movimentadas.",
+    "Antes, a taxa de acidentes era alarmante, com centenas de animais atingidos por veículos devido à escuridão total das vias.",
+    "O método tradicional de sinalização falhava, pois não considerava a mobilidade dos cães nem a falta de infraestrutura urbana nas zonas periféricas.",
+    "Shantanu desenhou uma solução simples: coleiras com material refletivo que brilham sob os faróis dos carros, garantindo visibilidade imediata para os motoristas.",
+    "A inovação foi testada manualmente, enfrentando descrença inicial, mas logo provou ser uma barreira eficiente contra a fatalidade noturna.",
+    "Ao compartilhar sua ideia, ele não buscou lucro, mas sim o apoio de um dos maiores empresários do mundo, Ratan Tata.",
+    "A conexão não foi por negócios, mas por valores, transformando a vida de Shantanu e o foco social do próprio grupo Tata.",
+    "Hoje, essa solução simples reduziu drasticamente o risco de atropelamentos, salvando milhares de vidas animais com baixo custo e alta escala.",
+    "O resultado foi uma mudança de paradigma, provando que pequenos gestos tecnológicos, quando guiados por empatia, geram um impacto transformador profundo.",
+    "O iniciante entende que observar o sofrimento alheio é o primeiro passo para encontrar uma solução inovadora.",
+    "O sábio sabe que a empatia, quando convertida em ação, abre portas que nenhum currículo conseguiria alcançar sozinho.",
+    "O mestre compreende que o verdadeiro legado não é o que construímos sozinhos, mas como elevamos os outros conosco.",
+    "A empatia é o motor que transforma intenções em soluções reais para o mundo.",
+    "Para aprofundar essa jornada, recomendo o livro A Estratégia da Felicidade, de Arthur C. Brooks, editado pela HarperCollins Brasil.",
+    "Primeiro pilar: Identificar o que realmente importa para a sua satisfação pessoal e propósito.",
+    "Segundo pilar: Gerenciar suas expectativas para evitar a armadilha do desejo constante por mais.",
+    "Terceiro pilar: Cultivar relacionamentos profundos como a base fundamental para uma vida plena e feliz.",
+    "Quarto pilar: Praticar a generosidade como ferramenta para fortalecer laços e construir um legado duradouro.",
+    "O sucesso real não está em acumular vitórias, mas em quantas vidas você ilumina no caminho.",
+    "Qual problema ao seu redor você vai começar a resolver hoje com as ferramentas que já tem em mãos?"
+  ],
+  "tema": "Shantanu Naidu (2022)",
+  "thumbnail_webp": "/assets/thumbs/ep_065.webp",
+  "titulo": "A Empatia que Move Gigantes",
+  "voice_id": "pt-BR-ThalitaMultilingualNeural",
+  "voice_profile": "thalita",
+  "youtube_url": "https://www.youtube.com/watch?v=Nmb8hnxXpTw",
+  "youtube_video_id": "Nmb8hnxXpTw"
+}
