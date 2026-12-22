@@ -1,8 +1,23 @@
 {
   "programa": "IA Explica",
   "ecossistema": "@cotocopositivo",
-  "atualizado_em": "2026-12-17",
+  "atualizado_em": "2026-12-22",
   "episodios": [
+    {
+      "arquivo": "ep_066.json",
+      "categoria": "Tecnologia",
+      "data": "2026-12-22",
+      "duracao": "03:48",
+      "estilo_visual": "01",
+      "livro_titulo": "Caiu do Céu",
+      "numero": 66,
+      "tema": "Mark Rober (2018)",
+      "titulo": "A Vingança Tecnológica de Mark Rober",
+      "voice_id": "en-US-BrianMultilingualNeural",
+      "voice_profile": "brian",
+      "youtube_url": "https://www.youtube.com/watch?v=33A2cIX37XI",
+      "youtube_video_id": "33A2cIX37XI"
+    },
     {
       "arquivo": "ep_065.json",
       "categoria": "Sustentabilidade",

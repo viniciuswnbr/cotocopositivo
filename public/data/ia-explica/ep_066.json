@@ -1,0 +1,92 @@
+{
+  "categoria": "Tecnologia",
+  "challenge_24h": "Identifique uma frustração cotidiana e desenhe um protótipo de solução simples que transforme o problema em uma oportunidade de aprendizado.",
+  "collector_card": {
+    "creativity": 98,
+    "inventor_name": "Mark Rober",
+    "persistence": 92,
+    "rarity": "Platina",
+    "social_impact": 85
+  },
+  "counterfactual": {
+    "with_invention": "A tecnologia expõe a falha, desencoraja o crime e transforma um momento de frustração em viral educativo global.",
+    "without_invention": "Ladrões continuariam agindo impunes enquanto moradores apenas aceitariam a perda de suas encomendas silenciosamente."
+  },
+  "data": "2026-12-22",
+  "duracao": "03:48",
+  "estilo_visual": "01",
+  "hook_metric": "100% DE VINGANÇA",
+  "livro_apoio": {
+    "autor": "Mary Beth Keane",
+    "editora": "Record",
+    "plataforma": "Amazon",
+    "titulo": "Caiu do Céu",
+    "url": "https://www.amazon.com.br/s?k=Caiu+do+C%C3%A9u+Mary+Beth+Keane&utm_source=cotocopositivo&utm_medium=iaexplica"
+  },
+  "next_episode_teaser": "Descubra como uma ideia simples mudou a internet para sempre.",
+  "niveis": {
+    "iniciante": "O iniciante positivo entende que a curiosidade técnica é o primeiro passo para transformar problemas em soluções que impactam vidas todos os dias.",
+    "mestre_positivo": "O mestre positivo sabe que a verdadeira inovação une o conhecimento técnico profundo com a capacidade de comunicar soluções de forma magnética e acessível.",
+    "sabio": "O sábio positivo percebe que a criatividade aplicada transforma situações de frustração em experiências que educam e geram valor para toda a comunidade."
+  },
+  "numero": 66,
+  "quiz_questions": [
+    {
+      "alternativas": [
+        "Professor de física",
+        "Engenheiro da NASA",
+        "Desenvolvedor de software"
+      ],
+      "pergunta": "Qual era a profissão anterior de Mark Rober antes de se tornar um criador de conteúdo?",
+      "resposta_correta": 1
+    },
+    {
+      "alternativas": [
+        "Tinta brilhante e purpurina",
+        "Alarme sonoro",
+        "Gás lacrimogêneo"
+      ],
+      "pergunta": "O que a armadilha de Mark Rober liberava nos ladrões de encomendas?",
+      "resposta_correta": 0
+    },
+    {
+      "alternativas": [
+        "Prender pessoas",
+        "Educação científica e entretenimento",
+        "Venda de produtos"
+      ],
+      "pergunta": "Qual o objetivo principal do vídeo de Mark Rober sobre a armadilha?",
+      "resposta_correta": 1
+    }
+  ],
+  "roteiro_teleprompter": [
+    "Em 2018, o mundo das entregas sofria com uma onda de furtos que deixava moradores frustrados e sem qualquer solução eficaz.",
+    "Mark Rober, ex-engenheiro da NASA, decidiu que era hora de enfrentar esse problema usando ciência e muita criatividade em uma engenhoca única.",
+    "Com milhares de encomendas roubadas diariamente, o método padrão de vigilância falhava ao apenas observar o crime sem reagir.",
+    "O desafio era transformar a decepção de ter um pacote levado em uma experiência que ensinasse uma lição valiosa para quem cometia o ato.",
+    "Rober desenvolveu um dispositivo complexo, escondido em um pacote, capaz de disparar purpurina e tinta ao ser aberto pelo ladrão.",
+    "A engenharia de precisão incluiu câmeras 360 graus que gravavam cada reação, transformando o ato criminoso em um espetáculo educativo e muito engraçado.",
+    "Antes, o ladrão saía impune da situação, sem qualquer consequência imediata, apenas levando o objeto de valor sem medo de ser identificado.",
+    "Agora, com a tecnologia de monitoramento, o infrator enfrenta uma surpresa tecnológica que expõe seu erro de forma pública e inegável.",
+    "A genialidade de Rober está em usar a física e a programação para transformar o ambiente hostil em uma sala de aula prática.",
+    "O impacto foi imediato, com milhões de pessoas assistindo e aprendendo como a engenharia pode ser aplicada para resolver problemas reais de forma criativa.",
+    "O iniciante positivo entende que a curiosidade técnica é o primeiro passo para transformar problemas em soluções que impactam vidas todos os dias.",
+    "O sábio positivo percebe que a criatividade aplicada transforma situações de frustração em experiências que educam e geram valor para toda a comunidade.",
+    "O mestre positivo sabe que a verdadeira inovação une o conhecimento técnico profundo com a capacidade de comunicar soluções de forma magnética e acessível.",
+    "A engenharia é a ferramenta definitiva para converter desafios complexos em respostas simples, eficazes e transformadoras para toda a sociedade moderna.",
+    "Para aprofundar sua criatividade, o livro Caiu do Céu, de Mary Beth Keane, editora Record, traz lições sobre resiliência e a complexidade das escolhas humanas.",
+    "Primeiro pilar: A importância da empatia ao analisar as motivações humanas por trás de cada conflito que enfrentamos em nossa trajetória diária.",
+    "Segundo pilar: A necessidade de reconhecer que nossas decisões moldam o futuro, exigindo coragem para assumir responsabilidades em momentos de crise pessoal e coletiva.",
+    "Terceiro pilar: A busca constante pela verdade, mesmo quando ela parece desconfortável, como base fundamental para o crescimento pessoal e a evolução do caráter.",
+    "Quarto pilar: O poder transformador da compreensão, que nos permite superar barreiras e construir pontes entre diferentes visões de mundo com sabedoria e paciência.",
+    "Seja o engenheiro da sua própria rotina, transformando cada obstáculo que encontrar hoje em uma nova oportunidade de aprendizado e crescimento pessoal contínuo.",
+    "Qual será o próximo problema que você vai transformar usando a sua criatividade e o conhecimento que acumulou até agora para mudar o mundo?"
+  ],
+  "tema": "Mark Rober (2018)",
+  "thumbnail_webp": "/assets/thumbs/ep_066.webp",
+  "titulo": "A Vingança Tecnológica de Mark Rober",
+  "voice_id": "en-US-BrianMultilingualNeural",
+  "voice_profile": "brian",
+  "youtube_url": "https://www.youtube.com/watch?v=33A2cIX37XI",
+  "youtube_video_id": "33A2cIX37XI"
+}
