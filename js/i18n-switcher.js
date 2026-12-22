@@ -842,9 +842,45 @@
     if (typeof fn === 'function') listeners.push(fn);
   }
 
+  function trackCtaClick(destination, label) {
+    if (typeof root.gtag !== 'function') return;
+    root.gtag('event', 'cta_click', {
+      site: 'cotocopositivo',
+      page: (root.location && root.location.pathname) || '/',
+      destination: String(destination || label || 'cta').slice(0, 200)
+    });
+  }
+
+  function initCtaTracking() {
+    document.addEventListener('click', function (ev) {
+      var target = ev.target && ev.target.closest
+        ? ev.target.closest('a, button')
+        : null;
+      if (!target) return;
+      var href = target.getAttribute('href') || '';
+      var isCheckoutOrCta =
+        href.indexOf('pay.hotmart.com') !== -1 ||
+        href.indexOf('go.hotmart.com') !== -1 ||
+        href.indexOf('/desafio-30-dias') === 0 ||
+        href.indexOf('/dia-1-gratis') === 0 ||
+        href.indexOf('/diagnostico-mental') === 0 ||
+        href.indexOf('/ofertas') === 0 ||
+        href.indexOf('/alfabeto-da-gratidao') === 0 ||
+        target.hasAttribute('data-checkout-desafio') ||
+        target.hasAttribute('data-checkout-alfabeto') ||
+        target.hasAttribute('data-cta') ||
+        target.classList.contains('btn-gold') ||
+        target.classList.contains('btn-emerald');
+      if (!isCheckoutOrCta) return;
+      var dest = href || target.id || (target.textContent || '').trim().slice(0, 80);
+      trackCtaClick(dest, target.id);
+    }, { capture: true, passive: true });
+  }
+
   function initI18n() {
     mountSwitcher();
     applyLanguage(getInitialLang());
+    initCtaTracking();
   }
 
   if (document.readyState === 'loading') {
