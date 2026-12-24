@@ -1,8 +1,23 @@
 {
   "programa": "IA Explica",
   "ecossistema": "@cotocopositivo",
-  "atualizado_em": "2026-12-22",
+  "atualizado_em": "2026-12-24",
   "episodios": [
+    {
+      "arquivo": "ep_067.json",
+      "categoria": "Produtividade",
+      "data": "2026-12-24",
+      "duracao": "02:53",
+      "estilo_visual": "03",
+      "livro_titulo": "A Loja de Tudo",
+      "numero": 67,
+      "tema": "David Karp (2007)",
+      "titulo": "A Revolução do Tumblr",
+      "voice_id": "pt-BR-ThalitaMultilingualNeural",
+      "voice_profile": "thalita",
+      "youtube_url": "https://www.youtube.com/watch?v=aO_T7P3MmlI",
+      "youtube_video_id": "aO_T7P3MmlI"
+    },
     {
       "arquivo": "ep_066.json",
       "categoria": "Tecnologia",

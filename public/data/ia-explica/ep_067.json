@@ -1,0 +1,92 @@
+{
+  "categoria": "Produtividade",
+  "challenge_24h": "Publique hoje um pensamento autêntico ou uma ideia simples em uma rede social focando apenas na essência e na clareza, sem se preocupar com métricas de vaidade.",
+  "collector_card": {
+    "creativity": 94,
+    "inventor_name": "David Karp",
+    "persistence": 90,
+    "rarity": "Ouro",
+    "social_impact": 92
+  },
+  "counterfactual": {
+    "with_invention": "Com a chegada do novo modelo, milhões de criadores ganharam uma ferramenta ágil para expressar arte e ideias sem barreiras técnicas.",
+    "without_invention": "Sem a inovação na publicação rápida de conteúdos visuais e curtos, a internet em 2007 continuaria engessada em blogs tradicionais complexos e lentos."
+  },
+  "data": "2026-12-24",
+  "duracao": "02:53",
+  "estilo_visual": "03",
+  "hook_metric": "1 IDEIA SIMPLES",
+  "livro_apoio": {
+    "autor": "Brad Stone",
+    "editora": "Intrínseca",
+    "plataforma": "Amazon",
+    "titulo": "A Loja de Tudo",
+    "url": "https://www.amazon.com.br/s?k=A+Loja+de+Tudo+Brad+Stone&utm_source=cotocopositivo&utm_medium=iaexplica"
+  },
+  "next_episode_teaser": "No próximo episódio, descubra como a simplicidade do WhatsApp conectou o planeta inteiro.",
+  "niveis": {
+    "iniciante": "",
+    "mestre_positivo": "",
+    "sabio": ""
+  },
+  "numero": 67,
+  "quiz_questions": [
+    {
+      "alternativas": [
+        "Twitter",
+        "Tumblr",
+        "Instagram"
+      ],
+      "pergunta": "Qual foi a plataforma de compartilhamento de conteúdo criada por David Karp em 2007?",
+      "resposta_correta": 1
+    },
+    {
+      "alternativas": [
+        "Complexidade visual",
+        "Simplicidade e expressão",
+        "Anúncios longos"
+      ],
+      "pergunta": "Qual era o principal foco da interface do projeto criado por David Karp?",
+      "resposta_correta": 1
+    },
+    {
+      "alternativas": [
+        "Intrínseca",
+        "Companhia das Letras",
+        "Rocco"
+      ],
+      "pergunta": "Qual editora brasileira publicou o livro de apoio A Loja de Tudo?",
+      "resposta_correta": 0
+    }
+  ],
+  "roteiro_teleprompter": [
+    "No ano de 2007, a internet buscava novas formas de expressão rápida e autêntica para a nova geração.",
+    "Os blogs tradicionais exigiam muito tempo e conhecimento técnico avançado, travando a criatividade dos jovens.",
+    "O jovem David Karp decidiu mudar esse cenário criando uma plataforma de microblogging ágil e visual.",
+    "O grande desafio era eliminar toda a burocracia digital para que publicar conteúdo fosse tão fácil quanto respirar.",
+    "Em vez de criar menus complexos, Karp apostou em uma interface minimalista focada na essência da postagem.",
+    "A solução técnica permitiu que qualquer usuário compartilhasse textos, fotos e vídeos com apenas um clique.",
+    "Antes da plataforma, publicar arte e pensamentos exigia horas de configuração em códigos complexos e pesados.",
+    "Depois da inovação, o tempo de publicação caiu para menos de 10 segundos em qualquer dispositivo.",
+    "O crescimento foi explosivo, conquistando milhares de blogs ativos em pouquíssimo tempo de operação no mercado.",
+    "A determinação técnica de David transformou um pequeno projeto em um fenômeno global de consumo cultural.",
+    "O iniciante aprende que grandes ferramentas nascem para resolver uma dor real de expressão.",
+    "O sábio entende que a simplicidade na interface reduz o atrito e atrai milhões de usuários.",
+    "O mestre demonstra que a clareza de propósito transforma permanentemente a cultura digital moderna.",
+    "Simplifique seus processos hoje para alcançar resultados extraordinários na sua jornada profissional.",
+    "Essa mentalidade de foco e inovação também é narrada na obra essencial A Loja de Tudo, escrita por Brad Stone e publicada pela editora Intrínseca.",
+    "Primeiro pilar: Focar obsessivamente na experiência do usuário elimina barreiras invisíveis e acelera a adoção de qualquer ideia.",
+    "Segundo pilar: A simplicidade radical supera a complexidade técnica quando o objetivo é conectar pessoas rapidamente.",
+    "Terceiro pilar: A persistência diante dos erros iniciais garante a resiliência necessária para escalar soluções globais.",
+    "Quarto pilar: Antecipar tendências de comportamento digital transforma criadores amadores em referências mundiais de mercado.",
+    "A inovação verdadeira não complica a vida; ela remove os obstáculos entre você e o seu objetivo.",
+    "Qual obstáculo técnico você vai eliminar da sua rotina hoje para destravar o seu próximo grande projeto?"
+  ],
+  "tema": "David Karp (2007)",
+  "thumbnail_webp": "/assets/thumbs/ep_067.webp",
+  "titulo": "A Revolução do Tumblr",
+  "voice_id": "pt-BR-ThalitaMultilingualNeural",
+  "voice_profile": "thalita",
+  "youtube_url": "https://www.youtube.com/watch?v=aO_T7P3MmlI",
+  "youtube_video_id": "aO_T7P3MmlI"
+}
