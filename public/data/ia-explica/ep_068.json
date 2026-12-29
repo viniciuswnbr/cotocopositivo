@@ -1,0 +1,95 @@
+{
+  "categoria": "Tecnologia",
+  "challenge_24h": "Faça uma varredura hoje em seus aplicativos e elimine duas distrações que roubam seu foco e sua privacidade.",
+  "collector_card": {
+    "creativity": 90,
+    "inventor_name": "Jan Koum",
+    "persistence": 95,
+    "rarity": "Diamante",
+    "social_impact": 98
+  },
+  "counterfactual": {
+    "with_invention": "Com a criação do WhatsApp, bilhões de pessoas ganharam uma ferramenta de comunicação instantânea ultraveloz, segura, privada e acessível em qualquer lugar do planeta.",
+    "without_invention": "Sem a visão de Jan Koum, o mercado de mensagens globais continuaria preso a SMS caros, operadoras engessadas e plataformas lotadas de propagandas invasivas."
+  },
+  "data": "2026-12-29",
+  "duracao": "03:20",
+  "estilo_visual": "04",
+  "hook_metric": "0 ANÚNCIOS",
+  "livro_apoio": {
+    "autor": "Mark Manson",
+    "editora": "Intrínseca",
+    "plataforma": "Amazon",
+    "titulo": "A Sutil Arte de Ligar o F*da-se",
+    "url": "https://www.amazon.com.br/s?k=A+Sutil+Arte+de+Ligar+o+F%2Ada-se+Mark+Manson&utm_source=cotocopositivo&utm_medium=iaexplica"
+  },
+  "next_episode_teaser": "Como dois designers sem dinheiro alugaram colchões na própria sala e criaram a maior rede de hospedagem do planeta.",
+  "niveis": {
+    "iniciante": "O Iniciante Positivo diz: O iniciante foca em ferramentas simples e comunicação direta para resolver problemas cotidianos.",
+    "mestre_positivo": "O Mestre Positivo diz: O mestre cria soluções universais focadas na experiência real das pessoas sem depender de artifícios vazios.",
+    "sabio": "O Sábio Positivo diz: O sábio protege sua privacidade e elimina distrações para manter o foco total no que importa."
+  },
+  "numero": 68,
+  "quiz_questions": [
+    {
+      "alternativas": [
+        "2007",
+        "2009",
+        "2011",
+        "2013"
+      ],
+      "pergunta": "Em que ano Jan Koum registrou a empresa do WhatsApp?",
+      "resposta_correta": 1
+    },
+    {
+      "alternativas": [
+        "Anúncios diários",
+        "Zero anúncios",
+        "Anúncios apenas para empresas",
+        "Anúncios baseados em localização"
+      ],
+      "pergunta": "Qual era a política principal do WhatsApp em relação à publicidade?",
+      "resposta_correta": 1
+    },
+    {
+      "alternativas": [
+        "A Sutil Arte de Ligar o F*da-se",
+        "A Loja de Tudo",
+        "Mindset",
+        "Essencialismo"
+      ],
+      "pergunta": "Qual livro de apoio foi recomendado neste episódio?",
+      "resposta_correta": 0
+    }
+  ],
+  "roteiro_teleprompter": [
+    "Em 2009, um imigrante ucraniano chamado Jan Koum percebeu que as mensagens de texto tradicionais eram caras e ineficientes.",
+    "Ele queria criar uma ponte global de comunicação rápida, barata e totalmente focada na privacidade do usuário.",
+    "As operadoras cobravam caro por cada SMS e as ferramentas existentes exigiam cadastros complexos e listas de amigos confusas e cheias de barreiras.",
+    "O modelo antigo de comunicação móvel estava quebrado, travado por burocracias e repleto de anúncios irritantes que poluiam a tela do celular.",
+    "Jan comprou um iPhone, percebeu o potencial da App Store e decidiu desenvolver um aplicativo que usasse apenas o número de telefone como identidade.",
+    "Nasceu assim o WhatsApp, projetado desde o primeiro dia para funcionar com zero anúncios e velocidade máxima.",
+    "As primeiras versões travavam muito e quase falharam, mas Jan insistiu na simplicidade radical e na estabilidade técnica acima de qualquer outro recurso comercial.",
+    "A virada aconteceu quando ele implementou as notificações push, permitindo que o aplicativo avisasse instantaneamente quando uma nova mensagem chegasse.",
+    "O crescimento foi orgânico e explosivo, passando de zero para bilhões de usuários sem gastar um único dólar em marketing.",
+    "O resultado foi a transformação completa da forma como a humanidade se conecta, substituindo operadoras por uma rede global leve e acessível.",
+    "O Iniciante Positivo diz: O iniciante foca em ferramentas simples e comunicação direta para resolver problemas cotidianos.",
+    "O Sábio Positivo diz: O sábio protege sua privacidade e elimina distrações para manter o foco total no que importa.",
+    "O Mestre Positivo diz: O mestre cria soluções universais focadas na experiência real das pessoas sem depender de artifícios vazios.",
+    "Simplicidade radical é a chave para construir produtos que conquistam o mundo inteiro sem fazer barulho.",
+    "Para aprofundar essa mentalidade, o livro de apoio é A Sutil Arte de Ligar o F*da-se, de Mark Manson, publicado pela Editora Intrínseca.",
+    "Primeiro pilar: Escolha suas batalhas com sabedoria e pare de se importar com o que é superficial ou irrelevante.",
+    "Segundo pilar: Aceite que a adversidade faz parte do processo de crescimento e encontre clareza no meio do caos.",
+    "Terceiro pilar: Assuma total responsabilidade pelos seus resultados em vez de culpar o ambiente ou as circunstâncias externas.",
+    "Quarto pilar: Defina valores autênticos baseados em ações práticas e não em validações vazias da multidão.",
+    "Proteger o que é essencial na sua vida exige coragem para dizer não ao excesso de distrações diárias.",
+    "Qual é a distração digital que você vai eliminar hoje para recuperar o controle do seu tempo e da sua atenção?"
+  ],
+  "tema": "Jan Koum (2009)",
+  "thumbnail_webp": "/assets/thumbs/ep_068.webp",
+  "titulo": "A Revolução do Silêncio",
+  "voice_id": "en-US-BrianMultilingualNeural",
+  "voice_profile": "brian",
+  "youtube_url": "https://www.youtube.com/watch?v=huQmWph32yM",
+  "youtube_video_id": "huQmWph32yM"
+}

@@ -1,8 +1,23 @@
 {
   "programa": "IA Explica",
   "ecossistema": "@cotocopositivo",
-  "atualizado_em": "2026-12-24",
+  "atualizado_em": "2026-12-29",
   "episodios": [
+    {
+      "arquivo": "ep_068.json",
+      "categoria": "Tecnologia",
+      "data": "2026-12-29",
+      "duracao": "03:20",
+      "estilo_visual": "04",
+      "livro_titulo": "A Sutil Arte de Ligar o F*da-se",
+      "numero": 68,
+      "tema": "Jan Koum (2009)",
+      "titulo": "A Revolução do Silêncio",
+      "voice_id": "en-US-BrianMultilingualNeural",
+      "voice_profile": "brian",
+      "youtube_url": "https://www.youtube.com/watch?v=huQmWph32yM",
+      "youtube_video_id": "huQmWph32yM"
+    },
     {
       "arquivo": "ep_067.json",
       "categoria": "Produtividade",
