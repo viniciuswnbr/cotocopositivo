@@ -1,8 +1,23 @@
 {
   "programa": "IA Explica",
   "ecossistema": "@cotocopositivo",
-  "atualizado_em": "2026-12-29",
+  "atualizado_em": "2026-12-31",
   "episodios": [
+    {
+      "arquivo": "ep_069.json",
+      "categoria": "Hospitalidade",
+      "data": "2026-12-31",
+      "duracao": "02:36",
+      "estilo_visual": "01",
+      "livro_titulo": "Tribos",
+      "numero": 69,
+      "tema": "Brian Chesky (2008)",
+      "titulo": "Como Colchões Vazios Criaram um Império Global",
+      "voice_id": "pt-BR-ThalitaMultilingualNeural",
+      "voice_profile": "thalita",
+      "youtube_url": "https://www.youtube.com/watch?v=GYLNMPpoPNQ",
+      "youtube_video_id": "GYLNMPpoPNQ"
+    },
     {
       "arquivo": "ep_068.json",
       "categoria": "Tecnologia",

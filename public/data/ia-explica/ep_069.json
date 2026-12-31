@@ -1,0 +1,95 @@
+{
+  "categoria": "Hospitalidade",
+  "challenge_24h": "Ofereça ajuda ou acolhimento inesperado a alguém hoje para entender o verdadeiro poder da comunidade.",
+  "collector_card": {
+    "creativity": 96,
+    "inventor_name": "Brian Chesky",
+    "persistence": 94,
+    "rarity": "Platina",
+    "social_impact": 95
+  },
+  "counterfactual": {
+    "with_invention": "Com a plataforma criada, qualquer pessoa comum pode transformar espaços ociosos em lares acolhedores no mundo todo.",
+    "without_invention": "Sem a ousadia de alugar colchões na sala, viajantes dependeriam exclusivamente da hotelaria tradicional e cara."
+  },
+  "data": "2026-12-31",
+  "duracao": "02:36",
+  "estilo_visual": "01",
+  "hook_metric": "3 COLCHÕES NA SALA",
+  "livro_apoio": {
+    "autor": "Seth Godin",
+    "editora": "Alta Books",
+    "plataforma": "Amazon",
+    "titulo": "Tribos",
+    "url": "https://www.amazon.com.br/s?k=Tribos+Seth+Godin&utm_source=cotocopositivo&utm_medium=iaexplica"
+  },
+  "next_episode_teaser": "No próximo episódio, descubra como a filantropia estratégica mudou o destino de milhões de pessoas.",
+  "niveis": {
+    "iniciante": "",
+    "mestre_positivo": "O mestre positivo lidera pelo exemplo e constrói pontes onde antes existiam barreiras intransponíveis.",
+    "sabio": ""
+  },
+  "numero": 69,
+  "quiz_questions": [
+    {
+      "alternativas": [
+        "Colchões infláveis",
+        "Barracas de camping",
+        "Sofás velhos",
+        "Redes de descanso"
+      ],
+      "pergunta": "Qual foi o primeiro objeto alugado no início da fundação do Airbnb?",
+      "resposta_correta": 0
+    },
+    {
+      "alternativas": [
+        "2005",
+        "2008",
+        "2012",
+        "2015"
+      ],
+      "pergunta": "Em que ano ocorreu o evento principal que deu origem à grande virada?",
+      "resposta_correta": 1
+    },
+    {
+      "alternativas": [
+        "Seth Godin",
+        "Simon Sinek",
+        "James Clear",
+        "Napoleon Hill"
+      ],
+      "pergunta": "Quem é o autor do livro de apoio recomendado neste episódio?",
+      "resposta_correta": 0
+    }
+  ],
+  "roteiro_teleprompter": [
+    "No ano de 2008, dois jovens designers enfrentavam dificuldades extremas para pagar o próprio aluguel.",
+    "Sem dinheiro e sem perspectivas claras, eles decidiram arriscar tudo em uma ideia completamente improvável.",
+    "A situação era crítica com custos subindo e hotéis lotados cobrando preços absurdamente altos.",
+    "O método tradicional de hospedagem ignorava completamente quem precisava de uma alternativa barata e rápida.",
+    "Eles compraram três colchões infláveis e abriram a própria sala para desconhecidos.",
+    "No começo houve rejeição e desconfiança total por parte dos primeiros usuários curiosos e assustados.",
+    "A virada aconteceu quando criaram avaliações cruzadas e fotos profissionais dos espaços.",
+    "Em vez de quartos frios, os viajantes ganharam experiências autênticas e conexões reais.",
+    "O impacto foi gigantesco, saltando de três colchões para milhões de lares cadastrados.",
+    "A lição prática é clara: a inovação nasce onde a necessidade humana encontra a coragem de agir.",
+    "O discípulo iniciante acha que precisa de muito dinheiro para começar um negócio revolucionário.",
+    "O discípulo sábio descobre que a verdadeira força de um projeto reside na conexão entre as pessoas.",
+    "O mestre positivo lidera pelo exemplo e constrói pontes onde antes existiam barreiras intransponíveis.",
+    "Quem lidera com propósito transforma estranhos em uma comunidade global unida.",
+    "O livro de apoio essencial para entender essa jornada é Tribos, escrito por Seth Godin e publicado pela editora Alta Books.",
+    "Primeiro pilar: Toda grande transformação exige um líder disposto a desafiar o status quo vigente.",
+    "Segundo pilar: A conexão humana é o motor mais poderoso para impulsionar qualquer movimento real.",
+    "Terceiro pilar: A segurança mútua e a confiança substituem a burocracia tradicional com muita eficiência.",
+    "Quarto pilar: Compartilhar uma visão clara atrai pessoas apaixonadas prontas para agir juntas.",
+    "O futuro pertence àqueles que ousam confiar na força invisível das comunidades.",
+    "Qual espaço vazio na sua vida você pode transformar hoje em uma grande oportunidade?"
+  ],
+  "tema": "Brian Chesky (2008)",
+  "thumbnail_webp": "/assets/thumbs/ep_069.webp",
+  "titulo": "Como Colchões Vazios Criaram um Império Global",
+  "voice_id": "pt-BR-ThalitaMultilingualNeural",
+  "voice_profile": "thalita",
+  "youtube_url": "https://www.youtube.com/watch?v=GYLNMPpoPNQ",
+  "youtube_video_id": "GYLNMPpoPNQ"
+}
